@@ -1,0 +1,57 @@
+ projects              | name                        | character varying           |                      255 | NO          | 
+ projects              | number                      | character varying           |                       50 | YES         | 
+ projects              | due_date                    | date                        |                          | YES         | 
+ projects              | location                    | character varying           |                      255 | YES         | 
+ projects              | client                      | character varying           |                      255 | YES         | 
+ projects              | status                      | USER-DEFINED                |                          | YES         | 'undecided'::project_status
+ projects              | business_unit_id            | integer                     |                          | YES         | 
+ projects              | assigned_user_id            | integer                     |                          | YES         | 
+ projects              | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ projects              | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ projects              | default_currency            | character varying           |                        3 | YES         | 'USD'::character varying
+ projects              | source                      | character varying           |                          | YES         | 'BUILDINGCONNECTED'::character varying
+ projects              | is_nda_required             | boolean                     |                          | YES         | false
+ projects              | project_is_public           | boolean                     |                          | YES         | false
+ projects              | outcome                     | jsonb                       |                          | YES         | 
+ projects              | request_type                | character varying           |                          | YES         | 'PROPOSAL'::character varying
+ projects              | job_walk_at                 | timestamp without time zone |                          | YES         | 
+ projects              | rfis_due_at                 | timestamp without time zone |                          | YES         | 
+ projects              | expected_start_at           | timestamp without time zone |                          | YES         | 
+ projects              | expected_finish_at          | timestamp without time zone |                          | YES         | 
+ projects              | invited_at                  | timestamp without time zone |                          | YES         | 
+ projects              | trade_name                  | character varying           |                          | YES         | 'Unknown'::character varying
+ projects              | project_size                | integer                     |                          | YES         | 
+ projects              | project_information         | text                        |                          | YES         | ''::text
+ projects              | trade_specific_instructions | text                        |                          | YES         | 
+ projects              | architect                   | character varying           |                          | YES         | 
+ projects              | engineer                    | character varying           |                          | YES         | 
+ projects              | property_owner              | character varying           |                          | YES         | 
+ projects              | property_tenant             | character varying           |                          | YES         | 
+ projects              | decline_reasons             | jsonb                       |                          | YES         | 
+ projects              | additional_info             | text                        |                          | YES         | 
+ projects              | priority                    | character varying           |                          | YES         | 'UNKNOWN'::character varying
+ projects              | market_sector               | character varying           |                          | YES         | 'NONE'::character varying
+ projects              | rom                         | numeric                     |                          | YES         | 
+ projects              | win_probability             | numeric                     |                          | YES         | 
+ projects              | follow_up_at                | timestamp without time zone |                          | YES         | 
+ projects              | contract_start_at           | timestamp without time zone |                          | YES         | 
+ projects              | owning_office_id            | character varying           |                       24 | YES         | 
+ projects              | is_sealed_bidding           | boolean                     |                          | YES         | false
+ projects              | project_number              | character varying           |                      100 | YES         | 
+ projects              | client_company_id           | integer                     |                          | YES         | 
+ projects              | client_lead_id              | integer                     |                          | YES         | 
+ projects              | client_office_id            | character varying           |                      255 | YES         | 
+ projects              | submission_state            | character varying           |                       50 | YES         | 
+ projects              | due_at                      | timestamp with time zone    |                          | YES         | 
+ projects              | location_country            | character varying           |                       10 | YES         | 
+ projects              | location_state              | character varying           |                       50 | YES         | 
+ projects              | location_city               | character varying           |                      100 | YES         | 
+ projects              | location_street_number      | character varying           |                       20 | YES         | 
+ projects              | location_street_name        | character varying           |                      255 | YES         | 
+ projects              | location_suite              | character varying           |                       50 | YES         | 
+ projects              | location_zip                | character varying           |                       20 | YES         | 
+ projects              | location_complete           | text                        |                          | YES         | 
+ projects              | location_latitude           | numeric                     |                          | YES         | 
+ projects              | location_longitude          | numeric                     |                          | YES         | 
+ projects              | hex_id                      | character varying           |                        8 | YES         | 
+ projects              | parent_hex_id               | character varying           |                        8 | YES         | 

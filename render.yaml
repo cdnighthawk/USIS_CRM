@@ -1,0 +1,89 @@
+# Render.com Blueprint for USIS CRM Beta
+services:
+  - type: web
+    name: usis-crm-api
+    runtime: python
+    plan: starter
+    rootDir: usis-crm/backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 2 --threads 4 --worker-class gevent --timeout 120
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: usis-crm-db
+          property: connectionString
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FLASK_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "0"
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URL
+        sync: false
+      - key: LOCAL_AI_BASE_URL
+        sync: false
+      - key: GROK_API_KEY
+        sync: false
+      - key: GROK_MODEL
+        value: grok-4-1-fast-non-reasoning
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USERNAME
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: SMTP_FROM_EMAIL
+        sync: false
+      - key: SMTP_USE_TLS
+        value: "true"
+      - key: CELERY_BROKER_URL
+        sync: false
+      - key: CELERY_RESULT_BACKEND
+        sync: false
+      - key: UPLOAD_PATH
+        value: ./uploads
+      - key: MAX_FILE_SIZE
+        value: "10485760"
+      - key: BC_CLIENT_ID
+        sync: false
+      - key: BC_CLIENT_SECRET
+        sync: false
+      - key: BC_REDIRECT_URI
+        sync: false
+      - key: BC_API_BASE_URL
+        value: https://api.buildingconnected.com
+      - key: PROJECT_DEBUG
+        value: "false"
+
+  - type: static_site
+    name: usis-crm-web
+    runtime: static
+    rootDir: usis-crm/frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    autoDeployTrigger: commit
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          name: usis-crm-api
+          type: web
+          property: host
+      - key: VITE_APP_ENV
+        value: production
+      - key: VITE_OFFLINE_BANNER
+        value: "Crew beta ready – PWA + offlineSync."
+
+databases:
+  - name: usis-crm-db
+    plan: starter
+    databaseName: usis_crm
+    user: usis_crm
+    postgresMajorVersion: "16"

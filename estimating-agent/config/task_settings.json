@@ -1,0 +1,13 @@
+{
+  "extract_text_and_tables": true,
+  "identify_drawing_refs": true,
+  "flag_quantities": true,
+  "flag_ambiguities": true,
+  "extract_submittals_qa": true,
+  "check_alternates_allowances": true,
+  "check_bonding_schedule": true,
+  "identify_cost_drivers": true,
+  "generate_summary": true,
+  "unit_price_placeholders": true,
+  "evaluate_go_no_go": true
+}

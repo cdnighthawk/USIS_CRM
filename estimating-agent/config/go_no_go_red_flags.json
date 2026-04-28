@@ -1,0 +1,16 @@
+[
+  {"phrase": "prevailing wage", "severity": "high"},
+  {"phrase": "Davis-Bacon", "severity": "high"},
+  {"phrase": "DBRA", "severity": "high"},
+  {"phrase": "project labor agreement", "severity": "high"},
+  {"phrase": "PLA", "severity": "medium"},
+  {"phrase": "union labor", "severity": "medium"},
+  {"phrase": "night work", "severity": "medium"},
+  {"phrase": "weekend work", "severity": "medium"},
+  {"phrase": "asbestos abatement", "severity": "high"},
+  {"phrase": "lead abatement", "severity": "high"},
+  {"phrase": "hazardous materials abatement", "severity": "high"},
+  {"phrase": "NIC certified", "severity": "medium"},
+  {"phrase": "factory certified installer", "severity": "medium"},
+  {"phrase": "manufacturer trained", "severity": "medium"}
+]

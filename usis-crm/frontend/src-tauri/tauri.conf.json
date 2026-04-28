@@ -1,0 +1,77 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "USISPDF DPF Viewer",
+  "version": "1.0.0",
+  "identifier": "com.usis.usispdf.dpfviewer",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:3000",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "USISPDF DPF Viewer",
+        "width": 1600,
+        "height": 1000,
+        "minWidth": 1200,
+        "minHeight": 760,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "msi", "dmg", "appimage", "deb"],
+    "category": "Productivity",
+    "shortDescription": "Professional PDF drawing viewer and digital takeoff platform for preconstruction teams.",
+    "longDescription": "USISPDF / DPF Viewer delivers fast drawing navigation, calibrated measurements, digital signatures, takeoff workflows, and project-ready output for estimators.",
+    "copyright": "© 2026 USIS Construction",
+    "publisher": "USIS Construction",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/256x256.png",
+      "icons/512x512.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "displayLanguageSelector": true,
+        "startMenuFolder": "USISPDF",
+        "installerHooks": null
+      },
+      "wix": {
+        "language": ["en-US"]
+      }
+    },
+    "macOS": {
+      "minimumSystemVersion": "12.0",
+      "signingIdentity": "REPLACE_WITH_SIGNING_IDENTITY",
+      "providerShortName": "REPLACE_WITH_TEAM_SHORT_NAME"
+    },
+    "linux": {
+      "appimage": {
+        "bundleMediaFramework": false
+      },
+      "deb": {
+        "depends": ["libwebkit2gtk-4.1-0", "libgtk-3-0"]
+      }
+    },
+    "createUpdaterArtifacts": false
+  },
+  "plugins": {
+    "updater": {
+      "active": true,
+      "pubkey": "REPLACE_WITH_TAURI_UPDATER_PUBLIC_KEY",
+      "endpoints": [
+        "https://github.com/USIS-Construction/usispdf-dpf-viewer/releases/latest/download/latest.json"
+      ]
+    }
+  }
+}

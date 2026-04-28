@@ -1,0 +1,18 @@
+FastAPI==0.104.1
+Uvicorn[standard]==0.24.0
+httpx[http2]==0.25.0
+SQLAlchemy==2.0.23
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+structlog==23.2.0
+python-multipart==0.0.6
+aiofiles==23.2.1
+tenacity==8.2.3
+pytz==2023.3
+# Optional: PDF manipulation
+PyPDF2==3.0.1
+# Optional: AWS S3 support
+boto3==1.29.7
+# Optional: Database migrations
+alembic==1.12.1

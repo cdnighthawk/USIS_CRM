@@ -1,0 +1,51 @@
+#!/usr/bin/env node
+
+/**
+ * Load and display sample CRM leads data
+ * Reads from test_leads.csv without requiring a database
+ */
+
+const fs = require('fs');
+const path = require('path');
+
+console.log('\n🚀 CRM Sample Leads Loader\n');
+
+// Read CSV file
+const csvPath = path.join(__dirname, 'test_leads.csv');
+const csvContent = fs.readFileSync(csvPath, 'utf-8');
+const lines = csvContent.trim().split('\n');
+
+// Parse header
+const headers = lines[0].split(',');
+console.log(`📋 Headers: ${headers.join(', ')}\n`);
+
+// Parse data rows
+const leads = lines.slice(1).map(line => {
+  const values = line.split(',');
+  const lead = {};
+  headers.forEach((header, index) => {
+    lead[header.trim()] = values[index]?.trim() || null;
+  });
+  return lead;
+});
+
+// Display leads
+console.log(`📦 Found ${leads.length} sample leads:\n`);
+console.log('─'.repeat(100));
+
+leads.forEach((lead, index) => {
+  console.log(`\n${index + 1}. ${lead.name}`);
+  console.log(`   Project ID:      ${lead.project_id}`);
+  console.log(`   Client:          ${lead.client}`);
+  console.log(`   Status:          ${lead.status}`);
+  console.log(`   Submission:      ${lead.submission_state}`);
+});
+
+console.log('\n' + '─'.repeat(100));
+console.log(`\n✅ Sample data loaded successfully!\n`);
+
+// Show next steps
+console.log('📌 Next steps:');
+console.log('   1. Start PostgreSQL service');
+console.log('   2. Create databases: crmdb and crm_leads');
+console.log('   3. Run: node migrations/migrate_leads_simple_fields.js\n');

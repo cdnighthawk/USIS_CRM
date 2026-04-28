@@ -1,0 +1,11 @@
+{
+  "name": "USIS Construction CRM",
+  "short_name": "USIS CRM",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#7c3aed",
+  "description": "Mobile-first construction CRM with offline field ops support.",
+  "icons": []
+}

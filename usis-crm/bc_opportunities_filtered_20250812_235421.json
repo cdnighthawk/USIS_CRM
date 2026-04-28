@@ -1,0 +1,3575 @@
+{
+  "data": [
+    {
+      "id": "689bd3dd9371907f15752bdb",
+      "attributes": {
+        "id": "689bd3dd9371907f15752bdb",
+        "name": "LensCrafters #98 Persimmon Place Dublin, CA  ",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "54b414763fa7540400199438",
+            "name": "Solex Contracting, Inc."
+          },
+          "lead": {
+            "id": "57e5b3ed1333f10f00d3eea4",
+            "email": "retailbids@solexcontracting.com",
+            "firstName": "Retail",
+            "lastName": "Bids",
+            "phoneNumber": "+1 951-308-1706"
+          },
+          "office": {
+            "id": "54b414763fa7540400199437",
+            "name": "Temecula",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "Remington Avenue",
+              "streetNumber": "42146",
+              "suite": null,
+              "city": "Temecula",
+              "zip": "92590",
+              "complete": "42146 Remington Ave, Temecula, CA 92590, USA",
+              "coords": {
+                "lat": 33.5137704,
+                "lng": -117.1774451
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T23:53:01.473Z",
+        "updatedAt": "2025-08-12T23:55:58.547Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-21T19:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": "2025-10-06T19:00:00.000Z",
+        "expectedFinishAt": "2025-12-05T20:00:00.000Z",
+        "invitedAt": "2025-08-12T23:55:17.975Z",
+        "tradeName": "Fire Extinguishers & Cabinets",
+        "projectSize": 3786,
+        "projectInformation": "<div>Build out of a LensCrafters  retail store. </div><br /><div>Scope to include:</div><ul><li>Demolition</li><li>Concrete saw cutting</li><li>Insulation</li><li>Roofing</li><li>Doors &amp; Hardware</li><li>QMI Security Grille</li><li>Framing &amp; Drywall</li><li>Acoustical ceiling</li><li>Flooring</li><li>Paint &amp; Wallcovering</li><li>Fire extinguishers</li><li>Awnings</li><li>Bath accessories</li><li>Mirrors</li><li>Fire Sprinkler &amp; Alarm</li><li>Plumbing </li><li>HVAC</li><li>Electrical </li><li>Low Voltage</li></ul><br />",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Dublin Boulevard",
+          "streetNumber": "5282",
+          "suite": "",
+          "city": "Dublin",
+          "zip": "94568",
+          "complete": "5282 Dublin Boulevard, Dublin, CA 94568, United States of America",
+          "coords": {
+            "lat": 37.7056431,
+            "lng": -121.8915029
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": null,
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "LensCrafters #98 Persimmon Place Dublin, CA  ",
+          "dueAt": "2025-08-21T19:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": "2025-10-06T19:00:00.000Z",
+          "expectedFinishAt": "2025-12-05T20:00:00.000Z",
+          "tradeName": "Fire Extinguishers & Cabinets",
+          "projectSize": 3786,
+          "projectInformation": "<div>Build out of a LensCrafters  retail store. </div><br /><div>Scope to include:</div><ul><li>Demolition</li><li>Concrete saw cutting</li><li>Insulation</li><li>Roofing</li><li>Doors &amp; Hardware</li><li>QMI Security Grille</li><li>Framing &amp; Drywall</li><li>Acoustical ceiling</li><li>Flooring</li><li>Paint &amp; Wallcovering</li><li>Fire extinguishers</li><li>Awnings</li><li>Bath accessories</li><li>Mirrors</li><li>Fire Sprinkler &amp; Alarm</li><li>Plumbing </li><li>HVAC</li><li>Electrical </li><li>Low Voltage</li></ul><br />",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Dublin Boulevard",
+            "streetNumber": "5282",
+            "suite": "",
+            "city": "Dublin",
+            "zip": "94568",
+            "complete": "5282 Dublin Boulevard, Dublin, CA 94568, United States of America",
+            "coords": {
+              "lat": 37.7056431,
+              "lng": -121.8915029
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": null
+        }
+      }
+    },
+    {
+      "id": "689bd3c89921a832b9b27480",
+      "attributes": {
+        "id": "689bd3c89921a832b9b27480",
+        "name": "LensCrafters #98 Persimmon Place Dublin, CA  ",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "54b414763fa7540400199438",
+            "name": "Solex Contracting, Inc."
+          },
+          "lead": {
+            "id": "57e5b3ed1333f10f00d3eea4",
+            "email": "retailbids@solexcontracting.com",
+            "firstName": "Retail",
+            "lastName": "Bids",
+            "phoneNumber": "+1 951-308-1706"
+          },
+          "office": {
+            "id": "54b414763fa7540400199437",
+            "name": "Temecula",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "Remington Avenue",
+              "streetNumber": "42146",
+              "suite": null,
+              "city": "Temecula",
+              "zip": "92590",
+              "complete": "42146 Remington Ave, Temecula, CA 92590, USA",
+              "coords": {
+                "lat": 33.5137704,
+                "lng": -117.1774451
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T23:52:40.536Z",
+        "updatedAt": "2025-08-12T23:55:40.684Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-21T19:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": "2025-10-06T19:00:00.000Z",
+        "expectedFinishAt": "2025-12-05T20:00:00.000Z",
+        "invitedAt": "2025-08-12T23:55:17.975Z",
+        "tradeName": "Bathroom Accessories",
+        "projectSize": 3786,
+        "projectInformation": "<div>Build out of a LensCrafters  retail store. </div><br /><div>Scope to include:</div><ul><li>Demolition</li><li>Concrete saw cutting</li><li>Insulation</li><li>Roofing</li><li>Doors &amp; Hardware</li><li>QMI Security Grille</li><li>Framing &amp; Drywall</li><li>Acoustical ceiling</li><li>Flooring</li><li>Paint &amp; Wallcovering</li><li>Fire extinguishers</li><li>Awnings</li><li>Bath accessories</li><li>Mirrors</li><li>Fire Sprinkler &amp; Alarm</li><li>Plumbing </li><li>HVAC</li><li>Electrical </li><li>Low Voltage</li></ul><br />",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Dublin Boulevard",
+          "streetNumber": "5282",
+          "suite": "",
+          "city": "Dublin",
+          "zip": "94568",
+          "complete": "5282 Dublin Boulevard, Dublin, CA 94568, United States of America",
+          "coords": {
+            "lat": 37.7056431,
+            "lng": -121.8915029
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": null,
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "LensCrafters #98 Persimmon Place Dublin, CA  ",
+          "dueAt": "2025-08-21T19:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": "2025-10-06T19:00:00.000Z",
+          "expectedFinishAt": "2025-12-05T20:00:00.000Z",
+          "tradeName": "Bathroom Accessories",
+          "projectSize": 3786,
+          "projectInformation": "<div>Build out of a LensCrafters  retail store. </div><br /><div>Scope to include:</div><ul><li>Demolition</li><li>Concrete saw cutting</li><li>Insulation</li><li>Roofing</li><li>Doors &amp; Hardware</li><li>QMI Security Grille</li><li>Framing &amp; Drywall</li><li>Acoustical ceiling</li><li>Flooring</li><li>Paint &amp; Wallcovering</li><li>Fire extinguishers</li><li>Awnings</li><li>Bath accessories</li><li>Mirrors</li><li>Fire Sprinkler &amp; Alarm</li><li>Plumbing </li><li>HVAC</li><li>Electrical </li><li>Low Voltage</li></ul><br />",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Dublin Boulevard",
+            "streetNumber": "5282",
+            "suite": "",
+            "city": "Dublin",
+            "zip": "94568",
+            "complete": "5282 Dublin Boulevard, Dublin, CA 94568, United States of America",
+            "coords": {
+              "lat": 37.7056431,
+              "lng": -121.8915029
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": null
+        }
+      }
+    },
+    {
+      "id": "689bd2494eee059a25476ec6",
+      "attributes": {
+        "id": "689bd2494eee059a25476ec6",
+        "name": "Second & Seneca - L22 Amenity",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "54a247bb96a6a404003fd3be",
+            "name": "GLY Construction"
+          },
+          "lead": {
+            "id": "67534e8c1215fb0035ab6084",
+            "email": "ryan.bradley@gly.com",
+            "firstName": "Ryan",
+            "lastName": "Bradley",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "654d1e2491d487004a343192",
+            "name": "GLY Interiors + Special Projects",
+            "location": {
+              "country": "US",
+              "state": "WA",
+              "streetName": "Southeast Eastgate Way",
+              "streetNumber": "14432",
+              "suite": "Suite 300",
+              "city": "Bellevue",
+              "zip": "98007",
+              "complete": "14432 Southeast Eastgate Way, Suite 300, Bellevue, WA 98007, United States of America",
+              "coords": {
+                "lat": 47.5801236,
+                "lng": -122.1471497
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T23:46:17.783Z",
+        "updatedAt": "2025-08-13T01:44:39.551Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-27T19:00:00.000Z",
+        "jobWalkAt": "2025-08-15T14:00:00.000Z",
+        "rfisDueAt": "2025-08-21T00:00:00.000Z",
+        "expectedStartAt": "2025-09-29T19:00:00.000Z",
+        "expectedFinishAt": "2026-04-10T19:00:00.000Z",
+        "invitedAt": "2025-08-13T01:31:48.043Z",
+        "tradeName": "Toilet Accessories",
+        "projectSize": 12583,
+        "projectInformation": "<div>Conversion of private office space and exterior roof deck to Building Amenity Floor and Exterior Lounge.</div>",
+        "location": {
+          "country": "US",
+          "state": "WA",
+          "streetName": "2nd Avenue",
+          "streetNumber": "1191",
+          "suite": "",
+          "city": "Seattle",
+          "zip": "98101",
+          "complete": "1191 2nd Avenue, Seattle, WA 98101, United States of America",
+          "coords": {
+            "lat": 47.6061676,
+            "lng": -122.3366717
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "Rapt",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Second & Seneca - L22 Amenity",
+          "dueAt": "2025-08-27T19:00:00.000Z",
+          "jobWalkAt": "2025-08-15T14:00:00.000Z",
+          "rfisDueAt": "2025-08-21T00:00:00.000Z",
+          "expectedStartAt": "2025-09-29T19:00:00.000Z",
+          "expectedFinishAt": "2026-04-10T19:00:00.000Z",
+          "tradeName": "Toilet Accessories",
+          "projectSize": 12583,
+          "projectInformation": "<div>Conversion of private office space and exterior roof deck to Building Amenity Floor and Exterior Lounge.</div>",
+          "location": {
+            "country": "US",
+            "state": "WA",
+            "streetName": "2nd Avenue",
+            "streetNumber": "1191",
+            "suite": "",
+            "city": "Seattle",
+            "zip": "98101",
+            "complete": "1191 2nd Avenue, Seattle, WA 98101, United States of America",
+            "coords": {
+              "lat": 47.6061676,
+              "lng": -122.3366717
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "Rapt"
+        }
+      }
+    },
+    {
+      "id": "689bd19f336cd2ae8801fe6d",
+      "attributes": {
+        "id": "689bd19f336cd2ae8801fe6d",
+        "name": "Second & Seneca - L22 Amenity",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "54a247bb96a6a404003fd3be",
+            "name": "GLY Construction"
+          },
+          "lead": {
+            "id": "67534e8c1215fb0035ab6084",
+            "email": "ryan.bradley@gly.com",
+            "firstName": "Ryan",
+            "lastName": "Bradley",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "654d1e2491d487004a343192",
+            "name": "GLY Interiors + Special Projects",
+            "location": {
+              "country": "US",
+              "state": "WA",
+              "streetName": "Southeast Eastgate Way",
+              "streetNumber": "14432",
+              "suite": "Suite 300",
+              "city": "Bellevue",
+              "zip": "98007",
+              "complete": "14432 Southeast Eastgate Way, Suite 300, Bellevue, WA 98007, United States of America",
+              "coords": {
+                "lat": 47.5801236,
+                "lng": -122.1471497
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T23:43:27.865Z",
+        "updatedAt": "2025-08-13T01:44:39.551Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-27T19:00:00.000Z",
+        "jobWalkAt": "2025-08-15T14:00:00.000Z",
+        "rfisDueAt": "2025-08-21T00:00:00.000Z",
+        "expectedStartAt": "2025-09-29T19:00:00.000Z",
+        "expectedFinishAt": "2026-04-10T19:00:00.000Z",
+        "invitedAt": "2025-08-13T01:31:48.043Z",
+        "tradeName": "Toilet Partitions",
+        "projectSize": 12583,
+        "projectInformation": "<div>Conversion of private office space and exterior roof deck to Building Amenity Floor and Exterior Lounge.</div>",
+        "location": {
+          "country": "US",
+          "state": "WA",
+          "streetName": "2nd Avenue",
+          "streetNumber": "1191",
+          "suite": "",
+          "city": "Seattle",
+          "zip": "98101",
+          "complete": "1191 2nd Avenue, Seattle, WA 98101, United States of America",
+          "coords": {
+            "lat": 47.6061676,
+            "lng": -122.3366717
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "Rapt",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Second & Seneca - L22 Amenity",
+          "dueAt": "2025-08-27T19:00:00.000Z",
+          "jobWalkAt": "2025-08-15T14:00:00.000Z",
+          "rfisDueAt": "2025-08-21T00:00:00.000Z",
+          "expectedStartAt": "2025-09-29T19:00:00.000Z",
+          "expectedFinishAt": "2026-04-10T19:00:00.000Z",
+          "tradeName": "Toilet Partitions",
+          "projectSize": 12583,
+          "projectInformation": "<div>Conversion of private office space and exterior roof deck to Building Amenity Floor and Exterior Lounge.</div>",
+          "location": {
+            "country": "US",
+            "state": "WA",
+            "streetName": "2nd Avenue",
+            "streetNumber": "1191",
+            "suite": "",
+            "city": "Seattle",
+            "zip": "98101",
+            "complete": "1191 2nd Avenue, Seattle, WA 98101, United States of America",
+            "coords": {
+              "lat": 47.6061676,
+              "lng": -122.3366717
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "Rapt"
+        }
+      }
+    },
+    {
+      "id": "689bcf08a96477e257525293",
+      "attributes": {
+        "id": "689bcf08a96477e257525293",
+        "name": "CAVA Store #617 | Monrovia, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "629e0345ecf617582a6d002b",
+            "name": "Gray West Construction Inc. "
+          },
+          "lead": {
+            "id": "66bcdeba1c25c40041585620",
+            "email": "nferguson@graywc.com",
+            "firstName": "Nate",
+            "lastName": "Ferguson",
+            "phoneNumber": "+1 657-427-0759"
+          },
+          "office": {
+            "id": "629e0345ecf617582a6d0039",
+            "name": "Gray West Construction Inc.",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "2070 N. Tustin Ave., 2nd Floor",
+              "streetNumber": null,
+              "suite": null,
+              "city": "Santa Ana",
+              "zip": "92705",
+              "complete": "2070 N. Tustin Ave., 2nd Floor, Santa Ana, CA 92705, United States of America",
+              "coords": {
+                "lat": 33.7637007,
+                "lng": -117.8361111
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T23:32:24.465Z",
+        "updatedAt": "2025-08-12T23:41:33.946Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-26T21:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T23:35:22.217Z",
+        "tradeName": "Fire Extinguishers",
+        "projectSize": 2175,
+        "projectInformation": "<div>Please reach out to Nate Ferguson with any questions.</div><div>nferguson@graywc.com</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "West Huntington Drive",
+          "streetNumber": "602",
+          "suite": "",
+          "city": "Monrovia",
+          "zip": "91016",
+          "complete": "602 West Huntington Drive, Monrovia, CA 91016, United States of America",
+          "coords": {
+            "lat": 34.1398442,
+            "lng": -118.0123118
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "RED Architectural",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "CAVA Store #617 | Monrovia, CA",
+          "dueAt": "2025-08-26T21:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Fire Extinguishers",
+          "projectSize": 2175,
+          "projectInformation": "<div>Please reach out to Nate Ferguson with any questions.</div><div>nferguson@graywc.com</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "West Huntington Drive",
+            "streetNumber": "602",
+            "suite": "",
+            "city": "Monrovia",
+            "zip": "91016",
+            "complete": "602 West Huntington Drive, Monrovia, CA 91016, United States of America",
+            "coords": {
+              "lat": 34.1398442,
+              "lng": -118.0123118
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "RED Architectural"
+        }
+      }
+    },
+    {
+      "id": "689bcef34eee059a254740cf",
+      "attributes": {
+        "id": "689bcef34eee059a254740cf",
+        "name": "CAVA Store #617 | Monrovia, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "629e0345ecf617582a6d002b",
+            "name": "Gray West Construction Inc. "
+          },
+          "lead": {
+            "id": "66bcdeba1c25c40041585620",
+            "email": "nferguson@graywc.com",
+            "firstName": "Nate",
+            "lastName": "Ferguson",
+            "phoneNumber": "+1 657-427-0759"
+          },
+          "office": {
+            "id": "629e0345ecf617582a6d0039",
+            "name": "Gray West Construction Inc.",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "2070 N. Tustin Ave., 2nd Floor",
+              "streetNumber": null,
+              "suite": null,
+              "city": "Santa Ana",
+              "zip": "92705",
+              "complete": "2070 N. Tustin Ave., 2nd Floor, Santa Ana, CA 92705, United States of America",
+              "coords": {
+                "lat": 33.7637007,
+                "lng": -117.8361111
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T23:32:03.054Z",
+        "updatedAt": "2025-08-12T23:41:33.946Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-26T21:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T23:35:22.217Z",
+        "tradeName": "Toilet Partitions & Bathroom Accessories",
+        "projectSize": 2175,
+        "projectInformation": "<div>Please reach out to Nate Ferguson with any questions.</div><div>nferguson@graywc.com</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "West Huntington Drive",
+          "streetNumber": "602",
+          "suite": "",
+          "city": "Monrovia",
+          "zip": "91016",
+          "complete": "602 West Huntington Drive, Monrovia, CA 91016, United States of America",
+          "coords": {
+            "lat": 34.1398442,
+            "lng": -118.0123118
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "RED Architectural",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "CAVA Store #617 | Monrovia, CA",
+          "dueAt": "2025-08-26T21:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Toilet Partitions & Bathroom Accessories",
+          "projectSize": 2175,
+          "projectInformation": "<div>Please reach out to Nate Ferguson with any questions.</div><div>nferguson@graywc.com</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "West Huntington Drive",
+            "streetNumber": "602",
+            "suite": "",
+            "city": "Monrovia",
+            "zip": "91016",
+            "complete": "602 West Huntington Drive, Monrovia, CA 91016, United States of America",
+            "coords": {
+              "lat": 34.1398442,
+              "lng": -118.0123118
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "RED Architectural"
+        }
+      }
+    },
+    {
+      "id": "689bcda12804591d9c1ed0a5",
+      "attributes": {
+        "id": "689bcda12804591d9c1ed0a5",
+        "name": "CAVA Store #617 | Monrovia, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "629e0345ecf617582a6d002b",
+            "name": "Gray West Construction Inc. "
+          },
+          "lead": {
+            "id": "66bcdeba1c25c40041585620",
+            "email": "nferguson@graywc.com",
+            "firstName": "Nate",
+            "lastName": "Ferguson",
+            "phoneNumber": "+1 657-427-0759"
+          },
+          "office": {
+            "id": "629e0345ecf617582a6d0039",
+            "name": "Gray West Construction Inc.",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "2070 N. Tustin Ave., 2nd Floor",
+              "streetNumber": null,
+              "suite": null,
+              "city": "Santa Ana",
+              "zip": "92705",
+              "complete": "2070 N. Tustin Ave., 2nd Floor, Santa Ana, CA 92705, United States of America",
+              "coords": {
+                "lat": 33.7637007,
+                "lng": -117.8361111
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T23:26:24.524Z",
+        "updatedAt": "2025-08-12T23:41:33.946Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-26T21:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T23:35:22.217Z",
+        "tradeName": "FRP",
+        "projectSize": 2175,
+        "projectInformation": "<div>Please reach out to Nate Ferguson with any questions.</div><div>nferguson@graywc.com</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "West Huntington Drive",
+          "streetNumber": "602",
+          "suite": "",
+          "city": "Monrovia",
+          "zip": "91016",
+          "complete": "602 West Huntington Drive, Monrovia, CA 91016, United States of America",
+          "coords": {
+            "lat": 34.1398442,
+            "lng": -118.0123118
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "RED Architectural",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "CAVA Store #617 | Monrovia, CA",
+          "dueAt": "2025-08-26T21:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "FRP",
+          "projectSize": 2175,
+          "projectInformation": "<div>Please reach out to Nate Ferguson with any questions.</div><div>nferguson@graywc.com</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "West Huntington Drive",
+            "streetNumber": "602",
+            "suite": "",
+            "city": "Monrovia",
+            "zip": "91016",
+            "complete": "602 West Huntington Drive, Monrovia, CA 91016, United States of America",
+            "coords": {
+              "lat": 34.1398442,
+              "lng": -118.0123118
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "RED Architectural"
+        }
+      }
+    },
+    {
+      "id": "689bc3912b449f3cce789925",
+      "attributes": {
+        "id": "689bc3912b449f3cce789925",
+        "name": "City Lights - Bakersfield",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "59138d13ce945d0a00d26957",
+            "name": "Moorefield Construction Inc."
+          },
+          "lead": {
+            "id": "629f85216f2975006d9d87bc",
+            "email": "mrutledge@moorefieldconstruction.com",
+            "firstName": "Michael",
+            "lastName": "Rutledge",
+            "phoneNumber": "+1 714-972-0700"
+          },
+          "office": {
+            "id": "59a5bf6b898f5e0012c5d6e2",
+            "name": "Santa Ana",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": null,
+              "streetNumber": null,
+              "suite": null,
+              "city": "Santa Ana",
+              "zip": null,
+              "complete": "600 N Tustin Ave #210, Santa Ana, CA 92705, USA",
+              "coords": {
+                "lat": 33.750281,
+                "lng": -117.8346043
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:43:29.841Z",
+        "updatedAt": "2025-08-12T22:57:05.816Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-29T00:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-26T00:00:00.000Z",
+        "expectedStartAt": "2025-10-06T19:00:00.000Z",
+        "expectedFinishAt": "2027-02-05T20:00:00.000Z",
+        "invitedAt": "2025-08-12T22:56:57.188Z",
+        "tradeName": "Toilet Partitions & Bathroom Accessories",
+        "projectSize": 1500000,
+        "projectInformation": "<div>Construction of shells for seven (7) new single-story retail shop buildings and tenant improvements for Ross &amp; Marshall's. </div><br /><div><u>Site Development</u></div><ul><li>Offsite</li><li>Onsite</li></ul><br /><div><u>Building 1</u></div><ul><li>Major 1, 2, 3 - Shell</li><li>Major 3 - Ross T.I.</li></ul><br /><div><u>Building 2</u></div><ul><li>Major 4, 5, 6 - Shell</li><li>Major 6 - Marshall's T.I.</li></ul><br /><div><u>Building 3</u></div><ul><li>Major 7 - Shell</li></ul><br /><div><u>Building 4</u></div><ul><li>Major 8, 9, 10, 11 - Shell</li></ul><br /><div><u>Building 6</u></div><ul><li>Major 13 - Shell</li></ul><br /><div><u>Pad 2</u></div><ul><li>Pad 2 - Shell</li></ul><br /><div><u>Pad 4</u></div><ul><li>Pad 4 - Shell</li></ul><br /><div>* This project is Open Shop, non-Prevailing Wages *</div><div>* Please submit your bid through BuildingConnected or via email to <u>OCbids@moorefieldconstruction.com</u> *</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Mall View Road",
+          "streetNumber": "3000",
+          "suite": "",
+          "city": "Bakersfield",
+          "zip": "93306",
+          "complete": "3000 Mall View Road, Bakersfield, CA 93306, United States of America",
+          "coords": {
+            "lat": 35.3946865,
+            "lng": -118.9596405
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": null,
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "City Lights - Bakersfield",
+          "dueAt": "2025-08-29T00:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-26T00:00:00.000Z",
+          "expectedStartAt": "2025-10-06T19:00:00.000Z",
+          "expectedFinishAt": "2027-02-05T20:00:00.000Z",
+          "tradeName": "Toilet Partitions & Bathroom Accessories",
+          "projectSize": 1500000,
+          "projectInformation": "<div>Construction of shells for seven (7) new single-story retail shop buildings and tenant improvements for Ross &amp; Marshall's. </div><br /><div><u>Site Development</u></div><ul><li>Offsite</li><li>Onsite</li></ul><br /><div><u>Building 1</u></div><ul><li>Major 1, 2, 3 - Shell</li><li>Major 3 - Ross T.I.</li></ul><br /><div><u>Building 2</u></div><ul><li>Major 4, 5, 6 - Shell</li><li>Major 6 - Marshall's T.I.</li></ul><br /><div><u>Building 3</u></div><ul><li>Major 7 - Shell</li></ul><br /><div><u>Building 4</u></div><ul><li>Major 8, 9, 10, 11 - Shell</li></ul><br /><div><u>Building 6</u></div><ul><li>Major 13 - Shell</li></ul><br /><div><u>Pad 2</u></div><ul><li>Pad 2 - Shell</li></ul><br /><div><u>Pad 4</u></div><ul><li>Pad 4 - Shell</li></ul><br /><div>* This project is Open Shop, non-Prevailing Wages *</div><div>* Please submit your bid through BuildingConnected or via email to <u>OCbids@moorefieldconstruction.com</u> *</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Mall View Road",
+            "streetNumber": "3000",
+            "suite": "",
+            "city": "Bakersfield",
+            "zip": "93306",
+            "complete": "3000 Mall View Road, Bakersfield, CA 93306, United States of America",
+            "coords": {
+              "lat": 35.3946865,
+              "lng": -118.9596405
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": null
+        }
+      }
+    },
+    {
+      "id": "689bbe7cef65ff9ce4c6d714",
+      "attributes": {
+        "id": "689bbe7cef65ff9ce4c6d714",
+        "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5afb0c038c08580014f3a7c5",
+            "name": "Sevan Multi-Site Solutions"
+          },
+          "lead": {
+            "id": "6272b74b674b4202b899eb3d",
+            "email": "holly.miller@sevansolutions.com",
+            "firstName": "Holly",
+            "lastName": "Miller",
+            "phoneNumber": "+1 281-678-4272"
+          },
+          "office": {
+            "id": "5b71914ea6f2bd000fcb2f19",
+            "name": "Sevan Corporate Headquarters",
+            "location": {
+              "country": "US",
+              "state": "IL",
+              "streetName": "Highland Parkway",
+              "streetNumber": "3025",
+              "suite": "Suite 850",
+              "city": "Downers Grove",
+              "zip": "60515",
+              "complete": "3025 Highland Pkwy, Suite 850, Downers Grove, IL 60515, USA",
+              "coords": {
+                "lat": 41.8337456,
+                "lng": -88.00580630000002
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:21:48.709Z",
+        "updatedAt": "2025-08-12T23:28:34.339Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-26T17:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-18T17:00:00.000Z",
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:38:52.873Z",
+        "tradeName": "Specialties - Knox Box",
+        "projectSize": 35480,
+        "projectInformation": "<div>Frame 2 Finish &amp; Sevan Multisite Solutions have partnered to build the new Sunset Beach Hotel project.</div><br /><div>New construction concrete parking garage, structural steel/ wood framing structure to be built at 17145 Pacific Coast Highway. </div><br /><div>This ground up mixed-use project consists of 21,800 s.f. in 12 Hotel Units,  1,800 s.f of retail space, a swimming pool and hot tub.</div><br /><div>The project is in the tourist zone of Sunset Beach area of Huntington Beach</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Pacific Coast Highway",
+          "streetNumber": "17145",
+          "suite": "",
+          "city": "Huntington Beach",
+          "zip": "90742",
+          "complete": "17145 Pacific Coast Highway, Huntington Beach, CA 90742, United States of America",
+          "coords": {
+            "lat": 33.7129977,
+            "lng": -118.0650028
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "The Neiman Group",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+          "dueAt": "2025-08-26T17:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-18T17:00:00.000Z",
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Specialties - Knox Box",
+          "projectSize": 35480,
+          "projectInformation": "<div>Frame 2 Finish &amp; Sevan Multisite Solutions have partnered to build the new Sunset Beach Hotel project.</div><br /><div>New construction concrete parking garage, structural steel/ wood framing structure to be built at 17145 Pacific Coast Highway. </div><br /><div>This ground up mixed-use project consists of 21,800 s.f. in 12 Hotel Units,  1,800 s.f of retail space, a swimming pool and hot tub.</div><br /><div>The project is in the tourist zone of Sunset Beach area of Huntington Beach</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Pacific Coast Highway",
+            "streetNumber": "17145",
+            "suite": "",
+            "city": "Huntington Beach",
+            "zip": "90742",
+            "complete": "17145 Pacific Coast Highway, Huntington Beach, CA 90742, United States of America",
+            "coords": {
+              "lat": 33.7129977,
+              "lng": -118.0650028
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "The Neiman Group"
+        }
+      }
+    },
+    {
+      "id": "689bbe3ba11106d1ad1c3bb1",
+      "attributes": {
+        "id": "689bbe3ba11106d1ad1c3bb1",
+        "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5afb0c038c08580014f3a7c5",
+            "name": "Sevan Multi-Site Solutions"
+          },
+          "lead": {
+            "id": "6272b74b674b4202b899eb3d",
+            "email": "holly.miller@sevansolutions.com",
+            "firstName": "Holly",
+            "lastName": "Miller",
+            "phoneNumber": "+1 281-678-4272"
+          },
+          "office": {
+            "id": "5b71914ea6f2bd000fcb2f19",
+            "name": "Sevan Corporate Headquarters",
+            "location": {
+              "country": "US",
+              "state": "IL",
+              "streetName": "Highland Parkway",
+              "streetNumber": "3025",
+              "suite": "Suite 850",
+              "city": "Downers Grove",
+              "zip": "60515",
+              "complete": "3025 Highland Pkwy, Suite 850, Downers Grove, IL 60515, USA",
+              "coords": {
+                "lat": 41.8337456,
+                "lng": -88.00580630000002
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:20:43.599Z",
+        "updatedAt": "2025-08-12T23:28:34.339Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-26T17:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-18T17:00:00.000Z",
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:38:52.873Z",
+        "tradeName": "Fire Extinguishers & Cabinets",
+        "projectSize": 35480,
+        "projectInformation": "<div>Frame 2 Finish &amp; Sevan Multisite Solutions have partnered to build the new Sunset Beach Hotel project.</div><br /><div>New construction concrete parking garage, structural steel/ wood framing structure to be built at 17145 Pacific Coast Highway. </div><br /><div>This ground up mixed-use project consists of 21,800 s.f. in 12 Hotel Units,  1,800 s.f of retail space, a swimming pool and hot tub.</div><br /><div>The project is in the tourist zone of Sunset Beach area of Huntington Beach</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Pacific Coast Highway",
+          "streetNumber": "17145",
+          "suite": "",
+          "city": "Huntington Beach",
+          "zip": "90742",
+          "complete": "17145 Pacific Coast Highway, Huntington Beach, CA 90742, United States of America",
+          "coords": {
+            "lat": 33.7129977,
+            "lng": -118.0650028
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "The Neiman Group",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+          "dueAt": "2025-08-26T17:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-18T17:00:00.000Z",
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Fire Extinguishers & Cabinets",
+          "projectSize": 35480,
+          "projectInformation": "<div>Frame 2 Finish &amp; Sevan Multisite Solutions have partnered to build the new Sunset Beach Hotel project.</div><br /><div>New construction concrete parking garage, structural steel/ wood framing structure to be built at 17145 Pacific Coast Highway. </div><br /><div>This ground up mixed-use project consists of 21,800 s.f. in 12 Hotel Units,  1,800 s.f of retail space, a swimming pool and hot tub.</div><br /><div>The project is in the tourist zone of Sunset Beach area of Huntington Beach</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Pacific Coast Highway",
+            "streetNumber": "17145",
+            "suite": "",
+            "city": "Huntington Beach",
+            "zip": "90742",
+            "complete": "17145 Pacific Coast Highway, Huntington Beach, CA 90742, United States of America",
+            "coords": {
+              "lat": 33.7129977,
+              "lng": -118.0650028
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "The Neiman Group"
+        }
+      }
+    },
+    {
+      "id": "689bbd8b7cd4c112ead3bb7c",
+      "attributes": {
+        "id": "689bbd8b7cd4c112ead3bb7c",
+        "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5afb0c038c08580014f3a7c5",
+            "name": "Sevan Multi-Site Solutions"
+          },
+          "lead": {
+            "id": "6272b74b674b4202b899eb3d",
+            "email": "holly.miller@sevansolutions.com",
+            "firstName": "Holly",
+            "lastName": "Miller",
+            "phoneNumber": "+1 281-678-4272"
+          },
+          "office": {
+            "id": "5b71914ea6f2bd000fcb2f19",
+            "name": "Sevan Corporate Headquarters",
+            "location": {
+              "country": "US",
+              "state": "IL",
+              "streetName": "Highland Parkway",
+              "streetNumber": "3025",
+              "suite": "Suite 850",
+              "city": "Downers Grove",
+              "zip": "60515",
+              "complete": "3025 Highland Pkwy, Suite 850, Downers Grove, IL 60515, USA",
+              "coords": {
+                "lat": 41.8337456,
+                "lng": -88.00580630000002
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:17:47.222Z",
+        "updatedAt": "2025-08-12T23:28:34.339Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-26T17:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-18T17:00:00.000Z",
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:38:52.873Z",
+        "tradeName": "Toilet Partitions & Bathroom Accessories",
+        "projectSize": 35480,
+        "projectInformation": "<div>Frame 2 Finish &amp; Sevan Multisite Solutions have partnered to build the new Sunset Beach Hotel project.</div><br /><div>New construction concrete parking garage, structural steel/ wood framing structure to be built at 17145 Pacific Coast Highway. </div><br /><div>This ground up mixed-use project consists of 21,800 s.f. in 12 Hotel Units,  1,800 s.f of retail space, a swimming pool and hot tub.</div><br /><div>The project is in the tourist zone of Sunset Beach area of Huntington Beach</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Pacific Coast Highway",
+          "streetNumber": "17145",
+          "suite": "",
+          "city": "Huntington Beach",
+          "zip": "90742",
+          "complete": "17145 Pacific Coast Highway, Huntington Beach, CA 90742, United States of America",
+          "coords": {
+            "lat": 33.7129977,
+            "lng": -118.0650028
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "The Neiman Group",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+          "dueAt": "2025-08-26T17:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-18T17:00:00.000Z",
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Toilet Partitions & Bathroom Accessories",
+          "projectSize": 35480,
+          "projectInformation": "<div>Frame 2 Finish &amp; Sevan Multisite Solutions have partnered to build the new Sunset Beach Hotel project.</div><br /><div>New construction concrete parking garage, structural steel/ wood framing structure to be built at 17145 Pacific Coast Highway. </div><br /><div>This ground up mixed-use project consists of 21,800 s.f. in 12 Hotel Units,  1,800 s.f of retail space, a swimming pool and hot tub.</div><br /><div>The project is in the tourist zone of Sunset Beach area of Huntington Beach</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Pacific Coast Highway",
+            "streetNumber": "17145",
+            "suite": "",
+            "city": "Huntington Beach",
+            "zip": "90742",
+            "complete": "17145 Pacific Coast Highway, Huntington Beach, CA 90742, United States of America",
+            "coords": {
+              "lat": 33.7129977,
+              "lng": -118.0650028
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "The Neiman Group"
+        }
+      }
+    },
+    {
+      "id": "689bbc9971a5ae19b425cacc",
+      "attributes": {
+        "id": "689bbc9971a5ae19b425cacc",
+        "name": "Benihana's - San Jose",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5cc0d279626e910018116062",
+            "name": "GRAVES CONSTRUCTION GROUP SERVICES INC."
+          },
+          "lead": {
+            "id": "66bf703ebd32620035e28424",
+            "email": "morgan.mcdonough@gravesconstruction.com",
+            "firstName": "Morgan",
+            "lastName": "McDonough",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "5cc0d279626e910018116063",
+            "name": "Graves Headquarters",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "Burbank",
+              "streetNumber": "27162",
+              "suite": null,
+              "city": "Lake Forest",
+              "zip": "92610",
+              "complete": "27162 Burbank, Lake Forest, CA 92610, United States of America",
+              "coords": {
+                "lat": 33.6780915,
+                "lng": -117.6563415
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:13:44.652Z",
+        "updatedAt": "2025-08-12T22:20:01.898Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-25T19:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:19:05.338Z",
+        "tradeName": "FRP",
+        "projectSize": 6287,
+        "projectInformation": "<div>Private</div><div>No PW</div><div>Non Union</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Almaden Expressway",
+          "streetNumber": "5343",
+          "suite": "",
+          "city": "San Jose",
+          "zip": "95118",
+          "complete": "5343 Almaden Expressway, San Jose, CA 95118, United States of America",
+          "coords": {
+            "lat": 37.2524375,
+            "lng": -121.8760512
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": "<div>FRP as per plan</div>",
+        "architect": "Marc Wills Architect",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Benihana's - San Jose",
+          "dueAt": "2025-08-25T19:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "FRP",
+          "projectSize": 6287,
+          "projectInformation": "<div>Private</div><div>No PW</div><div>Non Union</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Almaden Expressway",
+            "streetNumber": "5343",
+            "suite": "",
+            "city": "San Jose",
+            "zip": "95118",
+            "complete": "5343 Almaden Expressway, San Jose, CA 95118, United States of America",
+            "coords": {
+              "lat": 37.2524375,
+              "lng": -121.8760512
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": "<div>FRP as per plan</div>",
+          "architect": "Marc Wills Architect"
+        }
+      }
+    },
+    {
+      "id": "689bbc6c511132254df66917",
+      "attributes": {
+        "id": "689bbc6c511132254df66917",
+        "name": "331 Utah Las Vegas",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5aeb464534ec40000fbe005d",
+            "name": "Kier Construction Corporation"
+          },
+          "lead": {
+            "id": "64ee6d45b2060700492d7fa0",
+            "email": "brody@kier.org",
+            "firstName": "Brody",
+            "lastName": "Browning",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "5aeb464534ec40000fbe005e",
+            "name": "Main Office",
+            "location": {
+              "country": "US",
+              "state": "UT",
+              "streetName": "Quincy Avenue",
+              "streetNumber": "3710",
+              "suite": null,
+              "city": "Ogden",
+              "zip": "84403",
+              "complete": "3710 Quincy Avenue, Ogden, UT 84403, United States of America",
+              "coords": {
+                "lat": 41.1956984,
+                "lng": -111.9566282
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:13:00.570Z",
+        "updatedAt": "2025-08-12T23:18:32.492Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-29T23:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-20T23:00:00.000Z",
+        "expectedStartAt": "2025-06-01T18:00:00.000Z",
+        "expectedFinishAt": "2027-03-31T18:00:00.000Z",
+        "invitedAt": "2025-08-12T23:17:17.395Z",
+        "tradeName": "Coated Wire Shelving",
+        "projectSize": 431550,
+        "projectInformation": "<div><b>BUILDING SCOPE OF WORK: </b></div><div>5 Stories wood frame over 2 level podium \u2013 Type III-A Wood Frame, I-A Podium. 80% lot coverage.</div><div>377 Units.</div><br /><div><b>SITE SCOPE OF WORK:</b>  Full Site Finishes</div><br /><div><b>SCHEDULE</b></div><div>This project is going to be a 20-21 month schedule.</div><br /><div><b>NOTES</b></div><div>This is a negotiated project.</div><ol><li>The Client has started, and this project will go      through the HUD process.</li><li>We are earnestly looking for Value Engineering / Cost      reduction strategies. All bids must be per the bidding documents, with      alternates available for savings.</li><li>All bids must have durations associated with the scope      of work you are providing.</li><li>Brody Browning (brody@kier.org)  will be the contact for this project.</li></ol><br /><div><b>We welcome new subcontractors to submit bid proposals for our projects. To ensure your bid is considered during the evaluation process, you must complete our prequalification. We have Partnered with COMPASS to streamline this process; however, your qualification status will be determined internally. Please use the following link to complete your prequalification: https://compass-app.com/?referral_code=dad52d6f-b82d-4b23-8296-1be247696b4f (There is no fee for prequalifying exclusively with Kier Construction. If you choose to share your prequalification information with other general contractors via COMPASS, an annual subscription fee applies).</b></div><br /><div><b>Please note: Material suppliers, testing, surveying, construction/final cleaning, and temporary facilities are exempt from the prequalification requirement.</b></div><br /><div><b>We encourage you to begin the prequalification process as soon as possible to ensure your bid proposal is evaluated efficiently. If you have any questions, please contact Lorelei at lorelei@kier.org or Shelley at shelley@kier.org.</b></div><br /><div><i>Kier Construction invites proposals from businesses that are registered as DBE/WBE/MBE or Section 3 participants. Our company is committed to providing equal employment opportunities to all bidders. </i></div><br /><div><i>All subcontractors will read and understand both The Kier Construction Safety Manual posted on kier.org and all OSHA regulations relative to the proposed project. Subcontractors are obligated thereof, will follow these requirements, and will convey them to all employees and sub-tier contractors assigned to the project.</i></div><br />",
+        "location": {
+          "country": "US",
+          "state": "NV",
+          "streetName": "West Utah Avenue",
+          "streetNumber": "311",
+          "suite": "",
+          "city": "Las Vegas",
+          "zip": "89102",
+          "complete": "311 West Utah Avenue, Las Vegas, NV 89102, United States of America",
+          "coords": {
+            "lat": 36.1531984,
+            "lng": -115.1574132
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "Humphreys & Partners Architects LP",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "331 Utah Las Vegas",
+          "dueAt": "2025-08-29T23:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-20T23:00:00.000Z",
+          "expectedStartAt": "2025-06-01T18:00:00.000Z",
+          "expectedFinishAt": "2027-03-31T18:00:00.000Z",
+          "tradeName": "Coated Wire Shelving",
+          "projectSize": 431550,
+          "projectInformation": "<div><b>BUILDING SCOPE OF WORK: </b></div><div>5 Stories wood frame over 2 level podium \u2013 Type III-A Wood Frame, I-A Podium. 80% lot coverage.</div><div>377 Units.</div><br /><div><b>SITE SCOPE OF WORK:</b>  Full Site Finishes</div><br /><div><b>SCHEDULE</b></div><div>This project is going to be a 20-21 month schedule.</div><br /><div><b>NOTES</b></div><div>This is a negotiated project.</div><ol><li>The Client has started, and this project will go      through the HUD process.</li><li>We are earnestly looking for Value Engineering / Cost      reduction strategies. All bids must be per the bidding documents, with      alternates available for savings.</li><li>All bids must have durations associated with the scope      of work you are providing.</li><li>Brody Browning (brody@kier.org)  will be the contact for this project.</li></ol><br /><div><b>We welcome new subcontractors to submit bid proposals for our projects. To ensure your bid is considered during the evaluation process, you must complete our prequalification. We have Partnered with COMPASS to streamline this process; however, your qualification status will be determined internally. Please use the following link to complete your prequalification: https://compass-app.com/?referral_code=dad52d6f-b82d-4b23-8296-1be247696b4f (There is no fee for prequalifying exclusively with Kier Construction. If you choose to share your prequalification information with other general contractors via COMPASS, an annual subscription fee applies).</b></div><br /><div><b>Please note: Material suppliers, testing, surveying, construction/final cleaning, and temporary facilities are exempt from the prequalification requirement.</b></div><br /><div><b>We encourage you to begin the prequalification process as soon as possible to ensure your bid proposal is evaluated efficiently. If you have any questions, please contact Lorelei at lorelei@kier.org or Shelley at shelley@kier.org.</b></div><br /><div><i>Kier Construction invites proposals from businesses that are registered as DBE/WBE/MBE or Section 3 participants. Our company is committed to providing equal employment opportunities to all bidders. </i></div><br /><div><i>All subcontractors will read and understand both The Kier Construction Safety Manual posted on kier.org and all OSHA regulations relative to the proposed project. Subcontractors are obligated thereof, will follow these requirements, and will convey them to all employees and sub-tier contractors assigned to the project.</i></div><br />",
+          "location": {
+            "country": "US",
+            "state": "NV",
+            "streetName": "West Utah Avenue",
+            "streetNumber": "311",
+            "suite": "",
+            "city": "Las Vegas",
+            "zip": "89102",
+            "complete": "311 West Utah Avenue, Las Vegas, NV 89102, United States of America",
+            "coords": {
+              "lat": 36.1531984,
+              "lng": -115.1574132
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "Humphreys & Partners Architects LP"
+        }
+      }
+    },
+    {
+      "id": "689bbbfcb5d2959a4d61afa3",
+      "attributes": {
+        "id": "689bbbfcb5d2959a4d61afa3",
+        "name": "331 Utah Las Vegas",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5aeb464534ec40000fbe005d",
+            "name": "Kier Construction Corporation"
+          },
+          "lead": {
+            "id": "64ee6d45b2060700492d7fa0",
+            "email": "brody@kier.org",
+            "firstName": "Brody",
+            "lastName": "Browning",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "5aeb464534ec40000fbe005e",
+            "name": "Main Office",
+            "location": {
+              "country": "US",
+              "state": "UT",
+              "streetName": "Quincy Avenue",
+              "streetNumber": "3710",
+              "suite": null,
+              "city": "Ogden",
+              "zip": "84403",
+              "complete": "3710 Quincy Avenue, Ogden, UT 84403, United States of America",
+              "coords": {
+                "lat": 41.1956984,
+                "lng": -111.9566282
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:11:08.846Z",
+        "updatedAt": "2025-08-12T23:18:32.360Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-29T23:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-20T23:00:00.000Z",
+        "expectedStartAt": "2025-06-01T18:00:00.000Z",
+        "expectedFinishAt": "2027-03-31T18:00:00.000Z",
+        "invitedAt": "2025-08-12T23:17:17.395Z",
+        "tradeName": "Postal Specialties",
+        "projectSize": 431550,
+        "projectInformation": "<div><b>BUILDING SCOPE OF WORK: </b></div><div>5 Stories wood frame over 2 level podium \u2013 Type III-A Wood Frame, I-A Podium. 80% lot coverage.</div><div>377 Units.</div><br /><div><b>SITE SCOPE OF WORK:</b>  Full Site Finishes</div><br /><div><b>SCHEDULE</b></div><div>This project is going to be a 20-21 month schedule.</div><br /><div><b>NOTES</b></div><div>This is a negotiated project.</div><ol><li>The Client has started, and this project will go      through the HUD process.</li><li>We are earnestly looking for Value Engineering / Cost      reduction strategies. All bids must be per the bidding documents, with      alternates available for savings.</li><li>All bids must have durations associated with the scope      of work you are providing.</li><li>Brody Browning (brody@kier.org)  will be the contact for this project.</li></ol><br /><div><b>We welcome new subcontractors to submit bid proposals for our projects. To ensure your bid is considered during the evaluation process, you must complete our prequalification. We have Partnered with COMPASS to streamline this process; however, your qualification status will be determined internally. Please use the following link to complete your prequalification: https://compass-app.com/?referral_code=dad52d6f-b82d-4b23-8296-1be247696b4f (There is no fee for prequalifying exclusively with Kier Construction. If you choose to share your prequalification information with other general contractors via COMPASS, an annual subscription fee applies).</b></div><br /><div><b>Please note: Material suppliers, testing, surveying, construction/final cleaning, and temporary facilities are exempt from the prequalification requirement.</b></div><br /><div><b>We encourage you to begin the prequalification process as soon as possible to ensure your bid proposal is evaluated efficiently. If you have any questions, please contact Lorelei at lorelei@kier.org or Shelley at shelley@kier.org.</b></div><br /><div><i>Kier Construction invites proposals from businesses that are registered as DBE/WBE/MBE or Section 3 participants. Our company is committed to providing equal employment opportunities to all bidders. </i></div><br /><div><i>All subcontractors will read and understand both The Kier Construction Safety Manual posted on kier.org and all OSHA regulations relative to the proposed project. Subcontractors are obligated thereof, will follow these requirements, and will convey them to all employees and sub-tier contractors assigned to the project.</i></div><br />",
+        "location": {
+          "country": "US",
+          "state": "NV",
+          "streetName": "West Utah Avenue",
+          "streetNumber": "311",
+          "suite": "",
+          "city": "Las Vegas",
+          "zip": "89102",
+          "complete": "311 West Utah Avenue, Las Vegas, NV 89102, United States of America",
+          "coords": {
+            "lat": 36.1531984,
+            "lng": -115.1574132
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "Humphreys & Partners Architects LP",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "331 Utah Las Vegas",
+          "dueAt": "2025-08-29T23:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-20T23:00:00.000Z",
+          "expectedStartAt": "2025-06-01T18:00:00.000Z",
+          "expectedFinishAt": "2027-03-31T18:00:00.000Z",
+          "tradeName": "Postal Specialties",
+          "projectSize": 431550,
+          "projectInformation": "<div><b>BUILDING SCOPE OF WORK: </b></div><div>5 Stories wood frame over 2 level podium \u2013 Type III-A Wood Frame, I-A Podium. 80% lot coverage.</div><div>377 Units.</div><br /><div><b>SITE SCOPE OF WORK:</b>  Full Site Finishes</div><br /><div><b>SCHEDULE</b></div><div>This project is going to be a 20-21 month schedule.</div><br /><div><b>NOTES</b></div><div>This is a negotiated project.</div><ol><li>The Client has started, and this project will go      through the HUD process.</li><li>We are earnestly looking for Value Engineering / Cost      reduction strategies. All bids must be per the bidding documents, with      alternates available for savings.</li><li>All bids must have durations associated with the scope      of work you are providing.</li><li>Brody Browning (brody@kier.org)  will be the contact for this project.</li></ol><br /><div><b>We welcome new subcontractors to submit bid proposals for our projects. To ensure your bid is considered during the evaluation process, you must complete our prequalification. We have Partnered with COMPASS to streamline this process; however, your qualification status will be determined internally. Please use the following link to complete your prequalification: https://compass-app.com/?referral_code=dad52d6f-b82d-4b23-8296-1be247696b4f (There is no fee for prequalifying exclusively with Kier Construction. If you choose to share your prequalification information with other general contractors via COMPASS, an annual subscription fee applies).</b></div><br /><div><b>Please note: Material suppliers, testing, surveying, construction/final cleaning, and temporary facilities are exempt from the prequalification requirement.</b></div><br /><div><b>We encourage you to begin the prequalification process as soon as possible to ensure your bid proposal is evaluated efficiently. If you have any questions, please contact Lorelei at lorelei@kier.org or Shelley at shelley@kier.org.</b></div><br /><div><i>Kier Construction invites proposals from businesses that are registered as DBE/WBE/MBE or Section 3 participants. Our company is committed to providing equal employment opportunities to all bidders. </i></div><br /><div><i>All subcontractors will read and understand both The Kier Construction Safety Manual posted on kier.org and all OSHA regulations relative to the proposed project. Subcontractors are obligated thereof, will follow these requirements, and will convey them to all employees and sub-tier contractors assigned to the project.</i></div><br />",
+          "location": {
+            "country": "US",
+            "state": "NV",
+            "streetName": "West Utah Avenue",
+            "streetNumber": "311",
+            "suite": "",
+            "city": "Las Vegas",
+            "zip": "89102",
+            "complete": "311 West Utah Avenue, Las Vegas, NV 89102, United States of America",
+            "coords": {
+              "lat": 36.1531984,
+              "lng": -115.1574132
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "Humphreys & Partners Architects LP"
+        }
+      }
+    },
+    {
+      "id": "689bbbb0b714cfcdc5e1f00d",
+      "attributes": {
+        "id": "689bbbb0b714cfcdc5e1f00d",
+        "name": "331 Utah Las Vegas",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5aeb464534ec40000fbe005d",
+            "name": "Kier Construction Corporation"
+          },
+          "lead": {
+            "id": "64ee6d45b2060700492d7fa0",
+            "email": "brody@kier.org",
+            "firstName": "Brody",
+            "lastName": "Browning",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "5aeb464534ec40000fbe005e",
+            "name": "Main Office",
+            "location": {
+              "country": "US",
+              "state": "UT",
+              "streetName": "Quincy Avenue",
+              "streetNumber": "3710",
+              "suite": null,
+              "city": "Ogden",
+              "zip": "84403",
+              "complete": "3710 Quincy Avenue, Ogden, UT 84403, United States of America",
+              "coords": {
+                "lat": 41.1956984,
+                "lng": -111.9566282
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T22:09:52.122Z",
+        "updatedAt": "2025-08-12T23:18:28.359Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-29T23:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-20T23:00:00.000Z",
+        "expectedStartAt": "2025-06-01T18:00:00.000Z",
+        "expectedFinishAt": "2027-03-31T18:00:00.000Z",
+        "invitedAt": "2025-08-12T23:17:17.395Z",
+        "tradeName": "Toilet & Bath Accessories",
+        "projectSize": 431550,
+        "projectInformation": "<div><b>BUILDING SCOPE OF WORK: </b></div><div>5 Stories wood frame over 2 level podium \u2013 Type III-A Wood Frame, I-A Podium. 80% lot coverage.</div><div>377 Units.</div><br /><div><b>SITE SCOPE OF WORK:</b>  Full Site Finishes</div><br /><div><b>SCHEDULE</b></div><div>This project is going to be a 20-21 month schedule.</div><br /><div><b>NOTES</b></div><div>This is a negotiated project.</div><ol><li>The Client has started, and this project will go      through the HUD process.</li><li>We are earnestly looking for Value Engineering / Cost      reduction strategies. All bids must be per the bidding documents, with      alternates available for savings.</li><li>All bids must have durations associated with the scope      of work you are providing.</li><li>Brody Browning (brody@kier.org)  will be the contact for this project.</li></ol><br /><div><b>We welcome new subcontractors to submit bid proposals for our projects. To ensure your bid is considered during the evaluation process, you must complete our prequalification. We have Partnered with COMPASS to streamline this process; however, your qualification status will be determined internally. Please use the following link to complete your prequalification: https://compass-app.com/?referral_code=dad52d6f-b82d-4b23-8296-1be247696b4f (There is no fee for prequalifying exclusively with Kier Construction. If you choose to share your prequalification information with other general contractors via COMPASS, an annual subscription fee applies).</b></div><br /><div><b>Please note: Material suppliers, testing, surveying, construction/final cleaning, and temporary facilities are exempt from the prequalification requirement.</b></div><br /><div><b>We encourage you to begin the prequalification process as soon as possible to ensure your bid proposal is evaluated efficiently. If you have any questions, please contact Lorelei at lorelei@kier.org or Shelley at shelley@kier.org.</b></div><br /><div><i>Kier Construction invites proposals from businesses that are registered as DBE/WBE/MBE or Section 3 participants. Our company is committed to providing equal employment opportunities to all bidders. </i></div><br /><div><i>All subcontractors will read and understand both The Kier Construction Safety Manual posted on kier.org and all OSHA regulations relative to the proposed project. Subcontractors are obligated thereof, will follow these requirements, and will convey them to all employees and sub-tier contractors assigned to the project.</i></div><br />",
+        "location": {
+          "country": "US",
+          "state": "NV",
+          "streetName": "West Utah Avenue",
+          "streetNumber": "311",
+          "suite": "",
+          "city": "Las Vegas",
+          "zip": "89102",
+          "complete": "311 West Utah Avenue, Las Vegas, NV 89102, United States of America",
+          "coords": {
+            "lat": 36.1531984,
+            "lng": -115.1574132
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "Humphreys & Partners Architects LP",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "331 Utah Las Vegas",
+          "dueAt": "2025-08-29T23:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-20T23:00:00.000Z",
+          "expectedStartAt": "2025-06-01T18:00:00.000Z",
+          "expectedFinishAt": "2027-03-31T18:00:00.000Z",
+          "tradeName": "Toilet & Bath Accessories",
+          "projectSize": 431550,
+          "projectInformation": "<div><b>BUILDING SCOPE OF WORK: </b></div><div>5 Stories wood frame over 2 level podium \u2013 Type III-A Wood Frame, I-A Podium. 80% lot coverage.</div><div>377 Units.</div><br /><div><b>SITE SCOPE OF WORK:</b>  Full Site Finishes</div><br /><div><b>SCHEDULE</b></div><div>This project is going to be a 20-21 month schedule.</div><br /><div><b>NOTES</b></div><div>This is a negotiated project.</div><ol><li>The Client has started, and this project will go      through the HUD process.</li><li>We are earnestly looking for Value Engineering / Cost      reduction strategies. All bids must be per the bidding documents, with      alternates available for savings.</li><li>All bids must have durations associated with the scope      of work you are providing.</li><li>Brody Browning (brody@kier.org)  will be the contact for this project.</li></ol><br /><div><b>We welcome new subcontractors to submit bid proposals for our projects. To ensure your bid is considered during the evaluation process, you must complete our prequalification. We have Partnered with COMPASS to streamline this process; however, your qualification status will be determined internally. Please use the following link to complete your prequalification: https://compass-app.com/?referral_code=dad52d6f-b82d-4b23-8296-1be247696b4f (There is no fee for prequalifying exclusively with Kier Construction. If you choose to share your prequalification information with other general contractors via COMPASS, an annual subscription fee applies).</b></div><br /><div><b>Please note: Material suppliers, testing, surveying, construction/final cleaning, and temporary facilities are exempt from the prequalification requirement.</b></div><br /><div><b>We encourage you to begin the prequalification process as soon as possible to ensure your bid proposal is evaluated efficiently. If you have any questions, please contact Lorelei at lorelei@kier.org or Shelley at shelley@kier.org.</b></div><br /><div><i>Kier Construction invites proposals from businesses that are registered as DBE/WBE/MBE or Section 3 participants. Our company is committed to providing equal employment opportunities to all bidders. </i></div><br /><div><i>All subcontractors will read and understand both The Kier Construction Safety Manual posted on kier.org and all OSHA regulations relative to the proposed project. Subcontractors are obligated thereof, will follow these requirements, and will convey them to all employees and sub-tier contractors assigned to the project.</i></div><br />",
+          "location": {
+            "country": "US",
+            "state": "NV",
+            "streetName": "West Utah Avenue",
+            "streetNumber": "311",
+            "suite": "",
+            "city": "Las Vegas",
+            "zip": "89102",
+            "complete": "311 West Utah Avenue, Las Vegas, NV 89102, United States of America",
+            "coords": {
+              "lat": 36.1531984,
+              "lng": -115.1574132
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "Humphreys & Partners Architects LP"
+        }
+      }
+    },
+    {
+      "id": "689bb91875dcee00ebc1edc8",
+      "attributes": {
+        "id": "689bb91875dcee00ebc1edc8",
+        "name": "Planet Fitness - Rapid City, SD",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "59ca87a7c0435c000dc47023",
+            "name": "EBS Construction Services, Inc DBA Empire Construction"
+          },
+          "lead": {
+            "id": "668c30ef73cec50057f4959f",
+            "email": "lanceb@gcempire.com",
+            "firstName": "Lance",
+            "lastName": "Bailey",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "59ca87a7c0435c000dc47024",
+            "name": "Empire Construction ",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "1570 E. Edinger Ave, Suite A",
+              "streetNumber": null,
+              "suite": "",
+              "city": "Santa Ana",
+              "zip": "92705",
+              "complete": "1570 E. Edinger Ave, Suite A, Santa Ana, CA 92705, United States of America",
+              "coords": {
+                "lat": 33.7264359,
+                "lng": -117.8481258
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T21:58:48.775Z",
+        "updatedAt": "2025-08-12T22:16:02.978Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-20T00:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:15:22.805Z",
+        "tradeName": "Bathroom Accessories & Partitions (Furnish & Install)",
+        "projectSize": 28660,
+        "projectInformation": "<div>This a Tenant Improvement of an existing building adding a new Planet Fitness Gym within. This Submittal includes Architectural, Plumbing, Mechanical, and Electrical Drawings. (Structural - RTU Reinforcement, Fire Sprinkler and Fire Alarm Drawings to be Submitted and Approved Under a Sperate Deferred Submittal at a Future Date Prior to any Deferred Submittal Work to Begin)</div>",
+        "location": {
+          "country": "US",
+          "state": "SD",
+          "streetName": "Haines Avenue",
+          "streetNumber": "1845",
+          "suite": "",
+          "city": "Rapid City",
+          "zip": "57701",
+          "complete": "1845 Haines Avenue, Rapid City, SD 57701, United States of America",
+          "coords": {
+            "lat": 44.1030512,
+            "lng": -103.2242806
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "MT Studio",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Planet Fitness - Rapid City, SD",
+          "dueAt": "2025-08-20T00:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Bathroom Accessories & Partitions (Furnish & Install)",
+          "projectSize": 28660,
+          "projectInformation": "<div>This a Tenant Improvement of an existing building adding a new Planet Fitness Gym within. This Submittal includes Architectural, Plumbing, Mechanical, and Electrical Drawings. (Structural - RTU Reinforcement, Fire Sprinkler and Fire Alarm Drawings to be Submitted and Approved Under a Sperate Deferred Submittal at a Future Date Prior to any Deferred Submittal Work to Begin)</div>",
+          "location": {
+            "country": "US",
+            "state": "SD",
+            "streetName": "Haines Avenue",
+            "streetNumber": "1845",
+            "suite": "",
+            "city": "Rapid City",
+            "zip": "57701",
+            "complete": "1845 Haines Avenue, Rapid City, SD 57701, United States of America",
+            "coords": {
+              "lat": 44.1030512,
+              "lng": -103.2242806
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "MT Studio"
+        }
+      }
+    },
+    {
+      "id": "689bb9044cb8c1ca23ca2530",
+      "attributes": {
+        "id": "689bb9044cb8c1ca23ca2530",
+        "name": "Planet Fitness - Rapid City, SD",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "59ca87a7c0435c000dc47023",
+            "name": "EBS Construction Services, Inc DBA Empire Construction"
+          },
+          "lead": {
+            "id": "668c30ef73cec50057f4959f",
+            "email": "lanceb@gcempire.com",
+            "firstName": "Lance",
+            "lastName": "Bailey",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "59ca87a7c0435c000dc47024",
+            "name": "Empire Construction ",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "1570 E. Edinger Ave, Suite A",
+              "streetNumber": null,
+              "suite": "",
+              "city": "Santa Ana",
+              "zip": "92705",
+              "complete": "1570 E. Edinger Ave, Suite A, Santa Ana, CA 92705, United States of America",
+              "coords": {
+                "lat": 33.7264359,
+                "lng": -117.8481258
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T21:58:28.029Z",
+        "updatedAt": "2025-08-12T22:16:01.977Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-20T00:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:15:22.805Z",
+        "tradeName": "Lockers (Install Only)",
+        "projectSize": 28660,
+        "projectInformation": "<div>This a Tenant Improvement of an existing building adding a new Planet Fitness Gym within. This Submittal includes Architectural, Plumbing, Mechanical, and Electrical Drawings. (Structural - RTU Reinforcement, Fire Sprinkler and Fire Alarm Drawings to be Submitted and Approved Under a Sperate Deferred Submittal at a Future Date Prior to any Deferred Submittal Work to Begin)</div>",
+        "location": {
+          "country": "US",
+          "state": "SD",
+          "streetName": "Haines Avenue",
+          "streetNumber": "1845",
+          "suite": "",
+          "city": "Rapid City",
+          "zip": "57701",
+          "complete": "1845 Haines Avenue, Rapid City, SD 57701, United States of America",
+          "coords": {
+            "lat": 44.1030512,
+            "lng": -103.2242806
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "MT Studio",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Planet Fitness - Rapid City, SD",
+          "dueAt": "2025-08-20T00:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Lockers (Install Only)",
+          "projectSize": 28660,
+          "projectInformation": "<div>This a Tenant Improvement of an existing building adding a new Planet Fitness Gym within. This Submittal includes Architectural, Plumbing, Mechanical, and Electrical Drawings. (Structural - RTU Reinforcement, Fire Sprinkler and Fire Alarm Drawings to be Submitted and Approved Under a Sperate Deferred Submittal at a Future Date Prior to any Deferred Submittal Work to Begin)</div>",
+          "location": {
+            "country": "US",
+            "state": "SD",
+            "streetName": "Haines Avenue",
+            "streetNumber": "1845",
+            "suite": "",
+            "city": "Rapid City",
+            "zip": "57701",
+            "complete": "1845 Haines Avenue, Rapid City, SD 57701, United States of America",
+            "coords": {
+              "lat": 44.1030512,
+              "lng": -103.2242806
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "MT Studio"
+        }
+      }
+    },
+    {
+      "id": "689bb8ef0e829e0985266ef2",
+      "attributes": {
+        "id": "689bb8ef0e829e0985266ef2",
+        "name": "Planet Fitness - Rapid City, SD",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "59ca87a7c0435c000dc47023",
+            "name": "EBS Construction Services, Inc DBA Empire Construction"
+          },
+          "lead": {
+            "id": "668c30ef73cec50057f4959f",
+            "email": "lanceb@gcempire.com",
+            "firstName": "Lance",
+            "lastName": "Bailey",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "59ca87a7c0435c000dc47024",
+            "name": "Empire Construction ",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "1570 E. Edinger Ave, Suite A",
+              "streetNumber": null,
+              "suite": "",
+              "city": "Santa Ana",
+              "zip": "92705",
+              "complete": "1570 E. Edinger Ave, Suite A, Santa Ana, CA 92705, United States of America",
+              "coords": {
+                "lat": 33.7264359,
+                "lng": -117.8481258
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T21:58:07.656Z",
+        "updatedAt": "2025-08-12T22:15:58.050Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-20T00:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:15:22.805Z",
+        "tradeName": "FRP",
+        "projectSize": 28660,
+        "projectInformation": "<div>This a Tenant Improvement of an existing building adding a new Planet Fitness Gym within. This Submittal includes Architectural, Plumbing, Mechanical, and Electrical Drawings. (Structural - RTU Reinforcement, Fire Sprinkler and Fire Alarm Drawings to be Submitted and Approved Under a Sperate Deferred Submittal at a Future Date Prior to any Deferred Submittal Work to Begin)</div>",
+        "location": {
+          "country": "US",
+          "state": "SD",
+          "streetName": "Haines Avenue",
+          "streetNumber": "1845",
+          "suite": "",
+          "city": "Rapid City",
+          "zip": "57701",
+          "complete": "1845 Haines Avenue, Rapid City, SD 57701, United States of America",
+          "coords": {
+            "lat": 44.1030512,
+            "lng": -103.2242806
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "MT Studio",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Planet Fitness - Rapid City, SD",
+          "dueAt": "2025-08-20T00:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "FRP",
+          "projectSize": 28660,
+          "projectInformation": "<div>This a Tenant Improvement of an existing building adding a new Planet Fitness Gym within. This Submittal includes Architectural, Plumbing, Mechanical, and Electrical Drawings. (Structural - RTU Reinforcement, Fire Sprinkler and Fire Alarm Drawings to be Submitted and Approved Under a Sperate Deferred Submittal at a Future Date Prior to any Deferred Submittal Work to Begin)</div>",
+          "location": {
+            "country": "US",
+            "state": "SD",
+            "streetName": "Haines Avenue",
+            "streetNumber": "1845",
+            "suite": "",
+            "city": "Rapid City",
+            "zip": "57701",
+            "complete": "1845 Haines Avenue, Rapid City, SD 57701, United States of America",
+            "coords": {
+              "lat": 44.1030512,
+              "lng": -103.2242806
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "MT Studio"
+        }
+      }
+    },
+    {
+      "id": "689bb6827cf3a68a40678cb2",
+      "attributes": {
+        "id": "689bb6827cf3a68a40678cb2",
+        "name": "Dutch Bros - Orangevale, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "58f7b146ebe1280c00302ab3",
+            "name": "Falcon Construction"
+          },
+          "lead": {
+            "id": "5b6ae6ac8c6d530014235811",
+            "email": "jlozano@falconconstruction.net",
+            "firstName": "Jessie",
+            "lastName": "Lozano",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "58f89af96873580c00ad6247",
+            "name": "Fort Lauderdale",
+            "location": {
+              "country": "US",
+              "state": "FL",
+              "streetName": "South Andrews Avenue",
+              "streetNumber": "200",
+              "suite": "STE 501",
+              "city": "Fort Lauderdale",
+              "zip": "33301",
+              "complete": "200 South Andrews Avenue, STE 501, Fort Lauderdale, FL 33301, United States of America",
+              "coords": {
+                "lat": 26.1201687,
+                "lng": -80.1428786
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T21:47:45.556Z",
+        "updatedAt": "2025-08-12T21:56:22.926Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-09-02T16:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T21:54:11.161Z",
+        "tradeName": "Bathroom Accessories",
+        "projectSize": 2000,
+        "projectInformation": "<div>Ground up build of a coffee stand for Dutch Bros Coffee. </div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Greenback Lane",
+          "streetNumber": "8900",
+          "suite": "",
+          "city": "Orangevale",
+          "zip": "95662",
+          "complete": "8900 Greenback Lane, Orangevale, CA 95662, United States of America",
+          "coords": {
+            "lat": 38.6778694,
+            "lng": -121.2251224
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "Armet Davis Newlove & Associates (ADN)",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Dutch Bros - Orangevale, CA",
+          "dueAt": "2025-09-02T16:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Bathroom Accessories",
+          "projectSize": 2000,
+          "projectInformation": "<div>Ground up build of a coffee stand for Dutch Bros Coffee. </div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Greenback Lane",
+            "streetNumber": "8900",
+            "suite": "",
+            "city": "Orangevale",
+            "zip": "95662",
+            "complete": "8900 Greenback Lane, Orangevale, CA 95662, United States of America",
+            "coords": {
+              "lat": 38.6778694,
+              "lng": -121.2251224
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "Armet Davis Newlove & Associates (ADN)"
+        }
+      }
+    },
+    {
+      "id": "689bb5ba47861b7de1618c3a",
+      "attributes": {
+        "id": "689bb5ba47861b7de1618c3a",
+        "name": "Dutch Bros - Orangevale, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "58f7b146ebe1280c00302ab3",
+            "name": "Falcon Construction"
+          },
+          "lead": {
+            "id": "5b6ae6ac8c6d530014235811",
+            "email": "jlozano@falconconstruction.net",
+            "firstName": "Jessie",
+            "lastName": "Lozano",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "58f89af96873580c00ad6247",
+            "name": "Fort Lauderdale",
+            "location": {
+              "country": "US",
+              "state": "FL",
+              "streetName": "South Andrews Avenue",
+              "streetNumber": "200",
+              "suite": "STE 501",
+              "city": "Fort Lauderdale",
+              "zip": "33301",
+              "complete": "200 South Andrews Avenue, STE 501, Fort Lauderdale, FL 33301, United States of America",
+              "coords": {
+                "lat": 26.1201687,
+                "lng": -80.1428786
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T21:44:25.971Z",
+        "updatedAt": "2025-08-12T21:56:15.158Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-09-02T16:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T21:54:11.161Z",
+        "tradeName": "FRP",
+        "projectSize": 2000,
+        "projectInformation": "<div>Ground up build of a coffee stand for Dutch Bros Coffee. </div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Greenback Lane",
+          "streetNumber": "8900",
+          "suite": "",
+          "city": "Orangevale",
+          "zip": "95662",
+          "complete": "8900 Greenback Lane, Orangevale, CA 95662, United States of America",
+          "coords": {
+            "lat": 38.6778694,
+            "lng": -121.2251224
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "Armet Davis Newlove & Associates (ADN)",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Dutch Bros - Orangevale, CA",
+          "dueAt": "2025-09-02T16:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "FRP",
+          "projectSize": 2000,
+          "projectInformation": "<div>Ground up build of a coffee stand for Dutch Bros Coffee. </div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Greenback Lane",
+            "streetNumber": "8900",
+            "suite": "",
+            "city": "Orangevale",
+            "zip": "95662",
+            "complete": "8900 Greenback Lane, Orangevale, CA 95662, United States of America",
+            "coords": {
+              "lat": 38.6778694,
+              "lng": -121.2251224
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "Armet Davis Newlove & Associates (ADN)"
+        }
+      }
+    },
+    {
+      "id": "689bacafcd55cdd7363b55c3",
+      "attributes": {
+        "id": "689bacafcd55cdd7363b55c3",
+        "name": "Warby Parker Aliso Village |Laguna Niguel",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "629e0345ecf617582a6d002b",
+            "name": "Gray West Construction Inc. "
+          },
+          "lead": {
+            "id": "63d14b9be6f21e0030364d36",
+            "email": "lford@graywc.com",
+            "firstName": "LeeAnn",
+            "lastName": "Ford",
+            "phoneNumber": "+1 714-853-3770"
+          },
+          "office": {
+            "id": "629e0345ecf617582a6d0039",
+            "name": "Gray West Construction Inc.",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "2070 N. Tustin Ave., 2nd Floor",
+              "streetNumber": null,
+              "suite": null,
+              "city": "Santa Ana",
+              "zip": "92705",
+              "complete": "2070 N. Tustin Ave., 2nd Floor, Santa Ana, CA 92705, United States of America",
+              "coords": {
+                "lat": 33.7637007,
+                "lng": -117.8361111
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T21:05:51.319Z",
+        "updatedAt": "2025-08-12T21:11:46.720Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-21T00:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": "2025-10-20T19:00:00.000Z",
+        "expectedFinishAt": "2026-01-01T20:00:00.000Z",
+        "invitedAt": "2025-08-12T21:10:58.194Z",
+        "tradeName": "FRP",
+        "projectSize": 1532,
+        "projectInformation": "<div>Tenant Improvement: Please read the responsibility matrix, finish schedule, Fixture plan, Landlord rules and regulations, and bid clarifications</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Aliso Creek Road",
+          "streetNumber": "23882",
+          "suite": "",
+          "city": "Laguna Niguel",
+          "zip": "92677",
+          "complete": "23882 Aliso Creek Road, Laguna Niguel, CA 92677, United States of America",
+          "coords": {
+            "lat": 33.5545836,
+            "lng": -117.7133336
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "TAD",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Warby Parker Aliso Village |Laguna Niguel",
+          "dueAt": "2025-08-21T00:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": "2025-10-20T19:00:00.000Z",
+          "expectedFinishAt": "2026-01-01T20:00:00.000Z",
+          "tradeName": "FRP",
+          "projectSize": 1532,
+          "projectInformation": "<div>Tenant Improvement: Please read the responsibility matrix, finish schedule, Fixture plan, Landlord rules and regulations, and bid clarifications</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Aliso Creek Road",
+            "streetNumber": "23882",
+            "suite": "",
+            "city": "Laguna Niguel",
+            "zip": "92677",
+            "complete": "23882 Aliso Creek Road, Laguna Niguel, CA 92677, United States of America",
+            "coords": {
+              "lat": 33.5545836,
+              "lng": -117.7133336
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "TAD"
+        }
+      }
+    },
+    {
+      "id": "689b990362d56bb8de7543a6",
+      "attributes": {
+        "id": "689b990362d56bb8de7543a6",
+        "name": "Mecklenburg County Steele Creek Recycling Center",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "596772e779b38d0b0014fb45",
+            "name": "Cambridge Companies Inc"
+          },
+          "lead": {
+            "id": "642c7469ed0c53004840cd3d",
+            "email": "meby@cambridgecoinc.com",
+            "firstName": "Michael",
+            "lastName": "Eby",
+            "phoneNumber": "+1 480-942-6629"
+          },
+          "office": {
+            "id": "5b7c327afa580a0014161a49",
+            "name": "Arizona Office",
+            "location": {
+              "country": "US",
+              "state": "AZ",
+              "streetName": "North 87th Street",
+              "streetNumber": "14201",
+              "suite": "C-135",
+              "city": "Scottsdale",
+              "zip": "85260",
+              "complete": "14201 North 87th Street, C-135, Scottsdale, AZ 85260, United States of America",
+              "coords": {
+                "lat": 33.61355229999999,
+                "lng": -111.8943433
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T19:41:55.059Z",
+        "updatedAt": "2025-08-12T21:11:25.614Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "WILL_SUBMIT",
+        "workflowBucket": "ACCEPTED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "685b4692b22fa232b65a680e",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "ASSIGNEE"
+          }
+        ],
+        "dueAt": "2025-09-23T21:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-09-11T21:00:00.000Z",
+        "expectedStartAt": "2025-12-01T19:00:00.000Z",
+        "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+        "invitedAt": "2025-08-12T19:48:33.242Z",
+        "tradeName": "Weighing Equipment",
+        "projectSize": 48000,
+        "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+        "location": {
+          "country": "US",
+          "state": "NC",
+          "streetName": "John Price Road",
+          "streetNumber": "9851",
+          "suite": "",
+          "city": "Charlotte",
+          "zip": "28273",
+          "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+          "coords": {
+            "lat": 35.1260128,
+            "lng": -80.9454591
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "SCS Engineers",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "68432ba4d4273311cf2c3022",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Mecklenburg County Steele Creek Recycling Center",
+          "dueAt": "2025-09-23T21:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-09-11T21:00:00.000Z",
+          "expectedStartAt": "2025-12-01T19:00:00.000Z",
+          "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+          "tradeName": "Weighing Equipment",
+          "projectSize": 48000,
+          "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+          "location": {
+            "country": "US",
+            "state": "NC",
+            "streetName": "John Price Road",
+            "streetNumber": "9851",
+            "suite": "",
+            "city": "Charlotte",
+            "zip": "28273",
+            "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+            "coords": {
+              "lat": 35.1260128,
+              "lng": -80.9454591
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "SCS Engineers"
+        }
+      }
+    },
+    {
+      "id": "689b9900a67cfc16da5aa8c8",
+      "attributes": {
+        "id": "689b9900a67cfc16da5aa8c8",
+        "name": "Mecklenburg County Steele Creek Recycling Center",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "596772e779b38d0b0014fb45",
+            "name": "Cambridge Companies Inc"
+          },
+          "lead": {
+            "id": "642c7469ed0c53004840cd3d",
+            "email": "meby@cambridgecoinc.com",
+            "firstName": "Michael",
+            "lastName": "Eby",
+            "phoneNumber": "+1 480-942-6629"
+          },
+          "office": {
+            "id": "5b7c327afa580a0014161a49",
+            "name": "Arizona Office",
+            "location": {
+              "country": "US",
+              "state": "AZ",
+              "streetName": "North 87th Street",
+              "streetNumber": "14201",
+              "suite": "C-135",
+              "city": "Scottsdale",
+              "zip": "85260",
+              "complete": "14201 North 87th Street, C-135, Scottsdale, AZ 85260, United States of America",
+              "coords": {
+                "lat": 33.61355229999999,
+                "lng": -111.8943433
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T19:41:52.167Z",
+        "updatedAt": "2025-08-12T21:11:19.766Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "WILL_SUBMIT",
+        "workflowBucket": "ACCEPTED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "685b4692b22fa232b65a680e",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "ASSIGNEE"
+          }
+        ],
+        "dueAt": "2025-09-23T21:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-09-11T21:00:00.000Z",
+        "expectedStartAt": "2025-12-01T19:00:00.000Z",
+        "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+        "invitedAt": "2025-08-12T19:48:27.672Z",
+        "tradeName": "Canopies",
+        "projectSize": 48000,
+        "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+        "location": {
+          "country": "US",
+          "state": "NC",
+          "streetName": "John Price Road",
+          "streetNumber": "9851",
+          "suite": "",
+          "city": "Charlotte",
+          "zip": "28273",
+          "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+          "coords": {
+            "lat": 35.1260128,
+            "lng": -80.9454591
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "SCS Engineers",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "68432ba4d4273311cf2c3022",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Mecklenburg County Steele Creek Recycling Center",
+          "dueAt": "2025-09-23T21:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-09-11T21:00:00.000Z",
+          "expectedStartAt": "2025-12-01T19:00:00.000Z",
+          "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+          "tradeName": "Canopies",
+          "projectSize": 48000,
+          "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+          "location": {
+            "country": "US",
+            "state": "NC",
+            "streetName": "John Price Road",
+            "streetNumber": "9851",
+            "suite": "",
+            "city": "Charlotte",
+            "zip": "28273",
+            "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+            "coords": {
+              "lat": 35.1260128,
+              "lng": -80.9454591
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "SCS Engineers"
+        }
+      }
+    },
+    {
+      "id": "689b917ff68b9800383a82a8",
+      "attributes": {
+        "id": "689b917ff68b9800383a82a8",
+        "name": "Medical Office Expansion - Pasadena, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "563135a80475940f00d06a08",
+            "name": "Maintco Corp."
+          },
+          "lead": {
+            "id": "65de8fb05e2e88004a3315d0",
+            "email": "ali.hammad@maintco.com",
+            "firstName": "Ali",
+            "lastName": "Hammad",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "563135a80475940f00d06a09",
+            "name": "Burbank",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "West Burbank Boulevard",
+              "streetNumber": "20",
+              "suite": null,
+              "city": "Burbank",
+              "zip": "91502",
+              "complete": "20 W Burbank Blvd, Burbank, CA 91502, USA",
+              "coords": {
+                "lat": 34.1844184,
+                "lng": -118.32028100000002
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T19:09:51.121Z",
+        "updatedAt": "2025-08-12T22:33:58.658Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-25T19:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-22T19:00:00.000Z",
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:33:35.082Z",
+        "tradeName": "Specialties",
+        "projectSize": 1000,
+        "projectInformation": "<div>Tenant improvement \u2013 interior remodel and expansion, MEP modifications, ADA upgrades, new finishes, casework, coordination with operational facility.</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Bellefontaine Street",
+          "streetNumber": "50",
+          "suite": "",
+          "city": "Pasadena",
+          "zip": "91105",
+          "complete": "50 Bellefontaine Street, Pasadena, CA 91105, United States of America",
+          "coords": {
+            "lat": 34.1313531,
+            "lng": -118.151811
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "SAA Interiors + Architecture",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Medical Office Expansion - Pasadena, CA",
+          "dueAt": "2025-08-25T19:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-22T19:00:00.000Z",
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "Specialties",
+          "projectSize": 1000,
+          "projectInformation": "<div>Tenant improvement \u2013 interior remodel and expansion, MEP modifications, ADA upgrades, new finishes, casework, coordination with operational facility.</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Bellefontaine Street",
+            "streetNumber": "50",
+            "suite": "",
+            "city": "Pasadena",
+            "zip": "91105",
+            "complete": "50 Bellefontaine Street, Pasadena, CA 91105, United States of America",
+            "coords": {
+              "lat": 34.1313531,
+              "lng": -118.151811
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "SAA Interiors + Architecture"
+        }
+      }
+    },
+    {
+      "id": "689b9178f68b9800383a787e",
+      "attributes": {
+        "id": "689b9178f68b9800383a787e",
+        "name": "Medical Office Expansion - Pasadena, CA",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "563135a80475940f00d06a08",
+            "name": "Maintco Corp."
+          },
+          "lead": {
+            "id": "65de8fb05e2e88004a3315d0",
+            "email": "ali.hammad@maintco.com",
+            "firstName": "Ali",
+            "lastName": "Hammad",
+            "phoneNumber": ""
+          },
+          "office": {
+            "id": "563135a80475940f00d06a09",
+            "name": "Burbank",
+            "location": {
+              "country": "US",
+              "state": "CA",
+              "streetName": "West Burbank Boulevard",
+              "streetNumber": "20",
+              "suite": null,
+              "city": "Burbank",
+              "zip": "91502",
+              "complete": "20 W Burbank Blvd, Burbank, CA 91502, USA",
+              "coords": {
+                "lat": 34.1844184,
+                "lng": -118.32028100000002
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T19:09:44.313Z",
+        "updatedAt": "2025-08-12T22:33:48.781Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "UNDECIDED",
+        "workflowBucket": "UNDECIDED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "571a440c7774090a00ec42a2",
+            "type": "FOLLOWER"
+          }
+        ],
+        "dueAt": "2025-08-25T19:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-08-22T19:00:00.000Z",
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": "2025-08-12T22:33:35.082Z",
+        "tradeName": "FRP",
+        "projectSize": 1000,
+        "projectInformation": "<div>Tenant improvement \u2013 interior remodel and expansion, MEP modifications, ADA upgrades, new finishes, casework, coordination with operational facility.</div>",
+        "location": {
+          "country": "US",
+          "state": "CA",
+          "streetName": "Bellefontaine Street",
+          "streetNumber": "50",
+          "suite": "",
+          "city": "Pasadena",
+          "zip": "91105",
+          "complete": "50 Bellefontaine Street, Pasadena, CA 91105, United States of America",
+          "coords": {
+            "lat": 34.1313531,
+            "lng": -118.151811
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "SAA Interiors + Architecture",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "664f58479487650035c53dd4",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Medical Office Expansion - Pasadena, CA",
+          "dueAt": "2025-08-25T19:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-08-22T19:00:00.000Z",
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": "FRP",
+          "projectSize": 1000,
+          "projectInformation": "<div>Tenant improvement \u2013 interior remodel and expansion, MEP modifications, ADA upgrades, new finishes, casework, coordination with operational facility.</div>",
+          "location": {
+            "country": "US",
+            "state": "CA",
+            "streetName": "Bellefontaine Street",
+            "streetNumber": "50",
+            "suite": "",
+            "city": "Pasadena",
+            "zip": "91105",
+            "complete": "50 Bellefontaine Street, Pasadena, CA 91105, United States of America",
+            "coords": {
+              "lat": 34.1313531,
+              "lng": -118.151811
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "SAA Interiors + Architecture"
+        }
+      }
+    }
+  ],
+  "total_from_api": 100,
+  "total_filtered": 25,
+  "filters_applied": {
+    "updated_after": "2025-08-12T21:10:00Z"
+  },
+  "source": "saved_data"
+}

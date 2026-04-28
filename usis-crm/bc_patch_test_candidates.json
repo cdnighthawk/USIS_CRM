@@ -1,0 +1,167 @@
+{
+  "description": "BuildingConnected opportunities ready for PATCH testing",
+  "created_at": "2025-08-14T12:37:44.906668",
+  "total_opportunities": 100,
+  "test_candidates": [
+    {
+      "id": "689bd3dd9371907f15752bdb",
+      "name": "LensCrafters #98 Persimmon Place Dublin, CA  ",
+      "client": "Solex Contracting, Inc.",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T23:53:01.473Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bd3dd9371907f15752bdb"
+    },
+    {
+      "id": "689bd3c89921a832b9b27480",
+      "name": "LensCrafters #98 Persimmon Place Dublin, CA  ",
+      "client": "Solex Contracting, Inc.",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T23:52:40.536Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bd3c89921a832b9b27480"
+    },
+    {
+      "id": "689bd2494eee059a25476ec6",
+      "name": "Second & Seneca - L22 Amenity",
+      "client": "GLY Construction",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T23:46:17.783Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bd2494eee059a25476ec6"
+    },
+    {
+      "id": "689bd19f336cd2ae8801fe6d",
+      "name": "Second & Seneca - L22 Amenity",
+      "client": "GLY Construction",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T23:43:27.865Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bd19f336cd2ae8801fe6d"
+    },
+    {
+      "id": "689bcf08a96477e257525293",
+      "name": "CAVA Store #617 | Monrovia, CA",
+      "client": "Gray West Construction Inc. ",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T23:32:24.465Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bcf08a96477e257525293"
+    },
+    {
+      "id": "689bcef34eee059a254740cf",
+      "name": "CAVA Store #617 | Monrovia, CA",
+      "client": "Gray West Construction Inc. ",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T23:32:03.054Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bcef34eee059a254740cf"
+    },
+    {
+      "id": "689bcda12804591d9c1ed0a5",
+      "name": "CAVA Store #617 | Monrovia, CA",
+      "client": "Gray West Construction Inc. ",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T23:26:24.524Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bcda12804591d9c1ed0a5"
+    },
+    {
+      "id": "689bc3912b449f3cce789925",
+      "name": "City Lights - Bakersfield",
+      "client": "Moorefield Construction Inc.",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:43:29.841Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bc3912b449f3cce789925"
+    },
+    {
+      "id": "689bbe7cef65ff9ce4c6d714",
+      "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+      "client": "Sevan Multi-Site Solutions",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:21:48.709Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bbe7cef65ff9ce4c6d714"
+    },
+    {
+      "id": "689bbe3ba11106d1ad1c3bb1",
+      "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+      "client": "Sevan Multi-Site Solutions",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:20:43.599Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bbe3ba11106d1ad1c3bb1"
+    },
+    {
+      "id": "689bbd8b7cd4c112ead3bb7c",
+      "name": "F2F - Sunset Beach Hotel - Huntington Beach, CA",
+      "client": "Sevan Multi-Site Solutions",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:17:47.222Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bbd8b7cd4c112ead3bb7c"
+    },
+    {
+      "id": "689bbc9971a5ae19b425cacc",
+      "name": "Benihana's - San Jose",
+      "client": "GRAVES CONSTRUCTION GROUP SERVICES INC.",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:13:44.652Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bbc9971a5ae19b425cacc"
+    },
+    {
+      "id": "689bbc6c511132254df66917",
+      "name": "331 Utah Las Vegas",
+      "client": "Kier Construction Corporation",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:13:00.570Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bbc6c511132254df66917"
+    },
+    {
+      "id": "689bbbfcb5d2959a4d61afa3",
+      "name": "331 Utah Las Vegas",
+      "client": "Kier Construction Corporation",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:11:08.846Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bbbfcb5d2959a4d61afa3"
+    },
+    {
+      "id": "689bbbb0b714cfcdc5e1f00d",
+      "name": "331 Utah Las Vegas",
+      "client": "Kier Construction Corporation",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T22:09:52.122Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bbbb0b714cfcdc5e1f00d"
+    },
+    {
+      "id": "689bb91875dcee00ebc1edc8",
+      "name": "Planet Fitness - Rapid City, SD",
+      "client": "EBS Construction Services, Inc DBA Empire Construction",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T21:58:48.775Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bb91875dcee00ebc1edc8"
+    },
+    {
+      "id": "689bb9044cb8c1ca23ca2530",
+      "name": "Planet Fitness - Rapid City, SD",
+      "client": "EBS Construction Services, Inc DBA Empire Construction",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T21:58:28.029Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bb9044cb8c1ca23ca2530"
+    },
+    {
+      "id": "689bb8ef0e829e0985266ef2",
+      "name": "Planet Fitness - Rapid City, SD",
+      "client": "EBS Construction Services, Inc DBA Empire Construction",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T21:58:07.656Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bb8ef0e829e0985266ef2"
+    },
+    {
+      "id": "689bb6827cf3a68a40678cb2",
+      "name": "Dutch Bros - Orangevale, CA",
+      "client": "Falcon Construction",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T21:47:45.556Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bb6827cf3a68a40678cb2"
+    },
+    {
+      "id": "689bb5ba47861b7de1618c3a",
+      "name": "Dutch Bros - Orangevale, CA",
+      "client": "Falcon Construction",
+      "current_state": "UNKNOWN",
+      "created_at": "2025-08-12T21:44:25.971Z",
+      "patch_url": "https://developer.api.autodesk.com/buildingconnected/v2/opportunities/689bb5ba47861b7de1618c3a"
+    }
+  ]
+}

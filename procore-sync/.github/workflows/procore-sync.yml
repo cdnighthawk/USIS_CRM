@@ -1,0 +1,33 @@
+name: Procore Incremental Sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 * * * *" # every hour
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+        working-directory: procore-sync
+
+      - name: Run Procore sync
+        env:
+          PROCORE_CLIENT_ID: ${{ secrets.PROCORE_CLIENT_ID }}
+          PROCORE_CLIENT_SECRET: ${{ secrets.PROCORE_CLIENT_SECRET }}
+          PROCORE_BASE_URL: ${{ secrets.PROCORE_BASE_URL }}
+          PROCORE_TOKEN_URL: ${{ secrets.PROCORE_TOKEN_URL }}
+          PROCORE_COMPANY_ID: ${{ secrets.PROCORE_COMPANY_ID }}
+          PROCORE_PROJECT_ID: ${{ secrets.PROCORE_PROJECT_ID }}
+        run: python procore_auto_downloader.py sync --once true
+        working-directory: procore-sync

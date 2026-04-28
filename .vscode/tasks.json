@@ -1,0 +1,107 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run CRM backend",
+			"type": "shell",
+			"command": "D:\\CRM-New\\.venv\\Scripts\\python.exe",
+			"args": [
+				"D:\\CRM-New\\usis-crm\\backend\\app.py"
+			],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Run CRM frontend",
+			"type": "shell",
+			"command": "C:\\Program Files\\nodejs\\npm.cmd",
+			"args": [
+				"run",
+				"dev",
+				"--prefix",
+				"D:\\CRM-New\\usis-crm\\frontend"
+			],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Run Estimating Agent",
+			"type": "shell",
+			"command": "D:\\CRM-New\\estimating-agent\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-m",
+				"streamlit",
+				"run",
+				"D:\\CRM-New\\estimating-agent\\streamlit_app.py",
+				"--server.port",
+				"8501",
+				"--server.headless",
+				"true"
+			],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Run CRM backend",
+			"type": "shell",
+			"command": "D:\\CRM-New\\.venv\\Scripts\\python.exe",
+			"args": [
+				"D:\\CRM-New\\usis-crm\\backend\\app.py"
+			],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Build CRM frontend once",
+			"type": "shell",
+			"command": "C:\\Program Files\\nodejs\\npm.cmd",
+			"args": [
+				"run",
+				"build",
+				"--prefix",
+				"D:\\CRM-New\\usis-crm\\frontend"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Build CRM frontend once",
+			"type": "shell",
+			"command": "C:\\Program Files\\nodejs\\npm.cmd",
+			"args": [
+				"run",
+				"build",
+				"--prefix",
+				"D:\\CRM-New\\usis-crm\\frontend"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Build CRM frontend once",
+			"type": "shell",
+			"command": "C:\\Program Files\\nodejs\\npm.cmd",
+			"args": [
+				"run",
+				"build",
+				"--prefix",
+				"D:\\CRM-New\\usis-crm\\frontend"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Build CRM frontend once",
+			"type": "shell",
+			"command": "C:\\Program Files\\nodejs\\npm.cmd",
+			"args": [
+				"run",
+				"build",
+				"--prefix",
+				"D:\\CRM-New\\usis-crm\\frontend"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

@@ -1,0 +1,54 @@
+# Web Framework & Server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Async HTTP Client
+httpx[http2]==0.25.1
+
+# Database & ORM
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.12.1
+
+# Data Validation
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Security & Encryption
+cryptography==41.0.7
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+PyJWT==2.8.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Logging & Monitoring
+structlog==23.2.0
+python-json-logger==2.0.7
+
+# Job Scheduling
+APScheduler==3.10.4
+
+# Utilities
+tenacity==8.2.3
+pytz==2023.3
+aiofiles==23.2.1
+pydantic-extra-types==2.3.0
+
+# Optional: Cloud Storage
+boto3==1.29.7  # AWS S3
+
+# Optional: PDF Processing
+PyPDF2==3.0.1
+PyMuPDF==1.24.14
+
+# Report Export
+pandas==2.2.3
+openpyxl==3.1.5
+
+# Development
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx-mock==0.3.0

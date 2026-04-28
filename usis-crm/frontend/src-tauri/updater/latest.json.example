@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "notes": "Release notes placeholder. Replace with production changelog.",
+  "pub_date": "2026-04-26T00:00:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "REPLACE_WITH_SIGNATURE",
+      "url": "https://github.com/USIS-Construction/usispdf-dpf-viewer/releases/download/v1.0.0/USISPDF_DPF_Viewer_1.0.0_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "REPLACE_WITH_SIGNATURE",
+      "url": "https://github.com/USIS-Construction/usispdf-dpf-viewer/releases/download/v1.0.0/USISPDF_DPF_Viewer_1.0.0_aarch64.dmg"
+    },
+    "linux-x86_64": {
+      "signature": "REPLACE_WITH_SIGNATURE",
+      "url": "https://github.com/USIS-Construction/usispdf-dpf-viewer/releases/download/v1.0.0/USISPDF_DPF_Viewer_1.0.0_amd64.AppImage"
+    }
+  }
+}

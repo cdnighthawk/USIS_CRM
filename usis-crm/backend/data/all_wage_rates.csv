@@ -1,0 +1,37 @@
+region,sub_area,year,trade,basic_hourly_rate,health_welfare,pension,vacation_holiday,other_payments,training,Notes
+Alaska,Northern,2026,Carpenter,51.72,8.75,0,0,19.74,,
+Alaska,Southern,2026,Carpenter,51.72,8.75,9.75,0,10.53,,
+Alaska,Northern,2027,Carpenter,54.306,9.1875,0,0,20.727,,Assumed
+Alaska,Southern,2027,Carpenter,54.306,9.1875,10.2375,0,11.0565,,Assumed
+Arizona,,2026,Carpenter,37.19,8.75,5.75,2.25,2.5,,
+Arizona,,2027,Carpenter,39.0495,9.1875,6.0375,2.3625,2.625,,Assumed
+California,SOCAL,2026,Carpenter,52.24,9.5,6.41,7.46,4.94,0.77,
+California,SOCAL,2027,Carpenter,54.852,9.975,6.7305,7.833,5.187,0.8085,
+California,SD,2026,Carpenter,48.94,9.5,6.41,7.46,4.63,0.77,
+California,SD,2027,Carpenter,51.387,9.975,6.7305,7.833,4.8615,0.8085,Assumed
+California,NORCAL1,2026,Carpenter,67.01,14.37,11.55,6.08,3.77,1.31,
+California,NORCAL2,2026,Carpenter,61.13,14.37,11.55,6.08,3.77,1.31,
+California,NORCAL3,2026,Carpenter,61.13,14.37,11.55,6.08,3.77,1.31,
+California,NORCAL4,2026,Carpenter,59.78,14.37,11.55,6.08,3.77,1.31,
+California,NORCAL1,2027,Carpenter,70.3605,15.0885,12.1275,6.384,3.9585,1.3755,Assumed
+California,NORCAL2,2027,Carpenter,64.1865,15.0885,12.1275,6.384,3.9585,1.3755,Assumed
+California,NORCAL3,2027,Carpenter,64.1865,15.0885,12.1275,6.384,3.9585,1.3755,Assumed
+California,NORCAL4,2027,Carpenter,62.769,15.0885,12.1275,6.384,3.9585,1.3755,Assumed
+Colorado,,2026,Carpenter,37.34,8.5,3,1.4,4,,
+Colorado,,2027,Carpenter,39.59,8.5,3,1.4,4,,
+Montana,,2026,Carpenter,32.84,8.5,5.25,2,2.48,,
+Montana,,2027,Carpenter,36.84,8.5,5.25,2,2.48,,
+Nevada,Southern,2026,Carpenter,54,9.5,11.41,5,3.32,,
+Nevada,Northern,2026,Carpenter,42.57,9,8.16,5,2.79,,
+Nevada,Southern,2027,Carpenter,56.7,9.975,11.9805,5.25,3.486,,Assumed
+Nevada,Northern,2027,Carpenter,44.6985,9.45,8.568,5.25,2.9295,,Assumed
+New Mexico,,2026,Carpenter,30.11,8.25,4.25,2,1.79,,
+New Mexico,,2027,Carpenter,31.6155,8.6625,4.4625,2.1,1.8795,,Assumed
+Oregon,,2026,Carpenter,53.62,9.31,6.7,2,3.07,,
+Oregon,,2027,Carpenter,56.301,9.7755,7.035,2.1,3.2235,,Assumed
+Utah,,2026,Carpenter,34.35,8.25,5.25,2.5,3.06,,
+Utah,,2027,Carpenter,36.0675,8.6625,5.5125,2.625,3.213,,Assumed
+Washington,,2026,Carpenter,62.16,9,7.36,3.56,5.63,,
+Washington,,2027,Carpenter,65.268,9.45,7.728,3.738,5.9115,,Assumed
+Wyoming,,2026,Carpenter,38.58,8.5,6,1,2.77,,
+Wyoming,,2027,Carpenter,40.509,8.925,6.3,1.05,2.9085,,Assumed

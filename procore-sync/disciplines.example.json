@@ -1,0 +1,15 @@
+[
+  { "name": "General",         "abbreviation": "G",   "description": "General notes and project information" },
+  { "name": "Civil",           "abbreviation": "C",   "description": "Civil / site engineering" },
+  { "name": "Landscape",       "abbreviation": "L",   "description": "Landscape architecture" },
+  { "name": "Architectural",   "abbreviation": "A",   "description": "Architectural drawings" },
+  { "name": "Structural",      "abbreviation": "S",   "description": "Structural / framing" },
+  { "name": "Mechanical",      "abbreviation": "M",   "description": "Mechanical / HVAC" },
+  { "name": "Electrical",      "abbreviation": "E",   "description": "Electrical" },
+  { "name": "Plumbing",        "abbreviation": "P",   "description": "Plumbing" },
+  { "name": "Fire Protection", "abbreviation": "FP",  "description": "Fire protection / sprinklers" },
+  { "name": "Technology",      "abbreviation": "T",   "description": "Low-voltage / technology" },
+  { "name": "Interior",        "abbreviation": "I",   "description": "Interior design" },
+  { "name": "Geotechnical",    "abbreviation": "GT",  "description": "Geotechnical / soils" },
+  { "name": "Acoustics",       "abbreviation": "AC",  "description": "Acoustical design" }
+]

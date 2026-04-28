@@ -1,0 +1,689 @@
+{
+  "data": [
+    {
+      "id": "689b990362d56bb8de7543a6",
+      "attributes": {
+        "id": "689b990362d56bb8de7543a6",
+        "name": "Mecklenburg County Steele Creek Recycling Center",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "596772e779b38d0b0014fb45",
+            "name": "Cambridge Companies Inc"
+          },
+          "lead": {
+            "id": "642c7469ed0c53004840cd3d",
+            "email": "meby@cambridgecoinc.com",
+            "firstName": "Michael",
+            "lastName": "Eby",
+            "phoneNumber": "+1 480-942-6629"
+          },
+          "office": {
+            "id": "5b7c327afa580a0014161a49",
+            "name": "Arizona Office",
+            "location": {
+              "country": "US",
+              "state": "AZ",
+              "streetName": "North 87th Street",
+              "streetNumber": "14201",
+              "suite": "C-135",
+              "city": "Scottsdale",
+              "zip": "85260",
+              "complete": "14201 North 87th Street, C-135, Scottsdale, AZ 85260, United States of America",
+              "coords": {
+                "lat": 33.61355229999999,
+                "lng": -111.8943433
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T19:41:55.059Z",
+        "updatedAt": "2025-08-12T21:11:25.614Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "WILL_SUBMIT",
+        "workflowBucket": "ACCEPTED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "685b4692b22fa232b65a680e",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "ASSIGNEE"
+          }
+        ],
+        "dueAt": "2025-09-23T21:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-09-11T21:00:00.000Z",
+        "expectedStartAt": "2025-12-01T19:00:00.000Z",
+        "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+        "invitedAt": "2025-08-12T19:48:33.242Z",
+        "tradeName": "Weighing Equipment",
+        "projectSize": 48000,
+        "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+        "location": {
+          "country": "US",
+          "state": "NC",
+          "streetName": "John Price Road",
+          "streetNumber": "9851",
+          "suite": "",
+          "city": "Charlotte",
+          "zip": "28273",
+          "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+          "coords": {
+            "lat": 35.1260128,
+            "lng": -80.9454591
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "SCS Engineers",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "68432ba4d4273311cf2c3022",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Mecklenburg County Steele Creek Recycling Center",
+          "dueAt": "2025-09-23T21:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-09-11T21:00:00.000Z",
+          "expectedStartAt": "2025-12-01T19:00:00.000Z",
+          "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+          "tradeName": "Weighing Equipment",
+          "projectSize": 48000,
+          "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+          "location": {
+            "country": "US",
+            "state": "NC",
+            "streetName": "John Price Road",
+            "streetNumber": "9851",
+            "suite": "",
+            "city": "Charlotte",
+            "zip": "28273",
+            "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+            "coords": {
+              "lat": 35.1260128,
+              "lng": -80.9454591
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "SCS Engineers"
+        }
+      }
+    },
+    {
+      "id": "689b9900a67cfc16da5aa8c8",
+      "attributes": {
+        "id": "689b9900a67cfc16da5aa8c8",
+        "name": "Mecklenburg County Steele Creek Recycling Center",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "596772e779b38d0b0014fb45",
+            "name": "Cambridge Companies Inc"
+          },
+          "lead": {
+            "id": "642c7469ed0c53004840cd3d",
+            "email": "meby@cambridgecoinc.com",
+            "firstName": "Michael",
+            "lastName": "Eby",
+            "phoneNumber": "+1 480-942-6629"
+          },
+          "office": {
+            "id": "5b7c327afa580a0014161a49",
+            "name": "Arizona Office",
+            "location": {
+              "country": "US",
+              "state": "AZ",
+              "streetName": "North 87th Street",
+              "streetNumber": "14201",
+              "suite": "C-135",
+              "city": "Scottsdale",
+              "zip": "85260",
+              "complete": "14201 North 87th Street, C-135, Scottsdale, AZ 85260, United States of America",
+              "coords": {
+                "lat": 33.61355229999999,
+                "lng": -111.8943433
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T19:41:52.167Z",
+        "updatedAt": "2025-08-12T21:11:19.766Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "WILL_SUBMIT",
+        "workflowBucket": "ACCEPTED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "685b4692b22fa232b65a680e",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "ASSIGNEE"
+          }
+        ],
+        "dueAt": "2025-09-23T21:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-09-11T21:00:00.000Z",
+        "expectedStartAt": "2025-12-01T19:00:00.000Z",
+        "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+        "invitedAt": "2025-08-12T19:48:27.672Z",
+        "tradeName": "Canopies",
+        "projectSize": 48000,
+        "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+        "location": {
+          "country": "US",
+          "state": "NC",
+          "streetName": "John Price Road",
+          "streetNumber": "9851",
+          "suite": "",
+          "city": "Charlotte",
+          "zip": "28273",
+          "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+          "coords": {
+            "lat": 35.1260128,
+            "lng": -80.9454591
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "SCS Engineers",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "68432ba4d4273311cf2c3022",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "Mecklenburg County Steele Creek Recycling Center",
+          "dueAt": "2025-09-23T21:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-09-11T21:00:00.000Z",
+          "expectedStartAt": "2025-12-01T19:00:00.000Z",
+          "expectedFinishAt": "2027-12-01T19:00:00.000Z",
+          "tradeName": "Canopies",
+          "projectSize": 48000,
+          "projectInformation": "<div>Valued Trade Partner,</div><br /><div>This is your invitation to bid on the Mecklenburg County Steel Creek Recycling Center. This bid package includes a 31,500 SF new recycling center/transfer station, a 5,600 SF Maintenance Building, a 7,000 SF Processing Canopy, a two-story 3,750 SF Administrative Building, and Various Site Improvements in Charlotte, NC.</div><br /><div><b><u>This project is privately owned/funded by Mecklenburg County LUESA - Solid Waste. This project includes all applicable sales and use taxes and falls under the Business Diversity &amp; Inclusion (BDI) program, which mandates a minimum participation of 9% MBE and 2% WBE.</u></b> Please review our website to see over 200 completed projects we have performed for companies in the solid waste industry across the country. The Bid documents that are currently uploaded will be made available for viewing/downloading.</div><br /><div>This project scope/bid package relates to all building and site packages. Scope of work letters will be provided for Concrete, Misc. Metals, Roofing, Insulation, Waterproofing &amp; Caulking, Canopies, Overhead Doors, Glass and Glazing, Door Frames and Hardware, Carpentry (Metal Framing, Drywall &amp; ACT), Flooring, Painting, Sealed Concrete, Division 10 Specialties, Millwork, Window Coverings, PEMB Erection, Canopies, Elevator, Fire Suppression, Plumbing, Dust Suppression System, HVAC, Electrical, Telecom, Fire Alarm, Sitework, SWPPP, Asphalt Paving, Landscaping, Fencing and Gates, Striping and Signage, Site Utilities and Truck Scales.  The scope of work letters will be uploaded no later than the week of August 25th to define the required work and to provide specific line items required for bid breakdowns as required by Mecklenburg County. The scope of work letters must be submitted with your proposal. Please let us know of any questions you may have upon review of the Bid documents. </div><br /><div>Thanks for your time and we look forward to working with you.</div>",
+          "location": {
+            "country": "US",
+            "state": "NC",
+            "streetName": "John Price Road",
+            "streetNumber": "9851",
+            "suite": "",
+            "city": "Charlotte",
+            "zip": "28273",
+            "complete": "9851 John Price Road, Charlotte, NC 28273, United States of America",
+            "coords": {
+              "lat": 35.1260128,
+              "lng": -80.9454591
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "SCS Engineers"
+        }
+      }
+    },
+    {
+      "id": "689b85a0857664f59f5adbd0",
+      "attributes": {
+        "id": "689b85a0857664f59f5adbd0",
+        "name": "Project Keystone - Ancillary Buildings - PERMIT DRAWINGS",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "56e1f715eb8fe41c007a18c8",
+            "name": "Brinkmann Constructors"
+          },
+          "lead": {
+            "id": null,
+            "email": null,
+            "firstName": null,
+            "lastName": null,
+            "phoneNumber": null
+          },
+          "office": {
+            "id": "67c7879f9f9fb7b2d4e0516f",
+            "name": "Chesterfield",
+            "location": {
+              "country": "US",
+              "state": "MO",
+              "streetName": "Chesterfield Grove Road",
+              "streetNumber": "16650",
+              "suite": null,
+              "city": "Chesterfield",
+              "zip": "63005",
+              "complete": "16650 Chesterfield Grove Road, Chesterfield, MO 63005, United States of America",
+              "coords": {
+                "lat": 38.6661828,
+                "lng": -90.5768518
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": null,
+        "customTags": null,
+        "createdAt": "2025-08-12T18:19:12.685Z",
+        "updatedAt": null,
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": true,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "WILL_SUBMIT",
+        "workflowBucket": null,
+        "isParent": null,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": null,
+            "userId": "685b4692b22fa232b65a680e",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "ASSIGNEE"
+          }
+        ],
+        "dueAt": "2025-09-04T22:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": null,
+        "tradeName": "Postal Specialties",
+        "projectSize": null,
+        "projectInformation": null,
+        "location": null,
+        "tradeSpecificInstructions": null,
+        "architect": null,
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "68432ba4d4273311cf2c3022",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": null,
+          "dueAt": null,
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": null,
+          "projectSize": null,
+          "projectInformation": null,
+          "location": null,
+          "tradeSpecificInstructions": null,
+          "architect": null
+        }
+      }
+    },
+    {
+      "id": "689b853162d56bb8de704ada",
+      "attributes": {
+        "id": "689b853162d56bb8de704ada",
+        "name": "Project Keystone - Ancillary Buildings - PERMIT DRAWINGS",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "56e1f715eb8fe41c007a18c8",
+            "name": "Brinkmann Constructors"
+          },
+          "lead": {
+            "id": null,
+            "email": null,
+            "firstName": null,
+            "lastName": null,
+            "phoneNumber": null
+          },
+          "office": {
+            "id": "67c7879f9f9fb7b2d4e0516f",
+            "name": "Chesterfield",
+            "location": {
+              "country": "US",
+              "state": "MO",
+              "streetName": "Chesterfield Grove Road",
+              "streetNumber": "16650",
+              "suite": null,
+              "city": "Chesterfield",
+              "zip": "63005",
+              "complete": "16650 Chesterfield Grove Road, Chesterfield, MO 63005, United States of America",
+              "coords": {
+                "lat": 38.6661828,
+                "lng": -90.5768518
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": null,
+        "customTags": null,
+        "createdAt": "2025-08-12T18:17:21.419Z",
+        "updatedAt": null,
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": true,
+        "projectIsPublic": false,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "WILL_SUBMIT",
+        "workflowBucket": null,
+        "isParent": null,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": "2025-08-12T21:11:33.082Z",
+            "userId": "685b4692b22fa232b65a680e",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "ASSIGNEE"
+          }
+        ],
+        "dueAt": "2025-09-04T22:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": null,
+        "expectedStartAt": null,
+        "expectedFinishAt": null,
+        "invitedAt": null,
+        "tradeName": "Toilet Partitions",
+        "projectSize": null,
+        "projectInformation": null,
+        "location": null,
+        "tradeSpecificInstructions": null,
+        "architect": null,
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "68432ba4d4273311cf2c3022",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": null,
+          "dueAt": null,
+          "jobWalkAt": null,
+          "rfisDueAt": null,
+          "expectedStartAt": null,
+          "expectedFinishAt": null,
+          "tradeName": null,
+          "projectSize": null,
+          "projectInformation": null,
+          "location": null,
+          "tradeSpecificInstructions": null,
+          "architect": null
+        }
+      }
+    },
+    {
+      "id": "689b4f5c3d6e96b0ceda548c",
+      "attributes": {
+        "id": "689b4f5c3d6e96b0ceda548c",
+        "name": "P-1538 SOF Armory (SEED project for new MACC)",
+        "number": null,
+        "client": {
+          "company": {
+            "id": "5430e8255cdc2e0300ddf357",
+            "name": "The Whiting-Turner Contracting Company"
+          },
+          "lead": {
+            "id": "646fa0752fa615004ae4472b",
+            "email": "erica.johnson@whiting-turner.com",
+            "firstName": "Erica",
+            "lastName": "Johnson",
+            "phoneNumber": "+1 910-836-0264"
+          },
+          "office": {
+            "id": "626ad796da0b0a02e46fe3f9",
+            "name": "DC-Washington",
+            "location": {
+              "country": "US",
+              "state": "MD",
+              "streetName": "4600 River Rd",
+              "streetNumber": null,
+              "suite": "Ste 200",
+              "city": "Riverdale",
+              "zip": "20737",
+              "complete": "4600 River Rd, Ste 200, Riverdale, MD 20737, United States of America",
+              "coords": {
+                "lat": 38.9708635,
+                "lng": -76.9272743
+              },
+              "precisionLevel": null
+            }
+          }
+        },
+        "competitors": [],
+        "customTags": [],
+        "createdAt": "2025-08-12T14:27:40.047Z",
+        "updatedAt": "2025-08-12T21:08:57.322Z",
+        "defaultCurrency": "USD",
+        "source": "BUILDINGCONNECTED",
+        "isNdaRequired": false,
+        "projectIsPublic": true,
+        "outcome": {
+          "state": "UNKNOWN",
+          "otherReason": null,
+          "updatedAt": null,
+          "updatedBy": null
+        },
+        "requestType": "PROPOSAL",
+        "submissionState": "WILL_SUBMIT",
+        "workflowBucket": "ACCEPTED_ACTIVE_ORPHAN",
+        "isParent": false,
+        "parentId": null,
+        "groupChildren": null,
+        "bid": null,
+        "members": [
+          {
+            "viewedAt": "2025-08-12T17:58:10.478Z",
+            "userId": "685b4692b22fa232b65a680e",
+            "type": "FOLLOWER"
+          },
+          {
+            "viewedAt": null,
+            "userId": "65fc4247bb94d40050bf71d9",
+            "type": "ASSIGNEE"
+          }
+        ],
+        "dueAt": "2025-09-22T19:00:00.000Z",
+        "jobWalkAt": null,
+        "rfisDueAt": "2025-09-08T19:00:00.000Z",
+        "expectedStartAt": "2026-02-09T17:00:00.000Z",
+        "expectedFinishAt": "2027-02-05T17:00:00.000Z",
+        "invitedAt": "2025-08-12T14:43:51.307Z",
+        "tradeName": "Lockers",
+        "projectSize": 34890,
+        "projectInformation": "<div>The initial project (\"seed project\") that will be awarded as the first task order concurrently with the basic contract is P-1538, SOF Armory located at MARSOC Complex, Stone Bay, Marine Corps Base (MCB) Camp Lejeune, North Carolina. The work consists of the construction of an SOF Armory building, supporting site infrastructure extensions, and distribution and improvements. Site infrastructure includes domestic water distribution, sanitary sewer distribution, and communications utility distribution. Site improvements include POV parking lots, tactical drives and aprons, Armory compound fencing and MARSOC installation fencing perimeter, and incidental related work.</div>",
+        "location": {
+          "country": "US",
+          "state": "NC",
+          "streetName": "MARSOC (Stone Bay Rifle Range)",
+          "streetNumber": null,
+          "suite": "",
+          "city": "Marine Corps Base Camp Lejeune",
+          "zip": null,
+          "complete": "MARSOC (Stone Bay Rifle Range), Marine Corps Base Camp Lejeune, NC, United States of America",
+          "coords": {
+            "lat": 34.5940586,
+            "lng": -77.4472796
+          },
+          "precisionLevel": null
+        },
+        "tradeSpecificInstructions": null,
+        "architect": "MBF Architects",
+        "engineer": null,
+        "propertyOwner": null,
+        "propertyTenant": null,
+        "declineReasons": [],
+        "additionalInfo": null,
+        "priority": "UNKNOWN",
+        "marketSector": "NONE",
+        "rom": null,
+        "winProbability": null,
+        "followUpAt": null,
+        "contractStartAt": null,
+        "contractDuration": null,
+        "averageCrewSize": null,
+        "estimatingHours": null,
+        "feePercentage": null,
+        "profitMargin": null,
+        "finalValue": null,
+        "isArchived": false,
+        "owningOfficeId": "68432ba4d4273311cf2c3022",
+        "isSealedBidding": false,
+        "clientValues": {
+          "name": "P-1538 SOF Armory (SEED project for new MACC)",
+          "dueAt": "2025-09-22T19:00:00.000Z",
+          "jobWalkAt": null,
+          "rfisDueAt": "2025-09-08T19:00:00.000Z",
+          "expectedStartAt": "2026-02-09T17:00:00.000Z",
+          "expectedFinishAt": "2027-02-05T17:00:00.000Z",
+          "tradeName": "Lockers",
+          "projectSize": 34890,
+          "projectInformation": "<div>The initial project (\"seed project\") that will be awarded as the first task order concurrently with the basic contract is P-1538, SOF Armory located at MARSOC Complex, Stone Bay, Marine Corps Base (MCB) Camp Lejeune, North Carolina. The work consists of the construction of an SOF Armory building, supporting site infrastructure extensions, and distribution and improvements. Site infrastructure includes domestic water distribution, sanitary sewer distribution, and communications utility distribution. Site improvements include POV parking lots, tactical drives and aprons, Armory compound fencing and MARSOC installation fencing perimeter, and incidental related work.</div>",
+          "location": {
+            "country": "US",
+            "state": "NC",
+            "streetName": "MARSOC (Stone Bay Rifle Range)",
+            "streetNumber": null,
+            "suite": "",
+            "city": "Marine Corps Base Camp Lejeune",
+            "zip": null,
+            "complete": "MARSOC (Stone Bay Rifle Range), Marine Corps Base Camp Lejeune, NC, United States of America",
+            "coords": {
+              "lat": 34.5940586,
+              "lng": -77.4472796
+            },
+            "precisionLevel": null
+          },
+          "tradeSpecificInstructions": null,
+          "architect": "MBF Architects"
+        }
+      }
+    }
+  ],
+  "total_original": 100,
+  "total_filtered": 5,
+  "filters_applied": {
+    "submission_state": "WILL_SUBMIT"
+  },
+  "filtered_at": "2025-08-12T23:49:18.768868"
+}

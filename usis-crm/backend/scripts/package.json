@@ -1,0 +1,9 @@
+{
+  "name": "setup-databases",
+  "version": "1.0.0",
+  "description": "Setup script for multi-database CRM system",
+  "main": "setupDatabases.js",
+  "scripts": {
+    "setup": "node setupDatabases.js"
+  }
+}

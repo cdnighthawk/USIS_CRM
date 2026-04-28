@@ -1,0 +1,304 @@
+/* USIS CRM - Sidebar Color Theme Options */
+/* Select one theme by uncommenting it and commenting out others */
+
+/* ==========================================================================
+   THEME 1: NAVY BLUE & SILVER (Professional Corporate)
+   ========================================================================== */
+.sidebar-theme-navy {
+  /* Navy Blue Sidebar */
+  --sidebar-bg: #1e3a8a;
+  --sidebar-bg-dark: #1e40af;
+  --sidebar-text: #e2e8f0;
+  --sidebar-text-hover: #ffffff;
+  --sidebar-accent: #60a5fa;
+  --sidebar-border: #3b82f6;
+  --sidebar-selected-bg: #2563eb;
+  --header-bg: #1d4ed8;
+}
+
+/* Override the main sidebar container background */
+.sidebar-theme-navy [style*="backgroundColor: rgb(28, 28, 28)"] {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  background-color: var(--sidebar-bg) !important;
+}
+
+/* Override header background */
+.sidebar-theme-navy [style*="backgroundColor: rgb(184, 134, 11)"] {
+  background-color: var(--header-bg) !important;
+}
+
+.sidebar-theme-navy .MuiDrawer-paper {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  border-right: 2px solid var(--sidebar-border) !important;
+}
+
+.sidebar-theme-navy .MuiListItemButton-root {
+  color: var(--sidebar-text) !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-theme-navy .MuiListItemIcon-root {
+  color: var(--sidebar-accent) !important;
+}
+
+.sidebar-theme-navy .MuiListItemButton-root:hover {
+  background-color: var(--sidebar-selected-bg) !important;
+  color: var(--sidebar-text-hover) !important;
+  transform: translateX(4px) !important;
+}
+
+.sidebar-theme-navy .MuiListItemButton-root.Mui-selected {
+  background-color: var(--sidebar-selected-bg) !important;
+  border-right: 3px solid var(--sidebar-accent) !important;
+}
+
+/* ==========================================================================
+   THEME 2: FOREST GREEN & CREAM (Nature/Organic)
+   ========================================================================== */
+.sidebar-theme-forest {
+  /* Forest Green Sidebar */
+  --sidebar-bg: #064e3b;
+  --sidebar-bg-dark: #065f46;
+  --sidebar-text: #d1fae5;
+  --sidebar-text-hover: #ffffff;
+  --sidebar-accent: #34d399;
+  --sidebar-border: #10b981;
+  --sidebar-selected-bg: #047857;
+  --header-bg: #059669;
+}
+
+/* Override the main sidebar container background */
+.sidebar-theme-forest [style*="backgroundColor: rgb(28, 28, 28)"] {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  background-color: var(--sidebar-bg) !important;
+}
+
+/* Override header background */
+.sidebar-theme-forest [style*="backgroundColor: rgb(184, 134, 11)"] {
+  background-color: var(--header-bg) !important;
+}
+
+.sidebar-theme-forest .MuiDrawer-paper {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  border-right: 2px solid var(--sidebar-border) !important;
+}
+
+.sidebar-theme-forest .MuiListItemButton-root {
+  color: var(--sidebar-text) !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-theme-forest .MuiListItemIcon-root {
+  color: var(--sidebar-accent) !important;
+}
+
+.sidebar-theme-forest .MuiListItemButton-root:hover {
+  background-color: var(--sidebar-selected-bg) !important;
+  color: var(--sidebar-text-hover) !important;
+  transform: translateX(4px) !important;
+}
+
+.sidebar-theme-forest .MuiListItemButton-root.Mui-selected {
+  background-color: var(--sidebar-selected-bg) !important;
+  border-right: 3px solid var(--sidebar-accent) !important;
+}
+
+/* ==========================================================================
+   THEME 3: DEEP PURPLE & GOLD (Luxury/Premium)
+   ========================================================================== */
+.sidebar-theme-purple {
+  /* Deep Purple Sidebar */
+  --sidebar-bg: #581c87;
+  --sidebar-bg-dark: #6b21a8;
+  --sidebar-text: #e9d5ff;
+  --sidebar-text-hover: #ffffff;
+  --sidebar-accent: #fbbf24;
+  --sidebar-border: #a855f7;
+  --sidebar-selected-bg: #7c3aed;
+  --header-bg: #8b5cf6;
+}
+
+/* Override the main sidebar container background */
+.sidebar-theme-purple [style*="backgroundColor: rgb(28, 28, 28)"] {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  background-color: var(--sidebar-bg) !important;
+}
+
+/* Override header background */
+.sidebar-theme-purple [style*="backgroundColor: rgb(184, 134, 11)"] {
+  background-color: var(--header-bg) !important;
+}
+
+.sidebar-theme-purple .MuiDrawer-paper {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  border-right: 2px solid var(--sidebar-border) !important;
+}
+
+.sidebar-theme-purple .MuiListItemButton-root {
+  color: var(--sidebar-text) !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-theme-purple .MuiListItemIcon-root {
+  color: var(--sidebar-accent) !important;
+}
+
+.sidebar-theme-purple .MuiListItemButton-root:hover {
+  background-color: var(--sidebar-selected-bg) !important;
+  color: var(--sidebar-text-hover) !important;
+  transform: translateX(4px) !important;
+}
+
+.sidebar-theme-purple .MuiListItemButton-root.Mui-selected {
+  background-color: var(--sidebar-selected-bg) !important;
+  border-right: 3px solid var(--sidebar-accent) !important;
+}
+
+/* ==========================================================================
+   THEME 4: CHARCOAL & CYAN (Modern Tech)
+   ========================================================================== */
+.sidebar-theme-charcoal {
+  /* Charcoal Sidebar */
+  --sidebar-bg: #374151;
+  --sidebar-bg-dark: #4b5563;
+  --sidebar-text: #e5e7eb;
+  --sidebar-text-hover: #ffffff;
+  --sidebar-accent: #06b6d4;
+  --sidebar-border: #0891b2;
+  --sidebar-selected-bg: #6b7280;
+  --header-bg: #0ea5e9;
+}
+
+/* Override the main sidebar container background */
+.sidebar-theme-charcoal [style*="backgroundColor: rgb(28, 28, 28)"] {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  background-color: var(--sidebar-bg) !important;
+}
+
+/* Override header background */
+.sidebar-theme-charcoal [style*="backgroundColor: rgb(184, 134, 11)"] {
+  background-color: var(--header-bg) !important;
+}
+
+.sidebar-theme-charcoal .MuiDrawer-paper {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  border-right: 2px solid var(--sidebar-border) !important;
+}
+
+.sidebar-theme-charcoal .MuiListItemButton-root {
+  color: var(--sidebar-text) !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-theme-charcoal .MuiListItemIcon-root {
+  color: var(--sidebar-accent) !important;
+}
+
+.sidebar-theme-charcoal .MuiListItemButton-root:hover {
+  background-color: var(--sidebar-selected-bg) !important;
+  color: var(--sidebar-text-hover) !important;
+  transform: translateX(4px) !important;
+}
+
+.sidebar-theme-charcoal .MuiListItemButton-root.Mui-selected {
+  background-color: var(--sidebar-selected-bg) !important;
+  border-right: 3px solid var(--sidebar-accent) !important;
+}
+
+/* ==========================================================================
+   THEME 5: WARM BROWN & ORANGE (Earthy Construction)
+   ========================================================================== */
+.sidebar-theme-brown {
+  /* Warm Brown Sidebar */
+  --sidebar-bg: #92400e;
+  --sidebar-bg-dark: #a16207;
+  --sidebar-text: #fef3c7;
+  --sidebar-text-hover: #ffffff;
+  --sidebar-accent: #f97316;
+  --sidebar-border: #ea580c;
+  --sidebar-selected-bg: #b45309;
+  --header-bg: #f59e0b;
+}
+
+/* Override the main sidebar container background */
+.sidebar-theme-brown [style*="backgroundColor: rgb(28, 28, 28)"] {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  background-color: var(--sidebar-bg) !important;
+}
+
+/* Override header background */
+.sidebar-theme-brown [style*="backgroundColor: rgb(184, 134, 11)"] {
+  background-color: var(--header-bg) !important;
+}
+
+.sidebar-theme-brown .MuiDrawer-paper {
+  background: linear-gradient(180deg, var(--sidebar-bg) 0%, var(--sidebar-bg-dark) 100%) !important;
+  border-right: 2px solid var(--sidebar-border) !important;
+}
+
+.sidebar-theme-brown .MuiListItemButton-root {
+  color: var(--sidebar-text) !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-theme-brown .MuiListItemIcon-root {
+  color: var(--sidebar-accent) !important;
+}
+
+.sidebar-theme-brown .MuiListItemButton-root:hover {
+  background-color: var(--sidebar-selected-bg) !important;
+  color: var(--sidebar-text-hover) !important;
+  transform: translateX(4px) !important;
+}
+
+.sidebar-theme-brown .MuiListItemButton-root.Mui-selected {
+  background-color: var(--sidebar-selected-bg) !important;
+  border-right: 3px solid var(--sidebar-accent) !important;
+}
+
+/* ==========================================================================
+   GENERAL ENHANCEMENTS FOR ALL THEMES
+   ========================================================================== */
+.sidebar-theme-navy .MuiDrawer-paper,
+.sidebar-theme-forest .MuiDrawer-paper,
+.sidebar-theme-purple .MuiDrawer-paper,
+.sidebar-theme-charcoal .MuiDrawer-paper,
+.sidebar-theme-brown .MuiDrawer-paper {
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+.sidebar-theme-navy .MuiListItemButton-root,
+.sidebar-theme-forest .MuiListItemButton-root,
+.sidebar-theme-purple .MuiListItemButton-root,
+.sidebar-theme-charcoal .MuiListItemButton-root,
+.sidebar-theme-brown .MuiListItemButton-root {
+  margin: 2px 8px !important;
+  border-radius: 8px !important;
+  padding: 12px 16px !important;
+}
+
+.sidebar-theme-navy .MuiListItemText-primary,
+.sidebar-theme-forest .MuiListItemText-primary,
+.sidebar-theme-purple .MuiListItemText-primary,
+.sidebar-theme-charcoal .MuiListItemText-primary,
+.sidebar-theme-brown .MuiListItemText-primary {
+  font-weight: 500 !important;
+  font-size: 0.95rem !important;
+}
+
+/* Add subtle animations for better UX */
+.sidebar-theme-navy .MuiListItemIcon-root,
+.sidebar-theme-forest .MuiListItemIcon-root,
+.sidebar-theme-purple .MuiListItemIcon-root,
+.sidebar-theme-charcoal .MuiListItemIcon-root,
+.sidebar-theme-brown .MuiListItemIcon-root {
+  transition: transform 0.2s ease !important;
+}
+
+.sidebar-theme-navy .MuiListItemButton-root:hover .MuiListItemIcon-root,
+.sidebar-theme-forest .MuiListItemButton-root:hover .MuiListItemIcon-root,
+.sidebar-theme-purple .MuiListItemButton-root:hover .MuiListItemIcon-root,
+.sidebar-theme-charcoal .MuiListItemButton-root:hover .MuiListItemIcon-root,
+.sidebar-theme-brown .MuiListItemButton-root:hover .MuiListItemIcon-root {
+  transform: scale(1.1) !important;
+}

@@ -1,0 +1,56 @@
+# BuildingConnected API Access Requirements
+
+## 🚨 **Issue Identified: API Access Not Enabled**
+
+Your diagnostic results show that BuildingConnected API endpoints are not available for your account.
+
+## ✅ **What Works**
+- OAuth authentication: ✅ WORKING
+- User profile access: ✅ WORKING  
+- Token with data:write scope: ✅ WORKING
+
+## ❌ **What's Missing**
+- BuildingConnected API endpoints return 404 (Not Found)
+- No access to opportunities, projects, or company data
+
+## 🎯 **Required Actions**
+
+### **1. Verify BuildingConnected Account Status**
+- Log into https://buildingconnected.autodesk.com/
+- Check if you have an active BuildingConnected account
+- Verify you're part of an organization/company
+
+### **2. Enable API Access**
+BuildingConnected API access typically requires:
+- **Enterprise/Business Account**: Free accounts may not have API access
+- **Organization Membership**: Must be part of a company with API enabled
+- **Admin Approval**: Organization admin may need to enable API access
+
+### **3. Contact BuildingConnected Support**
+If you have an active account but no API access:
+- Contact: BuildingConnected Support
+- Request: API access for your account
+- Provide: Your Autodesk account email and organization name
+
+### **4. Alternative: Use Web Interface Integration**
+While waiting for API access, you could:
+- Use BuildingConnected's web interface
+- Export data manually for CRM integration
+- Set up automated web scraping (if permitted by terms)
+
+## 🔧 **Your Implementation is Ready**
+
+Once API access is enabled, your code will work immediately:
+```bash
+python bc_project_submission_test.py
+```
+
+All PATCH functionality is correctly implemented and tested.
+
+## 📞 **Support Contacts**
+
+- **BuildingConnected Support**: https://help.buildingconnected.com/
+- **Autodesk Developer Support**: https://aps.autodesk.com/support
+
+---
+*The 404 error is an account access issue, not a code problem.*

@@ -1,0 +1,46 @@
+# Flask web framework for BC integration API
+Flask==2.3.3
+Flask-CORS==4.0.0
+
+# Authentication and security
+PyJWT==2.8.1
+Werkzeug==2.3.7
+
+# HTTP requests library for BuildingConnected API calls
+requests==2.31.0
+
+# PostgreSQL database adapter
+psycopg2-binary==2.9.7
+
+# PDF thumbnail generation (drawings)
+PyMuPDF==1.26.5
+
+# WH-347 and certified payroll PDF generation
+reportlab>=4.0.0
+
+# Environment variable loading
+python-dotenv==1.0.0
+
+# Date/time handling
+python-dateutil==2.8.2
+
+# JSON handling and validation
+jsonschema==4.19.0
+
+# Logging and debugging
+colorama==0.4.6
+
+# OAuth2 authentication
+authlib==1.2.1
+cryptography==42.0.8
+
+# Production workers / background jobs
+gunicorn==22.0.0
+gevent==24.2.1
+celery[redis]==5.4.0
+
+# Development dependencies
+pytest==7.4.2
+pytest-flask==1.2.0
+black==23.7.0
+flake8==6.0.0

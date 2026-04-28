@@ -1,0 +1,54 @@
+# Quick Example API Calls
+# =======================
+# Paste these one at a time into your terminal
+
+# Health Check
+curl http://localhost:8000/api/health | jq .
+
+# Get Authorization URL
+curl http://localhost:8000/api/auth/authorize | jq .
+
+# Sync All Tools for Project 123456
+curl -X POST http://localhost:8000/api/sync/procore \
+  -H "Content-Type: application/json" \
+  -d '{
+    "project_id": 123456,
+    "tools": ["drawings", "specifications", "rfis", "submittals"],
+    "force": false
+  }' | jq .
+
+# Sync Only Drawings (Faster)
+curl -X POST http://localhost:8000/api/sync/procore \
+  -H "Content-Type: application/json" \
+  -d '{
+    "project_id": 123456,
+    "tools": ["drawings"]
+  }' | jq .
+
+# Force Re-download (Ignore cached versions)
+curl -X POST http://localhost:8000/api/sync/procore \
+  -H "Content-Type: application/json" \
+  -d '{
+    "project_id": 123456,
+    "force": true
+  }' | jq .
+
+# Sync Only Recent Changes (Last 24 hours)
+curl -X POST http://localhost:8000/api/sync/procore \
+  -H "Content-Type: application/json" \
+  -d '{
+    "project_id": 123456,
+    "since": "2024-01-14T00:00:00Z"
+  }' | jq .
+
+# Check Sync Status for a Project
+curl "http://localhost:8000/api/sync/status?project_id=123456" | jq .
+
+# Check Specific Sync Job (replace uuid with sync_id from response)
+curl "http://localhost:8000/api/sync/jobs/abc-def-ghi" | jq .
+
+# Get Service Info
+curl http://localhost:8000/api/info | jq .
+
+# Get Authorization Code Token
+curl -X POST http://localhost:8000/api/auth/client-credentials | jq .

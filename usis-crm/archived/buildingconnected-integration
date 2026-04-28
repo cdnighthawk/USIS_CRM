@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""
+BuildingConnected API Access Diagnostic
+Tests various API endpoints to determine what's available for your account
+"""
+
+import json
+import requests
+
+def load_token():
+    """Load the access token"""
+    try:
+        with open('bc_token.json', 'r') as f:
+            return json.load(f)['access_token']
+    except Exception as e:
+        print(f"❌ Error loading token: {e}")
+        return None
+
+def test_api_endpoints():
+    """Test different API endpoints to see what's available"""
+    
+    access_token = load_token()
+    if not access_token:
+        return
+    
+    headers = {
+        'Authorization': f'Bearer {access_token}',
+        'Content-Type': 'application/json'
+    }
+    
+    # Test various endpoint patterns
+    endpoints_to_test = [
+        # BuildingConnected v2 API
+        'https://developer.api.autodesk.com/buildingconnected/v2/opportunities',
+        'https://developer.api.autodesk.com/buildingconnected/v2/projects',
+        'https://developer.api.autodesk.com/buildingconnected/v2/companies',
+        'https://developer.api.autodesk.com/buildingconnected/v2/bids',
+        
+        # BuildingConnected v1 API
+        'https://developer.api.autodesk.com/buildingconnected/v1/opportunities',
+        'https://developer.api.autodesk.com/buildingconnected/v1/projects',
+        
+        # User/Account endpoints
+        'https://developer.api.autodesk.com/userprofile/v1/users/@me',
+        'https://developer.api.autodesk.com/buildingconnected/v2/me',
+        
+        # Alternative API paths
+        'https://api.buildingconnected.com/v2/opportunities',
+        'https://api.buildingconnected.com/v1/opportunities',
+    ]
+    
+    print("🔍 Testing BuildingConnected API Endpoints")
+    print("=" * 50)
+    
+    working_endpoints = []
+    
+    for endpoint in endpoints_to_test:
+        try:
+            print(f"\n🌐 Testing: {endpoint}")
+            response = requests.get(endpoint, headers=headers, timeout=10)
+            
+            print(f"   Status: {response.status_code}")
+            
+            if response.status_code == 200:
+                print("   ✅ SUCCESS! This endpoint works")
+                working_endpoints.append(endpoint)
+                
+                try:
+                    data = response.json()
+                    if 'data' in data:
+                        print(f"   📊 Found {len(data['data'])} items")
+                    else:
+                        print(f"   📄 Response keys: {list(data.keys())}")
+                except:
+                    print("   📄 Non-JSON response")
+                    
+            elif response.status_code == 404:
+                print("   ❌ Not Found (404)")
+            elif response.status_code == 403:
+                print("   🚫 Forbidden (403) - No permission")
+            elif response.status_code == 401:
+                print("   🔐 Unauthorized (401) - Auth issue")
+            else:
+                print(f"   ⚠️ Status {response.status_code}: {response.text[:100]}")
+                
+        except requests.exceptions.Timeout:
+            print("   ⏰ Request timeout")
+        except requests.exceptions.ConnectionError:
+            print("   🔌 Connection error")
+        except Exception as e:
+            print(f"   ❌ Error: {e}")
+    
+    print("\n" + "=" * 50)
+    print("📋 SUMMARY")
+    print("=" * 50)
+    
+    if working_endpoints:
+        print("✅ Working endpoints found:")
+        for endpoint in working_endpoints:
+            print(f"   - {endpoint}")
+    else:
+        print("❌ No working endpoints found")
+        print("\nThis suggests:")
+        print("1. Your account needs BuildingConnected API access enabled")
+        print("2. You might need to be part of an organization")
+        print("3. The API might require a different authentication method")
+        print("4. Contact BuildingConnected support for API access")
+
+if __name__ == "__main__":
+    test_api_endpoints()

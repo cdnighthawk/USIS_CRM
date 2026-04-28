@@ -1,0 +1,15 @@
+# Streamlit server settings for the estimating-agent UI.
+# https://docs.streamlit.io/develop/api-reference/configuration/config.toml
+#
+# Load this file by running `streamlit run streamlit_app.py` from the repo root
+# (folder that contains `.streamlit/`). Otherwise the default limit is 200 MB and
+# large PDFs fail in the browser as a generic "network" error.
+[server]
+# Maximum upload size in megabytes (upload is buffered in server RAM during Streamlit upload).
+# 20480 MB = 20 GB — comfortable on high-RAM workstations (e.g. 64–128 GB). Lower on laptops.
+maxUploadSize = 20480
+# WebSocket max message size (MB); keep in line with large payloads if you raise maxUploadSize.
+maxMessageSize = 20480
+
+[browser]
+gatherUsageStats = false

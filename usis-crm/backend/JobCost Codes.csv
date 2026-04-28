@@ -1,0 +1,382 @@
+Code,Title,Level
+00 00 00,Procurement and Contracting Requirements,1
+01 00 00,General Requirements,1
+02 00 00,Existing Conditions,1
+03 00 00,Concrete,1
+04 00 00,Masonry,1
+05 00 00,Metals,1
+06 00 00,"Wood, Plastics, and Composites",1
+07 00 00,Thermal and Moisture Protection,1
+08 00 00,Openings,1
+09 00 00,Finishes,1
+10 00 00,Specialties,1
+11 00 00,Equipment,1
+12 00 00,Furnishings,1
+13 00 00,Special Construction,1
+14 00 00,Conveying Equipment,1
+21 00 00,Fire Suppression,1
+22 00 00,Plumbing,1
+23 00 00,"Heating, Ventilating, and Air Conditioning (HVAC)",1
+25 00 00,Integrated Automation,1
+26 00 00,Electrical,1
+27 00 00,Communications,1
+28 00 00,Electronic Safety and Security,1
+00 01 00,Introductory Information,2
+00 10 00,Solicitation,2
+00 20 00,Instructions for Procurement,2
+00 30 00,Available Information,2
+00 40 00,Procurement Forms and Supplements,2
+00 50 00,Contracting Forms and Supplements,2
+00 60 00,Project Forms,2
+00 70 00,Conditions of the Contract,2
+00 80 00,Unassigned (Reserved),2
+00 90 00,"Revisions, Clarifications, and Modifications",2
+01 10 00,Summary,2
+01 20 00,Price and Payment Procedures,2
+01 30 00,Administrative Requirements,2
+01 40 00,Quality Requirements,2
+01 50 00,Temporary Facilities and Controls,2
+01 60 00,Product Requirements,2
+01 70 00,Execution and Closeout Requirements,2
+01 80 00,Performance Requirements,2
+01 90 00,Life Cycle Activities,2
+02 01 00,Maintenance of Existing Conditions,2
+02 05 00,Common Work Results for Existing Conditions,2
+02 20 00,Assessment,2
+02 40 00,Demolition,2
+02 50 00,Site Remediation,2
+02 60 00,Contaminated Site Material Removal,2
+03 01 00,Maintenance of Concrete,2
+03 05 00,Common Work Results for Concrete,2
+03 10 00,Concrete Forming and Accessories,2
+03 20 00,Concrete Reinforcing,2
+03 30 00,Cast-in-Place Concrete,2
+03 40 00,Precast Concrete,2
+03 50 00,Cast Decks and Underlayment,2
+03 60 00,Grouting,2
+03 80 00,Concrete Cutting and Boring,2
+04 01 00,Maintenance of Masonry,2
+04 05 00,Common Work Results for Masonry,2
+04 20 00,Unit Masonry,2
+04 40 00,Stone Assemblies,2
+04 70 00,Manufactured Masonry,2
+05 01 00,Maintenance of Metals,2
+05 05 00,Common Work Results for Metals,2
+05 10 00,Structural Metal Framing,2
+05 20 00,Metal Joists,2
+05 30 00,Metal Decking,2
+05 40 00,Cold-Formed Metal Framing,2
+05 50 00,Metal Fabrications,2
+05 70 00,Decorative Metal,2
+06 01 00,"Maintenance of Wood, Plastics, and Composites",2
+06 05 00,"Common Work Results for Wood, Plastics, and Composites",2
+06 10 00,Rough Carpentry,2
+06 20 00,Finish Carpentry,2
+06 40 00,Architectural Woodwork,2
+06 50 00,Structural Plastics,2
+06 70 00,Structural Composites,2
+07 01 00,Operation and Maintenance of Thermal and Moisture Protection,2
+07 10 00,Dampproofing and Waterproofing,2
+07 20 00,Thermal Protection,2
+07 30 00,Steep Slope Roofing,2
+07 50 00,Membrane Roofing,2
+07 60 00,Flashing and Sheet Metal,2
+07 70 00,Roof and Wall Specialties and Accessories,2
+07 80 00,Fire and Smoke Protection,2
+07 90 00,Joint Protection,2
+08 01 00,Operation and Maintenance of Openings,2
+08 05 00,Common Work Results for Openings,2
+08 10 00,Doors and Frames,2
+08 30 00,Specialty Doors and Frames,2
+08 40 00,Entrances and Storefronts,2
+08 50 00,Windows,2
+08 70 00,Hardware,2
+08 80 00,Glazing,2
+09 01 00,Maintenance of Finishes,2
+09 05 00,Common Work Results for Finishes,2
+09 20 00,Plaster and Gypsum Board,2
+09 30 00,Tiling,2
+09 50 00,Ceilings,2
+09 60 00,Flooring,2
+09 70 00,Wall Finishes,2
+09 90 00,Painting and Coating,2
+10 01 00,Operation and Maintenance of Specialties,2
+10 10 00,Information Specialties,2
+10 20 00,Interior Specialties,2
+10 40 00,Safety Specialties,2
+10 50 00,Storage Specialties,2
+10 70 00,Exterior Specialties,2
+11 01 00,Operation and Maintenance of Equipment,2
+11 10 00,Library Equipment,2
+11 13 00,Loading Dock Equipment,2
+11 30 00,Residential Equipment,2
+11 40 00,Foodservice Equipment,2
+11 50 00,Educational and Scientific Equipment,2
+11 60 00,Entertainment and Recreation Equipment,2
+11 70 00,Healthcare Equipment,2
+11 80 00,Facility Maintenance and Operation Equipment,2
+12 01 00,Operation and Maintenance of Furnishings,2
+12 10 00,Art,2
+12 20 00,Window Treatments,2
+12 30 00,Casework,2
+12 40 00,Furnishings and Accessories,2
+12 50 00,Furniture,2
+12 60 00,Multiple Seating,2
+12 90 00,Other Furnishings,2
+13 10 00,Special Facility Components,2
+13 20 00,Special Purpose Rooms,2
+13 30 00,Special Structures,2
+13 40 00,Integrated Construction,2
+13 48 00,"Sound, Vibration, and Seismic Control",2
+14 01 00,Operation and Maintenance of Conveying Equipment,2
+14 20 00,Elevators,2
+14 30 00,Escalators and Moving Walks,2
+14 40 00,Lifts,2
+21 01 00,Operation and Maintenance of Fire Suppression,2
+21 05 00,Common Work Results for Fire Suppression,2
+21 10 00,Water-Based Fire-Suppression Systems,2
+21 20 00,Fire-Extinguishing Systems,2
+21 30 00,Fire Pumps and Controllers,2
+22 01 00,Operation and Maintenance of Plumbing,2
+22 05 00,Common Work Results for Plumbing,2
+22 10 00,Plumbing Piping and Pumps,2
+22 30 00,Plumbing Equipment,2
+22 40 00,Plumbing Fixtures,2
+23 01 00,Operation and Maintenance of HVAC Systems,2
+23 05 00,Common Work Results for HVAC,2
+23 07 00,HVAC Insulation,2
+23 09 00,Instrumentation and Controls for HVAC,2
+23 20 00,HVAC Piping and Pumps,2
+23 30 00,HVAC Air Distribution,2
+23 50 00,Central Heating Equipment,2
+23 60 00,Central Cooling Equipment,2
+25 01 00,Operation and Maintenance of Integrated Automation,2
+25 05 00,Common Work Results for Integrated Automation,2
+25 10 00,Integrated Automation Network Equipment,2
+25 30 00,Integrated Automation Instrumentation and Terminal Devices,2
+25 35 00,Integrated Automation Control Strategies,2
+25 50 00,Integrated Automation Software,2
+25 90 00,Integrated Automation Control Sequences,2
+26 01 00,Operation and Maintenance of Electrical Systems,2
+26 05 00,Common Work Results for Electrical,2
+26 10 00,Medium-Voltage Electrical Distribution,2
+26 20 00,Low-Voltage Electrical Distribution,2
+26 30 00,Facility Electrical Power Generating and Storing Equipment,2
+26 40 00,Electrical and Cathodic Protection,2
+26 50 00,Lighting,2
+27 01 00,Operation and Maintenance of Communications Systems,2
+27 05 00,Common Work Results for Communications,2
+27 10 00,Structured Cabling,2
+27 20 00,Data Communications,2
+27 30 00,Voice Communications,2
+27 40 00,Audio-Video Communications,2
+28 01 00,Operation and Maintenance of Electronic Safety and Security Systems,2
+28 05 00,Common Work Results for Electronic Safety and Security,2
+28 10 00,Access Control,2
+28 20 00,Video Surveillance,2
+28 30 00,Intrusion Detection,2
+28 31 00,Fire Detection and Alarm,2
+28 40 00,Electronic Monitoring and Control,2
+00 01 01,Project Title Page,3
+00 01 05,Certifications Page,3
+00 01 07,Seals Page,3
+00 01 10,Table of Contents,3
+00 01 15,List of Drawing Sheets,3
+00 01 20,List of Schedules,3
+00 11 00,Advertisements and Invitations,3
+00 11 13,Advertisement for Bids (Invitation to Bid),3
+00 11 16,Invitation to Bid (Letter),3
+00 21 00,Instructions,3
+00 21 13,Instructions to Bidders,3
+00 22 00,Supplementary Instructions,3
+00 23 00,Procurement Definitions,3
+00 24 00,Procurement Scopes,3
+00 25 00,Procurement Meetings,3
+00 26 00,Procurement Substitution Procedures,3
+00 31 00,Available Project Information,3
+00 31 13,Preliminary Schedules,3
+00 31 21,Surveys,3
+00 31 26,Existing Utility Data,3
+00 31 32,Geotechnical Data,3
+00 31 43,Permit Application Forms,3
+00 41 00,Bid Forms,3
+00 41 13,Bid Form (Single-Prime Contract),3
+00 41 16,Bid Form (Multiple-Prime Contracts),3
+00 42 00,Proposal Forms,3
+00 43 00,Procurement Form Supplements,3
+00 43 13,Bid Security Form,3
+00 43 21,Allowance Form,3
+00 43 22,Unit Price Form,3
+00 43 25,Substitution Request Form (During Procurement),3
+00 43 43,Wage Rates Form,3
+00 45 00,Representations and Certifications,3
+00 45 13,Bidder's Qualifications,3
+00 45 16,Non-Collusion Affidavit,3
+00 45 19,Conflict of Interest Statement,3
+00 45 26,Contractor's License Statement,3
+00 51 00,Notice of Award,3
+00 52 00,Agreement Forms,3
+00 52 13,Agreement Form (Single-Prime Contract),3
+00 54 00,Agreement Form Supplements,3
+00 55 00,Notice to Proceed,3
+00 61 00,Bond Forms,3
+00 61 13,Performance Bond Form,3
+00 61 16,Payment Bond Form,3
+00 62 00,Certificates and Other Forms,3
+00 63 00,Clarification and Modification Forms,3
+00 65 00,Closeout Forms,3
+00 71 00,Contracting Definitions,3
+00 72 00,General Conditions,3
+00 73 00,Supplementary Conditions,3
+00 91 00,Precontract Revisions,3
+00 93 00,Record Clarifications and Proposals,3
+00 94 00,"Record Modifications (Change Orders, Addenda)",3
+01 11 00,Summary of Work,3
+01 12 00,Multi-Contract Summary,3
+01 14 00,Work Restrictions,3
+01 21 00,Allowances,3
+01 22 00,Unit Prices,3
+01 26 00,Contract Modification Procedures,3
+01 29 00,Payment Procedures,3
+01 31 00,Project Management and Coordination,3
+01 32 00,Construction Progress Documentation,3
+01 33 00,Submittal Procedures,3
+01 41 00,Regulatory Requirements,3
+01 43 00,Quality Assurance,3
+01 45 00,Quality Control,3
+01 51 00,Temporary Utilities,3
+01 52 00,Construction Facilities,3
+01 55 00,Vehicular Access and Parking,3
+01 56 00,Temporary Barriers and Enclosures,3
+01 57 00,Temporary Controls,3
+01 61 00,Common Product Requirements,3
+01 65 00,Product Delivery Requirements,3
+01 66 00,Product Storage and Handling Requirements,3
+01 71 00,Examination and Preparation,3
+01 73 00,Execution,3
+01 73 29,Cutting and Patching,3
+01 74 00,Cleaning and Waste Management,3
+01 77 00,Closeout Procedures,3
+01 78 00,Closeout Submittals,3
+01 79 00,Demonstration and Training,3
+01 91 00,Commissioning,3
+02 21 00,Surveys,3
+02 24 00,Environmental Assessment,3
+02 41 00,Demolition,3
+02 41 13,Selective Site Demolition,3
+02 41 16,Structure Demolition,3
+02 41 19,Selective Structure Demolition,3
+02 52 00,Hazardous Material Remediation,3
+03 11 00,Concrete Forming,3
+03 15 00,Concrete Accessories,3
+03 31 00,Structural Concrete,3
+03 33 00,Architectural Concrete,3
+03 35 00,Concrete Finishing,3
+03 62 00,Non-Shrink Grouting,3
+03 63 00,Epoxy Grouting,3
+04 21 00,Clay Unit Masonry,3
+04 21 13,Brick Masonry,3
+04 22 00,Concrete Unit Masonry,3
+05 12 00,Structural Steel Framing,3
+05 12 13,Architecturally Exposed Structural Steel Framing,3
+05 21 00,Steel Joist Framing,3
+05 31 00,Steel Decking,3
+05 51 00,Metal Stairs,3
+05 51 13,Metal Pan Stairs,3
+05 52 00,Metal Railings,3
+06 11 00,Wood Framing,3
+06 13 00,Heavy Timber Construction,3
+06 16 00,Sheathing,3
+06 41 00,Custom Casework,3
+06 46 00,Wood Trim,3
+07 11 00,Dampproofing,3
+07 13 00,Sheet Waterproofing,3
+07 14 00,Fluid-Applied Waterproofing,3
+07 21 00,Thermal Insulation,3
+07 21 13,Board Insulation,3
+07 22 00,Roof and Deck Insulation,3
+07 24 00,Exterior Insulation and Finish Systems (EIFS),3
+07 25 00,Weather Barriers,3
+07 31 00,Shingles and Shakes,3
+07 32 00,Roof Tiles,3
+07 51 00,Built-Up Bituminous Roofing,3
+07 52 00,Modified Bituminous Roofing,3
+07 53 00,Elastomeric Membrane Roofing,3
+07 54 00,Thermoplastic Membrane Roofing,3
+07 62 00,Sheet Metal Flashing and Trim,3
+07 84 00,Firestopping,3
+07 92 00,Joint Sealants,3
+08 11 00,Metal Doors and Frames,3
+08 14 00,Wood Doors,3
+08 51 00,Metal Windows,3
+08 52 00,Wood Windows,3
+09 21 00,Gypsum Board Assemblies,3
+09 51 00,Acoustical Ceilings,3
+09 91 00,Painting,3
+10 11 00,Visual Display Units,3
+10 12 00,Display Cases,3
+10 13 00,Directories,3
+10 14 00,Signage,3
+10 14 53,Traffic Signage,3
+10 21 00,Compartments and Cubicles,3
+10 21 13,Toilet Compartments,3
+10 22 00,Partitions,3
+10 22 13,Wire Mesh Partitions,3
+10 22 19,Demountable Partitions,3
+10 26 00,Wall and Corner Protection,3
+10 28 00,"Toilet, Bath, and Laundry Accessories",3
+10 44 00,Fire Protection Specialties,3
+10 44 13,Fire Extinguishers,3
+10 51 00,Lockers,3
+10 55 00,Postal Specialties,3
+12 51 00,Office Furniture,3
+12 52 00,Seating,3
+13 11 00,Swimming Pools,3
+13 13 00,Athletic and Recreational Special Construction,3
+13 34 00,Fabric Structures,3
+14 21 00,Electric Traction Elevators,3
+14 24 00,Hydraulic Elevators,3
+14 42 00,Wheelchair Lifts,3
+21 05 13,Common Work Results for Fire-Suppression Piping,3
+21 05 16,Expansion Fittings and Loops for Fire-Suppression Piping,3
+21 05 17,Sleeves and Sleeve Seals for Fire-Suppression Piping,3
+21 05 19,Meters and Gages for Fire-Suppression Systems,3
+21 05 23,General-Duty Valves for Water-Based Fire-Suppression Piping,3
+21 11 00,Facility Fire-Suppression Water-Service Piping,3
+21 12 00,Fire-Suppression Standpipes,3
+21 13 00,Fire-Suppression Sprinkler Systems,3
+21 13 13,Wet-Pipe Sprinkler Systems,3
+21 13 16,Dry-Pipe Sprinkler Systems,3
+21 22 00,Clean-Agent Fire-Extinguishing Systems,3
+21 31 00,Fire Pumps,3
+22 05 13,Common Motor Requirements for Plumbing Equipment,3
+22 05 19,Meters and Gages for Plumbing Piping,3
+22 05 23,General-Duty Valves for Plumbing Piping,3
+22 05 29,Hangers and Supports for Plumbing Piping and Equipment,3
+22 05 53,Identification for Plumbing Piping and Equipment,3
+22 11 00,Facility Water Distribution,3
+22 13 00,Facility Sanitary Sewerage,3
+22 14 00,Facility Storm Drainage,3
+23 05 13,Common Motor Requirements for HVAC Equipment,3
+23 05 19,Meters and Gages for HVAC Piping,3
+23 05 23,General-Duty Valves for HVAC Piping,3
+23 05 29,Hangers and Supports for HVAC Piping and Equipment,3
+23 05 53,Identification for HVAC Piping and Equipment,3
+23 05 93,"Testing, Adjusting, and Balancing for HVAC",3
+23 21 00,Hydronic Piping and Pumps,3
+26 05 13,Medium-Voltage Cables,3
+26 05 19,Low-Voltage Electrical Power Conductors and Cables,3
+26 05 26,Grounding and Bonding for Electrical Systems,3
+26 05 29,Hangers and Supports for Electrical Systems,3
+26 05 33,Raceway and Boxes for Electrical Systems,3
+26 05 43,Underground Ducts and Raceways for Electrical Systems,3
+26 05 53,Identification for Electrical Systems,3
+26 24 00,Switchboards and Panelboards,3
+26 27 00,Low-Voltage Distribution Equipment,3
+26 51 00,Interior Lighting,3
+26 56 00,Exterior Lighting,3
+27 11 00,Communications Equipment Room Fittings,3
+27 21 00,Data Communications Network Equipment,3
+28 13 00,Access Control Systems,3
+28 23 00,Video Surveillance Systems,3
+28 31 13,Fire Detection and Alarm Systems,3

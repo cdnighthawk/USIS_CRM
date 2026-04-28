@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USIS Construction CRM</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1C1C1C 0%, #2D2D2D 100%);
+            color: #FFFFFF;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            text-align: center;
+            max-width: 800px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(184, 134, 11, 0.2);
+        }
+        
+        .logo {
+            font-size: 3rem;
+            color: #B8860B;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .title {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #B8860B;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #CCCCCC;
+        }
+        
+        .status-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .status-card {
+            background: rgba(184, 134, 11, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid #B8860B;
+        }
+        
+        .status-title {
+            font-size: 1.2rem;
+            color: #B8860B;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .status-value {
+            font-size: 1.5rem;
+            color: #FFFFFF;
+            margin-bottom: 5px;
+        }
+        
+        .status-description {
+            color: #CCCCCC;
+            font-size: 0.9rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #B8860B;
+            color: #1C1C1C;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 10px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn:hover {
+            background: #DAA520;
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: #B8860B;
+            border: 2px solid #B8860B;
+        }
+        
+        .btn-secondary:hover {
+            background: #B8860B;
+            color: #1C1C1C;
+        }
+        
+        .integration-section {
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(184, 134, 11, 0.1);
+            border-radius: 10px;
+            border: 1px solid #B8860B;
+        }
+        
+        .success {
+            color: #4CAF50;
+        }
+        
+        .warning {
+            color: #FF9800;
+        }
+        
+        .error {
+            color: #F44336;
+        }
+        
+        #message {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+        }
+        
+        .message-success {
+            background: rgba(76, 175, 80, 0.2);
+            border: 1px solid #4CAF50;
+            color: #4CAF50;
+        }
+        
+        .message-error {
+            background: rgba(244, 67, 54, 0.2);
+            border: 1px solid #F44336;
+            color: #F44336;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🏗️</div>
+        <h1 class="title">USIS Construction CRM</h1>
+        <p class="subtitle">Your comprehensive construction project management solution</p>
+        
+        <div class="status-grid">
+            <div class="status-card">
+                <div class="status-title">Backend Server</div>
+                <div class="status-value success" id="backend-status">✅ Running</div>
+                <div class="status-description">Node.js API on port 3001</div>
+            </div>
+            
+            <div class="status-card">
+                <div class="status-title">Database</div>
+                <div class="status-value success" id="db-status">✅ Connected</div>
+                <div class="status-description">PostgreSQL connection active</div>
+            </div>
+            
+            <div class="status-card">
+                <div class="status-title">BuildingConnected</div>
+                <div class="status-value warning" id="bc-status">⚠️ Mock Mode</div>
+                <div class="status-description">Integration ready for testing</div>
+            </div>
+        </div>
+        
+        <div>
+            <button class="btn" onclick="testBackend()">Test Backend API</button>
+            <button class="btn btn-secondary" onclick="testBcIntegration()">Test BC Integration</button>
+        </div>
+        
+        <div class="integration-section">
+            <h3 style="color: #B8860B; margin-top: 0;">BuildingConnected Integration</h3>
+            <p>Your BuildingConnected credentials are configured and ready for testing.</p>
+            <button class="btn" onclick="triggerBcPull()">Trigger BC Data Pull</button>
+            <button class="btn btn-secondary" onclick="openBcSettings()">BC Settings</button>
+        </div>
+        
+        <div id="message"></div>
+        
+        <div style="margin-top: 40px; font-size: 0.9rem; color: #CCCCCC;">
+            <p><strong>Next Steps:</strong></p>
+            <ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+                <li>Backend API is fully functional on http://localhost:3001</li>
+                <li>Database connection is established</li>
+                <li>BuildingConnected integration is configured with your credentials</li>
+                <li>Frontend development server can be started with: <code>cd frontend && npm run dev</code></li>
+                <li>Access BC Settings at: <code>/admin/bc-settings</code></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function showMessage(text, type = 'success') {
+            const messageEl = document.getElementById('message');
+            messageEl.textContent = text;
+            messageEl.className = `message-${type}`;
+            messageEl.style.display = 'block';
+            
+            setTimeout(() => {
+                messageEl.style.display = 'none';
+            }, 5000);
+        }
+        
+        async function testBackend() {
+            try {
+                const response = await fetch('/health');
+                const data = await response.json();
+                showMessage(`Backend test successful! Status: ${data.status}, Uptime: ${Math.round(data.uptime)}s`, 'success');
+            } catch (error) {
+                showMessage(`Backend test failed: ${error.message}`, 'error');
+            }
+        }
+        
+        async function testBcIntegration() {
+            try {
+                const response = await fetch('/api/bc-integration/status', {
+                    headers: {
+                        'Authorization': 'Bearer test-token-for-demo'
+                    }
+                });
+                const data = await response.json();
+                showMessage(`BC Integration test successful! Status: ${data.status}`, 'success');
+            } catch (error) {
+                showMessage(`BC Integration test failed: ${error.message}`, 'error');
+            }
+        }
+        
+        async function triggerBcPull() {
+            try {
+                showMessage('Triggering BuildingConnected data pull...', 'success');
+                const response = await fetch('/api/bc-integration/trigger-pull', {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': 'Bearer test-token-for-demo',
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({})
+                });
+                const data = await response.json();
+                showMessage(`BC Data Pull completed! ${data.message}`, 'success');
+            } catch (error) {
+                showMessage(`BC Data Pull failed: ${error.message}`, 'error');
+            }
+        }
+        
+        function openBcSettings() {
+            window.open('/admin/bc-settings', '_blank');
+        }
+        
+        // Test backend on page load
+        window.addEventListener('load', testBackend);
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {"number": "06 40 00", "title": "Architectural Woodwork"},
+  {"number": "06 41 00", "title": "Architectural Wood Casework"},
+  {"number": "06 42 00", "title": "Wood Veneer Paneling"},
+  {"number": "08 11 00", "title": "Steel Doors and Frames"},
+  {"number": "08 14 00", "title": "Wood Doors"},
+  {"number": "08 34 00", "title": "Specialty Doors and Frames"},
+  {"number": "08 71 00", "title": "Door Hardware"},
+  {"number": "10 11 00", "title": "Visual Display Surfaces"},
+  {"number": "10 14 00", "title": "Signage"},
+  {"number": "10 21 00", "title": "Compartments and Cubicles"},
+  {"number": "10 26 00", "title": "Wall and Door Protection"},
+  {"number": "10 28 00", "title": "Toilet, Bath, and Laundry Accessories"},
+  {"number": "10 44 00", "title": "Fire Protection Specialties"},
+  {"number": "10 51 00", "title": "Lockers"},
+  {"number": "12 50 00", "title": "Furniture"},
+  {"number": "12 51 00", "title": "Office Furniture"},
+  {"number": "12 52 00", "title": "Seating"},
+  {"number": "12 56 00", "title": "Institutional Furniture"}
+]

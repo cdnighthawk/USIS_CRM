@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+  <body style="margin:0;padding:0;background:#f3f4f6;font-family:Segoe UI,Arial,sans-serif;color:#111827;">
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="padding:24px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="680" cellspacing="0" cellpadding="0" style="max-width:680px;width:100%;background:#ffffff;border-radius:10px;overflow:hidden;border:1px solid #e5e7eb;">
+            <tr>
+              <td style="background:{{ company.brand_primary }};padding:18px 24px;color:#fff;">
+                <h2 style="margin:0;font-size:20px;">Request for Proposal</h2>
+                <p style="margin:6px 0 0;font-size:13px;opacity:.9;">{{ company.name }}</p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:22px 24px;">
+                <p style="margin:0 0 10px;">Hello {{ vendor_name }},</p>
+                <p style="margin:0 0 12px;line-height:1.5;">
+                  You are invited to submit pricing for <strong>{{ rfp_title }}</strong>.
+                </p>
+                {% if rfp_description %}
+                <p style="margin:0 0 12px;line-height:1.5;">{{ rfp_description }}</p>
+                {% endif %}
+
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:0 0 14px;">
+                  <tr>
+                    <td>
+                      <p style="margin:0;"><strong>Due date:</strong> {{ due_date or 'N/A' }}</p>
+                    </td>
+                    <td align="right">
+                      {% if due_urgency == 'urgent' %}
+                      <span style="display:inline-block;background:#fee2e2;color:#991b1b;border:1px solid #fecaca;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;">Urgent · due soon</span>
+                      {% elif due_urgency == 'watch' %}
+                      <span style="display:inline-block;background:#fff7ed;color:#9a3412;border:1px solid #fed7aa;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;">Due in the next 72 hours</span>
+                      {% elif due_urgency == 'overdue' %}
+                      <span style="display:inline-block;background:#fef2f2;color:#b91c1c;border:1px solid #fecaca;padding:3px 8px;border-radius:999px;font-size:11px;font-weight:700;">Past due</span>
+                      {% endif %}
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border-collapse:collapse;margin:12px 0 18px;">
+                  <thead>
+                    <tr>
+                      <th style="text-align:left;border-bottom:2px solid #e5e7eb;padding:8px 6px;font-size:13px;">Line Item</th>
+                      <th style="text-align:right;border-bottom:2px solid #e5e7eb;padding:8px 6px;font-size:13px;">Qty</th>
+                      <th style="text-align:left;border-bottom:2px solid #e5e7eb;padding:8px 6px;font-size:13px;">Specifications</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {% for item in line_items %}
+                    <tr>
+                      <td style="border-bottom:1px solid #f1f5f9;padding:8px 6px;font-size:13px;vertical-align:top;">{{ item.description }}</td>
+                      <td style="border-bottom:1px solid #f1f5f9;padding:8px 6px;font-size:13px;text-align:right;vertical-align:top;">{{ item.quantity }}</td>
+                      <td style="border-bottom:1px solid #f1f5f9;padding:8px 6px;font-size:13px;vertical-align:top;">{{ item.specifications or '—' }}</td>
+                    </tr>
+                    {% endfor %}
+                  </tbody>
+                </table>
+                {% if line_item_hidden_count and line_item_hidden_count > 0 %}
+                <p style="margin:0 0 14px;font-size:12px;color:#6b7280;">+ {{ line_item_hidden_count }} additional line item(s) included in the public quote form.</p>
+                {% endif %}
+
+                <p style="margin:0 0 14px;line-height:1.5;">Submit your quote securely using the button below:</p>
+                <p style="margin:0 0 18px;">
+                  <a href="{{ submit_link }}" style="display:inline-block;background:{{ company.brand_primary }};color:#fff;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:700;">Submit Your Quote</a>
+                </p>
+                <p style="margin:0;font-size:12px;color:#6b7280;line-height:1.45;">
+                  If the button does not open, copy this URL into your browser:<br>
+                  <a href="{{ submit_link }}" style="color:{{ company.brand_accent }};">{{ submit_link }}</a>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:14px 24px;background:#f9fafb;border-top:1px solid #e5e7eb;font-size:12px;color:#6b7280;">
+                <div>{{ company.name }} · {{ company.phone }} · {{ company.email }}</div>
+                {% if company.website %}<div style="margin-top:4px;">{{ company.website }}</div>{% endif %}
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,4376 @@
+{
+  "source": "California CDTFA Sales & Use Tax Rates",
+  "effective_date": "2026-04-01",
+  "generated_at_utc": "2026-04-13T14:31:12.450116+00:00",
+  "notes": "Rates are city/county level from official CDTFA data. ZIP codes can span multiple rates, so city/county matching is preferred.",
+  "locations": {
+    "Adelanto": {
+      "location": "Adelanto",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Agoura Hills": {
+      "location": "Agoura Hills",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Alameda": {
+      "location": "Alameda",
+      "rate": 0.1075,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Alameda County": {
+      "location": "Alameda County",
+      "rate": 0.1025,
+      "county": "Alameda",
+      "type": "County",
+      "notes": ""
+    },
+    "Albany": {
+      "location": "Albany",
+      "rate": 0.1075,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Alhambra": {
+      "location": "Alhambra",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Aliso Viejo": {
+      "location": "Aliso Viejo",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Alpine County": {
+      "location": "Alpine County",
+      "rate": 0.0725,
+      "county": "Alpine",
+      "type": "County",
+      "notes": ""
+    },
+    "Alturas": {
+      "location": "Alturas",
+      "rate": 0.0725,
+      "county": "Modoc",
+      "type": "City",
+      "notes": ""
+    },
+    "Amador City": {
+      "location": "Amador City",
+      "rate": 0.08,
+      "county": "Amador",
+      "type": "City",
+      "notes": ""
+    },
+    "Amador County": {
+      "location": "Amador County",
+      "rate": 0.0775,
+      "county": "Amador",
+      "type": "County",
+      "notes": ""
+    },
+    "American Canyon": {
+      "location": "American Canyon",
+      "rate": 0.0775,
+      "county": "Napa",
+      "type": "City",
+      "notes": ""
+    },
+    "Anaheim": {
+      "location": "Anaheim",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Anderson": {
+      "location": "Anderson",
+      "rate": 0.0775,
+      "county": "Shasta",
+      "type": "City",
+      "notes": ""
+    },
+    "Angels Camp": {
+      "location": "Angels Camp",
+      "rate": 0.0875,
+      "county": "Calaveras",
+      "type": "City",
+      "notes": ""
+    },
+    "Antioch": {
+      "location": "Antioch",
+      "rate": 0.0975,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Apple Valley": {
+      "location": "Apple Valley",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Arcadia": {
+      "location": "Arcadia",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Arcata": {
+      "location": "Arcata",
+      "rate": 0.1025,
+      "county": "Humboldt",
+      "type": "City",
+      "notes": ""
+    },
+    "Arroyo Grande": {
+      "location": "Arroyo Grande",
+      "rate": 0.0875,
+      "county": "San Luis Obispo",
+      "type": "City",
+      "notes": ""
+    },
+    "Artesia": {
+      "location": "Artesia",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Arvin": {
+      "location": "Arvin",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Atascadero": {
+      "location": "Atascadero",
+      "rate": 0.0875,
+      "county": "San Luis Obispo",
+      "type": "City",
+      "notes": ""
+    },
+    "Atherton": {
+      "location": "Atherton",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Atwater": {
+      "location": "Atwater",
+      "rate": 0.0875,
+      "county": "Merced",
+      "type": "City",
+      "notes": ""
+    },
+    "Auburn": {
+      "location": "Auburn",
+      "rate": 0.0725,
+      "county": "Placer",
+      "type": "City",
+      "notes": ""
+    },
+    "Avalon": {
+      "location": "Avalon",
+      "rate": 0.1025,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Avenal": {
+      "location": "Avenal",
+      "rate": 0.0825,
+      "county": "Kings",
+      "type": "City",
+      "notes": ""
+    },
+    "Azusa": {
+      "location": "Azusa",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Bakersfield": {
+      "location": "Bakersfield",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Baldwin Park": {
+      "location": "Baldwin Park",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Banning": {
+      "location": "Banning",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Barstow": {
+      "location": "Barstow",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Beaumont": {
+      "location": "Beaumont",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Bell": {
+      "location": "Bell",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Bellflower": {
+      "location": "Bellflower",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Bell Gardens": {
+      "location": "Bell Gardens",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Belmont": {
+      "location": "Belmont",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Belvedere": {
+      "location": "Belvedere",
+      "rate": 0.0825,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Benicia": {
+      "location": "Benicia",
+      "rate": 0.09625,
+      "county": "Solano",
+      "type": "City",
+      "notes": ""
+    },
+    "Berkeley": {
+      "location": "Berkeley",
+      "rate": 0.1025,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Beverly Hills": {
+      "location": "Beverly Hills",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Big Bear Lake": {
+      "location": "Big Bear Lake",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Biggs": {
+      "location": "Biggs",
+      "rate": 0.0825,
+      "county": "Butte",
+      "type": "City",
+      "notes": ""
+    },
+    "Bishop": {
+      "location": "Bishop",
+      "rate": 0.0875,
+      "county": "Inyo",
+      "type": "City",
+      "notes": ""
+    },
+    "Blue Lake": {
+      "location": "Blue Lake",
+      "rate": 0.0975,
+      "county": "Humboldt",
+      "type": "City",
+      "notes": ""
+    },
+    "Blythe": {
+      "location": "Blythe",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Bradbury": {
+      "location": "Bradbury",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Brawley": {
+      "location": "Brawley",
+      "rate": 0.0875,
+      "county": "Imperial",
+      "type": "City",
+      "notes": ""
+    },
+    "Brea": {
+      "location": "Brea",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Brentwood": {
+      "location": "Brentwood",
+      "rate": 0.0875,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Brisbane": {
+      "location": "Brisbane",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Buellton": {
+      "location": "Buellton",
+      "rate": 0.0775,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Buena Park": {
+      "location": "Buena Park",
+      "rate": 0.0875,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Burbank": {
+      "location": "Burbank",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Burlingame": {
+      "location": "Burlingame",
+      "rate": 0.09625,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Butte County": {
+      "location": "Butte County",
+      "rate": 0.0825,
+      "county": "Butte",
+      "type": "County",
+      "notes": ""
+    },
+    "Calabasas": {
+      "location": "Calabasas",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Calaveras County": {
+      "location": "Calaveras County",
+      "rate": 0.0825,
+      "county": "Calaveras",
+      "type": "County",
+      "notes": ""
+    },
+    "Calexico": {
+      "location": "Calexico",
+      "rate": 0.0825,
+      "county": "Imperial",
+      "type": "City",
+      "notes": ""
+    },
+    "California City": {
+      "location": "California City",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Calimesa": {
+      "location": "Calimesa",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Calipatria": {
+      "location": "Calipatria",
+      "rate": 0.0775,
+      "county": "Imperial",
+      "type": "City",
+      "notes": ""
+    },
+    "Calistoga": {
+      "location": "Calistoga",
+      "rate": 0.0775,
+      "county": "Napa",
+      "type": "City",
+      "notes": ""
+    },
+    "Camarillo": {
+      "location": "Camarillo",
+      "rate": 0.0725,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Campbell": {
+      "location": "Campbell",
+      "rate": 0.105,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Canyon Lake": {
+      "location": "Canyon Lake",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Capitola": {
+      "location": "Capitola",
+      "rate": 0.0925,
+      "county": "Santa Cruz",
+      "type": "City",
+      "notes": ""
+    },
+    "Carlsbad": {
+      "location": "Carlsbad",
+      "rate": 0.0775,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Carmel-by-the-Sea": {
+      "location": "Carmel-by-the-Sea",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Carpinteria": {
+      "location": "Carpinteria",
+      "rate": 0.09,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Carson": {
+      "location": "Carson",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Cathedral City": {
+      "location": "Cathedral City",
+      "rate": 0.0925,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Ceres": {
+      "location": "Ceres",
+      "rate": 0.08375,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Cerritos": {
+      "location": "Cerritos",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Chico": {
+      "location": "Chico",
+      "rate": 0.0925,
+      "county": "Butte",
+      "type": "City",
+      "notes": ""
+    },
+    "Chino": {
+      "location": "Chino",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Chino Hills": {
+      "location": "Chino Hills",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Chowchilla": {
+      "location": "Chowchilla",
+      "rate": 0.0875,
+      "county": "Madera",
+      "type": "City",
+      "notes": ""
+    },
+    "Chula Vista": {
+      "location": "Chula Vista",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Citrus Heights": {
+      "location": "Citrus Heights",
+      "rate": 0.0775,
+      "county": "Sacramento",
+      "type": "City",
+      "notes": ""
+    },
+    "City of Commerce": {
+      "location": "City of Commerce",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "City of Industry": {
+      "location": "City of Industry",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Claremont": {
+      "location": "Claremont",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Clayton": {
+      "location": "Clayton",
+      "rate": 0.0875,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Clearlake": {
+      "location": "Clearlake",
+      "rate": 0.0875,
+      "county": "Lake",
+      "type": "City",
+      "notes": ""
+    },
+    "Cloverdale": {
+      "location": "Cloverdale",
+      "rate": 0.1,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Clovis": {
+      "location": "Clovis",
+      "rate": 0.08975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Coachella": {
+      "location": "Coachella",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Coalinga": {
+      "location": "Coalinga",
+      "rate": 0.08975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Colfax": {
+      "location": "Colfax",
+      "rate": 0.0725,
+      "county": "Placer",
+      "type": "City",
+      "notes": ""
+    },
+    "Colma": {
+      "location": "Colma",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Colton": {
+      "location": "Colton",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Colusa": {
+      "location": "Colusa",
+      "rate": 0.0875,
+      "county": "Colusa",
+      "type": "City",
+      "notes": ""
+    },
+    "Colusa County": {
+      "location": "Colusa County",
+      "rate": 0.0775,
+      "county": "Colusa",
+      "type": "County",
+      "notes": ""
+    },
+    "Compton": {
+      "location": "Compton",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Concord": {
+      "location": "Concord",
+      "rate": 0.0975,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Contra Costa County": {
+      "location": "Contra Costa County",
+      "rate": 0.0875,
+      "county": "Contra Costa",
+      "type": "County",
+      "notes": ""
+    },
+    "Corcoran": {
+      "location": "Corcoran",
+      "rate": 0.0825,
+      "county": "Kings",
+      "type": "City",
+      "notes": ""
+    },
+    "Corning": {
+      "location": "Corning",
+      "rate": 0.0775,
+      "county": "Tehama",
+      "type": "City",
+      "notes": ""
+    },
+    "Corona": {
+      "location": "Corona",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Coronado": {
+      "location": "Coronado",
+      "rate": 0.0775,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Corte Madera": {
+      "location": "Corte Madera",
+      "rate": 0.09,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Costa Mesa": {
+      "location": "Costa Mesa",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Cotati": {
+      "location": "Cotati",
+      "rate": 0.1025,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Covina": {
+      "location": "Covina",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Crescent City": {
+      "location": "Crescent City",
+      "rate": 0.0825,
+      "county": "Del Norte",
+      "type": "City",
+      "notes": ""
+    },
+    "Cudahy": {
+      "location": "Cudahy",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Culver City": {
+      "location": "Culver City",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Cupertino": {
+      "location": "Cupertino",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Cypress": {
+      "location": "Cypress",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Daly City": {
+      "location": "Daly City",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Dana Point": {
+      "location": "Dana Point",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Danville": {
+      "location": "Danville",
+      "rate": 0.0875,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Davis": {
+      "location": "Davis",
+      "rate": 0.0925,
+      "county": "Yolo",
+      "type": "City",
+      "notes": ""
+    },
+    "Delano": {
+      "location": "Delano",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Del Mar": {
+      "location": "Del Mar",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Del Norte County Unincorporated Area": {
+      "location": "Del Norte County Unincorporated Area",
+      "rate": 0.0825,
+      "county": "Del Norte",
+      "type": "County",
+      "notes": "This tax rate applies only to unincorporated areas of Del Norte County. Please refer to the applicable incorporated city within the county for that city's tax rate."
+    },
+    "Del Rey Oaks": {
+      "location": "Del Rey Oaks",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Desert Hot Springs": {
+      "location": "Desert Hot Springs",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Diamond Bar": {
+      "location": "Diamond Bar",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Dinuba": {
+      "location": "Dinuba",
+      "rate": 0.085,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Dixon": {
+      "location": "Dixon",
+      "rate": 0.08375,
+      "county": "Solano",
+      "type": "City",
+      "notes": ""
+    },
+    "Dorris": {
+      "location": "Dorris",
+      "rate": 0.0725,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "Dos Palos": {
+      "location": "Dos Palos",
+      "rate": 0.0825,
+      "county": "Merced",
+      "type": "City",
+      "notes": ""
+    },
+    "Downey": {
+      "location": "Downey",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Duarte": {
+      "location": "Duarte",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Dublin": {
+      "location": "Dublin",
+      "rate": 0.1025,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Dunsmuir": {
+      "location": "Dunsmuir",
+      "rate": 0.0825,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "East Palo Alto": {
+      "location": "East Palo Alto",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Eastvale": {
+      "location": "Eastvale",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "El Cajon": {
+      "location": "El Cajon",
+      "rate": 0.0825,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "El Centro": {
+      "location": "El Centro",
+      "rate": 0.0825,
+      "county": "Imperial",
+      "type": "City",
+      "notes": ""
+    },
+    "El Cerrito": {
+      "location": "El Cerrito",
+      "rate": 0.1025,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "El Dorado County": {
+      "location": "El Dorado County",
+      "rate": 0.0725,
+      "county": "El Dorado",
+      "type": "County",
+      "notes": ""
+    },
+    "Elk Grove": {
+      "location": "Elk Grove",
+      "rate": 0.0875,
+      "county": "Sacramento",
+      "type": "City",
+      "notes": ""
+    },
+    "El Monte": {
+      "location": "El Monte",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "El Segundo": {
+      "location": "El Segundo",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Emeryville": {
+      "location": "Emeryville",
+      "rate": 0.105,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Encinitas": {
+      "location": "Encinitas",
+      "rate": 0.0775,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Escalon": {
+      "location": "Escalon",
+      "rate": 0.0875,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "Escondido": {
+      "location": "Escondido",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Etna": {
+      "location": "Etna",
+      "rate": 0.0725,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "Eureka": {
+      "location": "Eureka",
+      "rate": 0.1025,
+      "county": "Humboldt",
+      "type": "City",
+      "notes": ""
+    },
+    "Exeter": {
+      "location": "Exeter",
+      "rate": 0.0875,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Fairfax": {
+      "location": "Fairfax",
+      "rate": 0.09,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Fairfield": {
+      "location": "Fairfield",
+      "rate": 0.08375,
+      "county": "Solano",
+      "type": "City",
+      "notes": ""
+    },
+    "Farmersville": {
+      "location": "Farmersville",
+      "rate": 0.0875,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Ferndale": {
+      "location": "Ferndale",
+      "rate": 0.095,
+      "county": "Humboldt",
+      "type": "City",
+      "notes": ""
+    },
+    "Fillmore": {
+      "location": "Fillmore",
+      "rate": 0.0725,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Firebaugh": {
+      "location": "Firebaugh",
+      "rate": 0.07975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Folsom": {
+      "location": "Folsom",
+      "rate": 0.0775,
+      "county": "Sacramento",
+      "type": "City",
+      "notes": ""
+    },
+    "Fontana": {
+      "location": "Fontana",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Fort Bragg": {
+      "location": "Fort Bragg",
+      "rate": 0.0925,
+      "county": "Mendocino",
+      "type": "City",
+      "notes": ""
+    },
+    "Fort Jones": {
+      "location": "Fort Jones",
+      "rate": 0.0725,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "Fortuna": {
+      "location": "Fortuna",
+      "rate": 0.095,
+      "county": "Humboldt",
+      "type": "City",
+      "notes": ""
+    },
+    "Foster City": {
+      "location": "Foster City",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Fountain Valley": {
+      "location": "Fountain Valley",
+      "rate": 0.0875,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Fowler": {
+      "location": "Fowler",
+      "rate": 0.08975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Fremont": {
+      "location": "Fremont",
+      "rate": 0.1025,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Fresno": {
+      "location": "Fresno",
+      "rate": 0.0835,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Fresno County": {
+      "location": "Fresno County",
+      "rate": 0.07975,
+      "county": "Fresno",
+      "type": "County",
+      "notes": ""
+    },
+    "Fullerton": {
+      "location": "Fullerton",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Galt": {
+      "location": "Galt",
+      "rate": 0.0925,
+      "county": "Sacramento",
+      "type": "City",
+      "notes": ""
+    },
+    "Gardena": {
+      "location": "Gardena",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Garden Grove": {
+      "location": "Garden Grove",
+      "rate": 0.0875,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Gilroy": {
+      "location": "Gilroy",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Glendale": {
+      "location": "Glendale",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Glendora": {
+      "location": "Glendora",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Glenn County": {
+      "location": "Glenn County",
+      "rate": 0.0725,
+      "county": "Glenn",
+      "type": "County",
+      "notes": ""
+    },
+    "Goleta": {
+      "location": "Goleta",
+      "rate": 0.0875,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Gonzales": {
+      "location": "Gonzales",
+      "rate": 0.0875,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Grand Terrace": {
+      "location": "Grand Terrace",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Grass Valley": {
+      "location": "Grass Valley",
+      "rate": 0.08875,
+      "county": "Nevada",
+      "type": "City",
+      "notes": ""
+    },
+    "Greenfield": {
+      "location": "Greenfield",
+      "rate": 0.095,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Gridley": {
+      "location": "Gridley",
+      "rate": 0.0825,
+      "county": "Butte",
+      "type": "City",
+      "notes": ""
+    },
+    "Grover Beach": {
+      "location": "Grover Beach",
+      "rate": 0.0875,
+      "county": "San Luis Obispo",
+      "type": "City",
+      "notes": ""
+    },
+    "Guadalupe": {
+      "location": "Guadalupe",
+      "rate": 0.0875,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Gustine": {
+      "location": "Gustine",
+      "rate": 0.0825,
+      "county": "Merced",
+      "type": "City",
+      "notes": ""
+    },
+    "Half Moon Bay": {
+      "location": "Half Moon Bay",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Hanford": {
+      "location": "Hanford",
+      "rate": 0.0825,
+      "county": "Kings",
+      "type": "City",
+      "notes": ""
+    },
+    "Hawaiian Gardens": {
+      "location": "Hawaiian Gardens",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Hawthorne": {
+      "location": "Hawthorne",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Hayward": {
+      "location": "Hayward",
+      "rate": 0.1075,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Healdsburg": {
+      "location": "Healdsburg",
+      "rate": 0.0975,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Hemet": {
+      "location": "Hemet",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Hercules": {
+      "location": "Hercules",
+      "rate": 0.0925,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Hermosa Beach": {
+      "location": "Hermosa Beach",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Hesperia": {
+      "location": "Hesperia",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Hidden Hills": {
+      "location": "Hidden Hills",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Highland": {
+      "location": "Highland",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Hillsborough": {
+      "location": "Hillsborough",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Hollister": {
+      "location": "Hollister",
+      "rate": 0.0925,
+      "county": "San Benito",
+      "type": "City",
+      "notes": ""
+    },
+    "Holtville": {
+      "location": "Holtville",
+      "rate": 0.0775,
+      "county": "Imperial",
+      "type": "City",
+      "notes": ""
+    },
+    "Hughson": {
+      "location": "Hughson",
+      "rate": 0.07875,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Humboldt County": {
+      "location": "Humboldt County",
+      "rate": 0.0875,
+      "county": "Humboldt",
+      "type": "County",
+      "notes": ""
+    },
+    "Huntington Beach": {
+      "location": "Huntington Beach",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Huntington Park": {
+      "location": "Huntington Park",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Huron": {
+      "location": "Huron",
+      "rate": 0.08975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Imperial": {
+      "location": "Imperial",
+      "rate": 0.0775,
+      "county": "Imperial",
+      "type": "City",
+      "notes": ""
+    },
+    "Imperial Beach": {
+      "location": "Imperial Beach",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Imperial County": {
+      "location": "Imperial County",
+      "rate": 0.0775,
+      "county": "Imperial",
+      "type": "County",
+      "notes": ""
+    },
+    "Indian Wells": {
+      "location": "Indian Wells",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Indio": {
+      "location": "Indio",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Inglewood": {
+      "location": "Inglewood",
+      "rate": 0.1025,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Inyo County": {
+      "location": "Inyo County",
+      "rate": 0.0775,
+      "county": "Inyo",
+      "type": "County",
+      "notes": ""
+    },
+    "Ione": {
+      "location": "Ione",
+      "rate": 0.0775,
+      "county": "Amador",
+      "type": "City",
+      "notes": ""
+    },
+    "Irvine": {
+      "location": "Irvine",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Irwindale": {
+      "location": "Irwindale",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Isleton": {
+      "location": "Isleton",
+      "rate": 0.0875,
+      "county": "Sacramento",
+      "type": "City",
+      "notes": ""
+    },
+    "Jackson": {
+      "location": "Jackson",
+      "rate": 0.0775,
+      "county": "Amador",
+      "type": "City",
+      "notes": ""
+    },
+    "Jurupa Valley": {
+      "location": "Jurupa Valley",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Kerman": {
+      "location": "Kerman",
+      "rate": 0.08975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Kern County Unincorporated Area": {
+      "location": "Kern County Unincorporated Area",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "County",
+      "notes": "This tax rate applies only to unincorporated areas of Kern County. Please refer to the applicable incorporated city within the county for that city's tax rate."
+    },
+    "King City": {
+      "location": "King City",
+      "rate": 0.0875,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Kingsburg": {
+      "location": "Kingsburg",
+      "rate": 0.08975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Kings County": {
+      "location": "Kings County",
+      "rate": 0.0725,
+      "county": "Kings",
+      "type": "County",
+      "notes": ""
+    },
+    "La Cañada Flintridge": {
+      "location": "La Cañada Flintridge",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Lafayette": {
+      "location": "Lafayette",
+      "rate": 0.0925,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Laguna Beach": {
+      "location": "Laguna Beach",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Laguna Hills": {
+      "location": "Laguna Hills",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Laguna Niguel": {
+      "location": "Laguna Niguel",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Laguna Woods": {
+      "location": "Laguna Woods",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "La Habra": {
+      "location": "La Habra",
+      "rate": 0.0875,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "La Habra Heights": {
+      "location": "La Habra Heights",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Lake County": {
+      "location": "Lake County",
+      "rate": 0.0725,
+      "county": "Lake",
+      "type": "County",
+      "notes": ""
+    },
+    "Lake Elsinore": {
+      "location": "Lake Elsinore",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Lake Forest": {
+      "location": "Lake Forest",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Lakeport": {
+      "location": "Lakeport",
+      "rate": 0.0875,
+      "county": "Lake",
+      "type": "City",
+      "notes": ""
+    },
+    "Lakewood": {
+      "location": "Lakewood",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "La Mesa": {
+      "location": "La Mesa",
+      "rate": 0.085,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "La Mirada": {
+      "location": "La Mirada",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Lancaster": {
+      "location": "Lancaster",
+      "rate": 0.1125,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "La Palma": {
+      "location": "La Palma",
+      "rate": 0.0875,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "La Puente": {
+      "location": "La Puente",
+      "rate": 0.1025,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "La Quinta": {
+      "location": "La Quinta",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Larkspur": {
+      "location": "Larkspur",
+      "rate": 0.0925,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Lassen County": {
+      "location": "Lassen County",
+      "rate": 0.0725,
+      "county": "Lassen",
+      "type": "County",
+      "notes": ""
+    },
+    "Lathrop": {
+      "location": "Lathrop",
+      "rate": 0.0875,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "La Verne": {
+      "location": "La Verne",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Lawndale": {
+      "location": "Lawndale",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Lemon Grove": {
+      "location": "Lemon Grove",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Lemoore": {
+      "location": "Lemoore",
+      "rate": 0.0825,
+      "county": "Kings",
+      "type": "City",
+      "notes": ""
+    },
+    "Lincoln": {
+      "location": "Lincoln",
+      "rate": 0.0725,
+      "county": "Placer",
+      "type": "City",
+      "notes": ""
+    },
+    "Lindsay": {
+      "location": "Lindsay",
+      "rate": 0.0875,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Live Oak": {
+      "location": "Live Oak",
+      "rate": 0.0725,
+      "county": "Sutter",
+      "type": "City",
+      "notes": ""
+    },
+    "Livermore": {
+      "location": "Livermore",
+      "rate": 0.1025,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Livingston": {
+      "location": "Livingston",
+      "rate": 0.0875,
+      "county": "Merced",
+      "type": "City",
+      "notes": ""
+    },
+    "Lodi": {
+      "location": "Lodi",
+      "rate": 0.0825,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "Loma Linda": {
+      "location": "Loma Linda",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Lomita": {
+      "location": "Lomita",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Lompoc": {
+      "location": "Lompoc",
+      "rate": 0.0875,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Long Beach": {
+      "location": "Long Beach",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Loomis": {
+      "location": "Loomis",
+      "rate": 0.075,
+      "county": "Placer",
+      "type": "City",
+      "notes": ""
+    },
+    "Los Alamitos": {
+      "location": "Los Alamitos",
+      "rate": 0.0925,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Los Altos": {
+      "location": "Los Altos",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Los Altos Hills": {
+      "location": "Los Altos Hills",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Los Angeles": {
+      "location": "Los Angeles",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Los Angeles County": {
+      "location": "Los Angeles County",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "County",
+      "notes": ""
+    },
+    "Los Banos": {
+      "location": "Los Banos",
+      "rate": 0.0875,
+      "county": "Merced",
+      "type": "City",
+      "notes": ""
+    },
+    "Los Gatos": {
+      "location": "Los Gatos",
+      "rate": 0.09875,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Loyalton": {
+      "location": "Loyalton",
+      "rate": 0.0725,
+      "county": "Sierra",
+      "type": "City",
+      "notes": ""
+    },
+    "Lynwood": {
+      "location": "Lynwood",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Madera": {
+      "location": "Madera",
+      "rate": 0.0825,
+      "county": "Madera",
+      "type": "City",
+      "notes": ""
+    },
+    "Madera County": {
+      "location": "Madera County",
+      "rate": 0.0775,
+      "county": "Madera",
+      "type": "County",
+      "notes": ""
+    },
+    "Malibu": {
+      "location": "Malibu",
+      "rate": 0.1025,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Mammoth Lakes": {
+      "location": "Mammoth Lakes",
+      "rate": 0.0775,
+      "county": "Mono",
+      "type": "City",
+      "notes": ""
+    },
+    "Manhattan Beach": {
+      "location": "Manhattan Beach",
+      "rate": 0.1025,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Manteca": {
+      "location": "Manteca",
+      "rate": 0.09,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "Maricopa": {
+      "location": "Maricopa",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Marina": {
+      "location": "Marina",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Marin County": {
+      "location": "Marin County",
+      "rate": 0.0825,
+      "county": "Marin",
+      "type": "County",
+      "notes": ""
+    },
+    "Mariposa County": {
+      "location": "Mariposa County",
+      "rate": 0.0825,
+      "county": "Mariposa",
+      "type": "County",
+      "notes": ""
+    },
+    "Martinez": {
+      "location": "Martinez",
+      "rate": 0.0975,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Marysville": {
+      "location": "Marysville",
+      "rate": 0.0825,
+      "county": "Yuba",
+      "type": "City",
+      "notes": ""
+    },
+    "Maywood": {
+      "location": "Maywood",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "McFarland": {
+      "location": "McFarland",
+      "rate": 0.0925,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Mendocino County": {
+      "location": "Mendocino County",
+      "rate": 0.07875,
+      "county": "Mendocino",
+      "type": "County",
+      "notes": ""
+    },
+    "Mendota": {
+      "location": "Mendota",
+      "rate": 0.09225,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Menifee": {
+      "location": "Menifee",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Menlo Park": {
+      "location": "Menlo Park",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Merced": {
+      "location": "Merced",
+      "rate": 0.0825,
+      "county": "Merced",
+      "type": "City",
+      "notes": ""
+    },
+    "Merced County": {
+      "location": "Merced County",
+      "rate": 0.0775,
+      "county": "Merced",
+      "type": "County",
+      "notes": ""
+    },
+    "Millbrae": {
+      "location": "Millbrae",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Mill Valley": {
+      "location": "Mill Valley",
+      "rate": 0.0925,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Milpitas": {
+      "location": "Milpitas",
+      "rate": 0.1,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Mission Viejo": {
+      "location": "Mission Viejo",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Modesto": {
+      "location": "Modesto",
+      "rate": 0.08875,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Modoc County": {
+      "location": "Modoc County",
+      "rate": 0.0725,
+      "county": "Modoc",
+      "type": "County",
+      "notes": ""
+    },
+    "Mono County": {
+      "location": "Mono County",
+      "rate": 0.0725,
+      "county": "Mono",
+      "type": "County",
+      "notes": ""
+    },
+    "Monrovia": {
+      "location": "Monrovia",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Montague": {
+      "location": "Montague",
+      "rate": 0.0725,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "Montclair": {
+      "location": "Montclair",
+      "rate": 0.09,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Montebello": {
+      "location": "Montebello",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Monterey": {
+      "location": "Monterey",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Monterey County Unincorporated Area": {
+      "location": "Monterey County Unincorporated Area",
+      "rate": 0.0875,
+      "county": "Monterey",
+      "type": "County",
+      "notes": "This tax rate applies only to unincorporated areas of Monterey County. Please refer to the applicable incorporated city within the county for that city's tax rate."
+    },
+    "Monterey Park": {
+      "location": "Monterey Park",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Monte Sereno": {
+      "location": "Monte Sereno",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Moorpark": {
+      "location": "Moorpark",
+      "rate": 0.0725,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Moraga": {
+      "location": "Moraga",
+      "rate": 0.0975,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Moreno Valley": {
+      "location": "Moreno Valley",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Morgan Hill": {
+      "location": "Morgan Hill",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Morro Bay": {
+      "location": "Morro Bay",
+      "rate": 0.0875,
+      "county": "San Luis Obispo",
+      "type": "City",
+      "notes": ""
+    },
+    "Mountain House": {
+      "location": "Mountain House",
+      "rate": 0.0775,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "Mountain View": {
+      "location": "Mountain View",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Mount Shasta": {
+      "location": "Mount Shasta",
+      "rate": 0.075,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "Murrieta": {
+      "location": "Murrieta",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Napa": {
+      "location": "Napa",
+      "rate": 0.0875,
+      "county": "Napa",
+      "type": "City",
+      "notes": ""
+    },
+    "Napa County": {
+      "location": "Napa County",
+      "rate": 0.0775,
+      "county": "Napa",
+      "type": "County",
+      "notes": ""
+    },
+    "National City": {
+      "location": "National City",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Needles": {
+      "location": "Needles",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Nevada City": {
+      "location": "Nevada City",
+      "rate": 0.08875,
+      "county": "Nevada",
+      "type": "City",
+      "notes": ""
+    },
+    "Nevada County": {
+      "location": "Nevada County",
+      "rate": 0.075,
+      "county": "Nevada",
+      "type": "County",
+      "notes": ""
+    },
+    "Newark": {
+      "location": "Newark",
+      "rate": 0.1075,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Newman": {
+      "location": "Newman",
+      "rate": 0.07875,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Newport Beach": {
+      "location": "Newport Beach",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Norco": {
+      "location": "Norco",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Norwalk": {
+      "location": "Norwalk",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Novato": {
+      "location": "Novato",
+      "rate": 0.0925,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Oakdale": {
+      "location": "Oakdale",
+      "rate": 0.08375,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Oakland": {
+      "location": "Oakland",
+      "rate": 0.1075,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Oakley": {
+      "location": "Oakley",
+      "rate": 0.0875,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Oceanside": {
+      "location": "Oceanside",
+      "rate": 0.0825,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Ojai": {
+      "location": "Ojai",
+      "rate": 0.0725,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Ontario": {
+      "location": "Ontario",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Orange": {
+      "location": "Orange",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Orange County": {
+      "location": "Orange County",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "County",
+      "notes": ""
+    },
+    "Orange Cove": {
+      "location": "Orange Cove",
+      "rate": 0.07975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Orinda": {
+      "location": "Orinda",
+      "rate": 0.0975,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Orland": {
+      "location": "Orland",
+      "rate": 0.0825,
+      "county": "Glenn",
+      "type": "City",
+      "notes": ""
+    },
+    "Oroville": {
+      "location": "Oroville",
+      "rate": 0.0925,
+      "county": "Butte",
+      "type": "City",
+      "notes": ""
+    },
+    "Oxnard": {
+      "location": "Oxnard",
+      "rate": 0.0925,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Pacifica": {
+      "location": "Pacifica",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Pacific Grove": {
+      "location": "Pacific Grove",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Palmdale": {
+      "location": "Palmdale",
+      "rate": 0.1125,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Palm Desert": {
+      "location": "Palm Desert",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Palm Springs": {
+      "location": "Palm Springs",
+      "rate": 0.0925,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Palo Alto": {
+      "location": "Palo Alto",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Palos Verdes Estates": {
+      "location": "Palos Verdes Estates",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Paradise": {
+      "location": "Paradise",
+      "rate": 0.0875,
+      "county": "Butte",
+      "type": "City",
+      "notes": ""
+    },
+    "Paramount": {
+      "location": "Paramount",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Parlier": {
+      "location": "Parlier",
+      "rate": 0.08975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Pasadena": {
+      "location": "Pasadena",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Paso Robles": {
+      "location": "Paso Robles",
+      "rate": 0.0875,
+      "county": "San Luis Obispo",
+      "type": "City",
+      "notes": ""
+    },
+    "Patterson": {
+      "location": "Patterson",
+      "rate": 0.07875,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Perris": {
+      "location": "Perris",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Petaluma": {
+      "location": "Petaluma",
+      "rate": 0.1025,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Pico Rivera": {
+      "location": "Pico Rivera",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Piedmont": {
+      "location": "Piedmont",
+      "rate": 0.1025,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Pinole": {
+      "location": "Pinole",
+      "rate": 0.1025,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Pismo Beach": {
+      "location": "Pismo Beach",
+      "rate": 0.0825,
+      "county": "San Luis Obispo",
+      "type": "City",
+      "notes": ""
+    },
+    "Pittsburg": {
+      "location": "Pittsburg",
+      "rate": 0.0925,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Placentia": {
+      "location": "Placentia",
+      "rate": 0.0875,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Placer County": {
+      "location": "Placer County",
+      "rate": 0.0725,
+      "county": "Placer",
+      "type": "County",
+      "notes": ""
+    },
+    "Placerville": {
+      "location": "Placerville",
+      "rate": 0.0825,
+      "county": "El Dorado",
+      "type": "City",
+      "notes": ""
+    },
+    "Pleasant Hill": {
+      "location": "Pleasant Hill",
+      "rate": 0.0925,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Pleasanton": {
+      "location": "Pleasanton",
+      "rate": 0.1025,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Plumas County": {
+      "location": "Plumas County",
+      "rate": 0.0725,
+      "county": "Plumas",
+      "type": "County",
+      "notes": ""
+    },
+    "Plymouth": {
+      "location": "Plymouth",
+      "rate": 0.0775,
+      "county": "Amador",
+      "type": "City",
+      "notes": ""
+    },
+    "Point Arena": {
+      "location": "Point Arena",
+      "rate": 0.0925,
+      "county": "Mendocino",
+      "type": "City",
+      "notes": ""
+    },
+    "Pomona": {
+      "location": "Pomona",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Porterville": {
+      "location": "Porterville",
+      "rate": 0.0925,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Port Hueneme": {
+      "location": "Port Hueneme",
+      "rate": 0.0875,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Portola": {
+      "location": "Portola",
+      "rate": 0.0725,
+      "county": "Plumas",
+      "type": "City",
+      "notes": ""
+    },
+    "Portola Valley": {
+      "location": "Portola Valley",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Poway": {
+      "location": "Poway",
+      "rate": 0.0775,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Rancho Cordova": {
+      "location": "Rancho Cordova",
+      "rate": 0.0875,
+      "county": "Sacramento",
+      "type": "City",
+      "notes": ""
+    },
+    "Rancho Cucamonga": {
+      "location": "Rancho Cucamonga",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Rancho Mirage": {
+      "location": "Rancho Mirage",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Rancho Palos Verdes": {
+      "location": "Rancho Palos Verdes",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Rancho Santa Margarita": {
+      "location": "Rancho Santa Margarita",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Red Bluff": {
+      "location": "Red Bluff",
+      "rate": 0.075,
+      "county": "Tehama",
+      "type": "City",
+      "notes": ""
+    },
+    "Redding": {
+      "location": "Redding",
+      "rate": 0.0725,
+      "county": "Shasta",
+      "type": "City",
+      "notes": ""
+    },
+    "Redlands": {
+      "location": "Redlands",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Redondo Beach": {
+      "location": "Redondo Beach",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Redwood City": {
+      "location": "Redwood City",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Reedley": {
+      "location": "Reedley",
+      "rate": 0.09225,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Rialto": {
+      "location": "Rialto",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Richmond": {
+      "location": "Richmond",
+      "rate": 0.0975,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Ridgecrest": {
+      "location": "Ridgecrest",
+      "rate": 0.0925,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Rio Dell": {
+      "location": "Rio Dell",
+      "rate": 0.095,
+      "county": "Humboldt",
+      "type": "City",
+      "notes": ""
+    },
+    "Rio Vista": {
+      "location": "Rio Vista",
+      "rate": 0.09125,
+      "county": "Solano",
+      "type": "City",
+      "notes": ""
+    },
+    "Ripon": {
+      "location": "Ripon",
+      "rate": 0.0775,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "Riverbank": {
+      "location": "Riverbank",
+      "rate": 0.07875,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Riverside": {
+      "location": "Riverside",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Riverside County": {
+      "location": "Riverside County",
+      "rate": 0.0775,
+      "county": "Riverside",
+      "type": "County",
+      "notes": ""
+    },
+    "Rocklin": {
+      "location": "Rocklin",
+      "rate": 0.0725,
+      "county": "Placer",
+      "type": "City",
+      "notes": ""
+    },
+    "Rohnert Park": {
+      "location": "Rohnert Park",
+      "rate": 0.0975,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Rolling Hills": {
+      "location": "Rolling Hills",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Rolling Hills Estates": {
+      "location": "Rolling Hills Estates",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Rosemead": {
+      "location": "Rosemead",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Roseville": {
+      "location": "Roseville",
+      "rate": 0.0775,
+      "county": "Placer",
+      "type": "City",
+      "notes": ""
+    },
+    "Ross": {
+      "location": "Ross",
+      "rate": 0.0825,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Sacramento": {
+      "location": "Sacramento",
+      "rate": 0.0875,
+      "county": "Sacramento",
+      "type": "City",
+      "notes": ""
+    },
+    "Sacramento County": {
+      "location": "Sacramento County",
+      "rate": 0.0775,
+      "county": "Sacramento",
+      "type": "County",
+      "notes": ""
+    },
+    "Salinas": {
+      "location": "Salinas",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "San Anselmo": {
+      "location": "San Anselmo",
+      "rate": 0.0925,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "San Benito County": {
+      "location": "San Benito County",
+      "rate": 0.0825,
+      "county": "San Benito",
+      "type": "County",
+      "notes": ""
+    },
+    "San Bernardino": {
+      "location": "San Bernardino",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "San Bernardino County": {
+      "location": "San Bernardino County",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "County",
+      "notes": ""
+    },
+    "San Bruno": {
+      "location": "San Bruno",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "San Carlos": {
+      "location": "San Carlos",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "San Clemente": {
+      "location": "San Clemente",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Sand City": {
+      "location": "Sand City",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "San Diego": {
+      "location": "San Diego",
+      "rate": 0.0775,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "San Diego County": {
+      "location": "San Diego County",
+      "rate": 0.0775,
+      "county": "San Diego",
+      "type": "County",
+      "notes": ""
+    },
+    "San Dimas": {
+      "location": "San Dimas",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "San Fernando": {
+      "location": "San Fernando",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "San Francisco": {
+      "location": "San Francisco",
+      "rate": 0.08625,
+      "county": "San Francisco",
+      "type": "City",
+      "notes": ""
+    },
+    "San Francisco County": {
+      "location": "San Francisco County",
+      "rate": 0.08625,
+      "county": "San Francisco",
+      "type": "County",
+      "notes": ""
+    },
+    "San Gabriel": {
+      "location": "San Gabriel",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Sanger": {
+      "location": "Sanger",
+      "rate": 0.08725,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "San Jacinto": {
+      "location": "San Jacinto",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "San Joaquin": {
+      "location": "San Joaquin",
+      "rate": 0.07975,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "San Joaquin County": {
+      "location": "San Joaquin County",
+      "rate": 0.0775,
+      "county": "San Joaquin",
+      "type": "County",
+      "notes": ""
+    },
+    "San Jose": {
+      "location": "San Jose",
+      "rate": 0.1,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "San Juan Bautista": {
+      "location": "San Juan Bautista",
+      "rate": 0.09,
+      "county": "San Benito",
+      "type": "City",
+      "notes": ""
+    },
+    "San Juan Capistrano": {
+      "location": "San Juan Capistrano",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "San Leandro": {
+      "location": "San Leandro",
+      "rate": 0.1075,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "San Luis Obispo": {
+      "location": "San Luis Obispo",
+      "rate": 0.0875,
+      "county": "San Luis Obispo",
+      "type": "City",
+      "notes": ""
+    },
+    "San Luis Obispo County": {
+      "location": "San Luis Obispo County",
+      "rate": 0.0725,
+      "county": "San Luis Obispo",
+      "type": "County",
+      "notes": ""
+    },
+    "San Marcos": {
+      "location": "San Marcos",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "San Marino": {
+      "location": "San Marino",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "San Mateo": {
+      "location": "San Mateo",
+      "rate": 0.09625,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "San Mateo County": {
+      "location": "San Mateo County",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "County",
+      "notes": ""
+    },
+    "San Pablo": {
+      "location": "San Pablo",
+      "rate": 0.095,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "San Rafael": {
+      "location": "San Rafael",
+      "rate": 0.0925,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "San Ramon": {
+      "location": "San Ramon",
+      "rate": 0.0975,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Ana": {
+      "location": "Santa Ana",
+      "rate": 0.0925,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Barbara": {
+      "location": "Santa Barbara",
+      "rate": 0.0925,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Barbara County": {
+      "location": "Santa Barbara County",
+      "rate": 0.0775,
+      "county": "Santa Barbara",
+      "type": "County",
+      "notes": ""
+    },
+    "Santa Clara": {
+      "location": "Santa Clara",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Clara County": {
+      "location": "Santa Clara County",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "County",
+      "notes": ""
+    },
+    "Santa Clarita": {
+      "location": "Santa Clarita",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Cruz": {
+      "location": "Santa Cruz",
+      "rate": 0.0975,
+      "county": "Santa Cruz",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Cruz County Unincorporated Area": {
+      "location": "Santa Cruz County Unincorporated Area",
+      "rate": 0.095,
+      "county": "Santa Cruz",
+      "type": "County",
+      "notes": "This tax rate applies only to unincorporated areas of Santa Cruz County. Please refer to the applicable incorporated city within the county for that city's tax rate."
+    },
+    "Santa Fe Springs": {
+      "location": "Santa Fe Springs",
+      "rate": 0.11,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Maria": {
+      "location": "Santa Maria",
+      "rate": 0.0875,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Monica": {
+      "location": "Santa Monica",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Paula": {
+      "location": "Santa Paula",
+      "rate": 0.0925,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Santa Rosa": {
+      "location": "Santa Rosa",
+      "rate": 0.1,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Santee": {
+      "location": "Santee",
+      "rate": 0.0775,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Saratoga": {
+      "location": "Saratoga",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Sausalito": {
+      "location": "Sausalito",
+      "rate": 0.0925,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Scotts Valley": {
+      "location": "Scotts Valley",
+      "rate": 0.0975,
+      "county": "Santa Cruz",
+      "type": "City",
+      "notes": ""
+    },
+    "Seal Beach": {
+      "location": "Seal Beach",
+      "rate": 0.0925,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Seaside": {
+      "location": "Seaside",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Sebastopol": {
+      "location": "Sebastopol",
+      "rate": 0.105,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Selma": {
+      "location": "Selma",
+      "rate": 0.08475,
+      "county": "Fresno",
+      "type": "City",
+      "notes": ""
+    },
+    "Shafter": {
+      "location": "Shafter",
+      "rate": 0.0725,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Shasta County": {
+      "location": "Shasta County",
+      "rate": 0.0725,
+      "county": "Shasta",
+      "type": "County",
+      "notes": ""
+    },
+    "Shasta Lake": {
+      "location": "Shasta Lake",
+      "rate": 0.0725,
+      "county": "Shasta",
+      "type": "City",
+      "notes": ""
+    },
+    "Sierra County": {
+      "location": "Sierra County",
+      "rate": 0.0725,
+      "county": "Sierra",
+      "type": "County",
+      "notes": ""
+    },
+    "Sierra Madre": {
+      "location": "Sierra Madre",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Signal Hill": {
+      "location": "Signal Hill",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Simi Valley": {
+      "location": "Simi Valley",
+      "rate": 0.0725,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Siskiyou County": {
+      "location": "Siskiyou County",
+      "rate": 0.0725,
+      "county": "Siskiyou",
+      "type": "County",
+      "notes": ""
+    },
+    "Solana Beach": {
+      "location": "Solana Beach",
+      "rate": 0.0875,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Solano County": {
+      "location": "Solano County",
+      "rate": 0.07375,
+      "county": "Solano",
+      "type": "County",
+      "notes": ""
+    },
+    "Soledad": {
+      "location": "Soledad",
+      "rate": 0.0925,
+      "county": "Monterey",
+      "type": "City",
+      "notes": ""
+    },
+    "Solvang": {
+      "location": "Solvang",
+      "rate": 0.0875,
+      "county": "Santa Barbara",
+      "type": "City",
+      "notes": ""
+    },
+    "Sonoma": {
+      "location": "Sonoma",
+      "rate": 0.1025,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Sonoma County": {
+      "location": "Sonoma County",
+      "rate": 0.0925,
+      "county": "Sonoma",
+      "type": "County",
+      "notes": ""
+    },
+    "Sonora": {
+      "location": "Sonora",
+      "rate": 0.0875,
+      "county": "Tuolumne",
+      "type": "City",
+      "notes": ""
+    },
+    "South El Monte": {
+      "location": "South El Monte",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "South Gate": {
+      "location": "South Gate",
+      "rate": 0.1075,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "South Lake Tahoe": {
+      "location": "South Lake Tahoe",
+      "rate": 0.0875,
+      "county": "El Dorado",
+      "type": "City",
+      "notes": ""
+    },
+    "South Pasadena": {
+      "location": "South Pasadena",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "South San Francisco": {
+      "location": "South San Francisco",
+      "rate": 0.09875,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Stanislaus County": {
+      "location": "Stanislaus County",
+      "rate": 0.07875,
+      "county": "Stanislaus",
+      "type": "County",
+      "notes": ""
+    },
+    "Stanton": {
+      "location": "Stanton",
+      "rate": 0.0875,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "St. Helena": {
+      "location": "St. Helena",
+      "rate": 0.0825,
+      "county": "Napa",
+      "type": "City",
+      "notes": ""
+    },
+    "Stockton": {
+      "location": "Stockton",
+      "rate": 0.09,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "Suisun City": {
+      "location": "Suisun City",
+      "rate": 0.09125,
+      "county": "Solano",
+      "type": "City",
+      "notes": ""
+    },
+    "Sunnyvale": {
+      "location": "Sunnyvale",
+      "rate": 0.0975,
+      "county": "Santa Clara",
+      "type": "City",
+      "notes": ""
+    },
+    "Susanville": {
+      "location": "Susanville",
+      "rate": 0.0825,
+      "county": "Lassen",
+      "type": "City",
+      "notes": ""
+    },
+    "Sutter County": {
+      "location": "Sutter County",
+      "rate": 0.0725,
+      "county": "Sutter",
+      "type": "County",
+      "notes": ""
+    },
+    "Sutter Creek": {
+      "location": "Sutter Creek",
+      "rate": 0.0875,
+      "county": "Amador",
+      "type": "City",
+      "notes": ""
+    },
+    "Taft": {
+      "location": "Taft",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Tehachapi": {
+      "location": "Tehachapi",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Tehama": {
+      "location": "Tehama",
+      "rate": 0.0725,
+      "county": "Tehama",
+      "type": "City",
+      "notes": ""
+    },
+    "Tehama County": {
+      "location": "Tehama County",
+      "rate": 0.0725,
+      "county": "Tehama",
+      "type": "County",
+      "notes": ""
+    },
+    "Temecula": {
+      "location": "Temecula",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Temple City": {
+      "location": "Temple City",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Thousand Oaks": {
+      "location": "Thousand Oaks",
+      "rate": 0.0725,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Tiburon": {
+      "location": "Tiburon",
+      "rate": 0.0825,
+      "county": "Marin",
+      "type": "City",
+      "notes": ""
+    },
+    "Torrance": {
+      "location": "Torrance",
+      "rate": 0.1025,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Tracy": {
+      "location": "Tracy",
+      "rate": 0.0825,
+      "county": "San Joaquin",
+      "type": "City",
+      "notes": ""
+    },
+    "Trinidad": {
+      "location": "Trinidad",
+      "rate": 0.095,
+      "county": "Humboldt",
+      "type": "City",
+      "notes": ""
+    },
+    "Trinity County": {
+      "location": "Trinity County",
+      "rate": 0.0725,
+      "county": "Trinity",
+      "type": "County",
+      "notes": ""
+    },
+    "Truckee": {
+      "location": "Truckee",
+      "rate": 0.09,
+      "county": "Nevada",
+      "type": "City",
+      "notes": ""
+    },
+    "Tulare": {
+      "location": "Tulare",
+      "rate": 0.0825,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Tulare County": {
+      "location": "Tulare County",
+      "rate": 0.0775,
+      "county": "Tulare",
+      "type": "County",
+      "notes": ""
+    },
+    "Tulelake": {
+      "location": "Tulelake",
+      "rate": 0.0725,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "Tuolumne County": {
+      "location": "Tuolumne County",
+      "rate": 0.0725,
+      "county": "Tuolumne",
+      "type": "County",
+      "notes": ""
+    },
+    "Turlock": {
+      "location": "Turlock",
+      "rate": 0.08625,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Tustin": {
+      "location": "Tustin",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Twentynine Palms": {
+      "location": "Twentynine Palms",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Ukiah": {
+      "location": "Ukiah",
+      "rate": 0.08875,
+      "county": "Mendocino",
+      "type": "City",
+      "notes": ""
+    },
+    "Union City": {
+      "location": "Union City",
+      "rate": 0.1075,
+      "county": "Alameda",
+      "type": "City",
+      "notes": ""
+    },
+    "Upland": {
+      "location": "Upland",
+      "rate": 0.0775,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Vacaville": {
+      "location": "Vacaville",
+      "rate": 0.08125,
+      "county": "Solano",
+      "type": "City",
+      "notes": ""
+    },
+    "Vallejo": {
+      "location": "Vallejo",
+      "rate": 0.0925,
+      "county": "Solano",
+      "type": "City",
+      "notes": ""
+    },
+    "Ventura": {
+      "location": "Ventura",
+      "rate": 0.0775,
+      "county": "Ventura",
+      "type": "City",
+      "notes": ""
+    },
+    "Ventura County": {
+      "location": "Ventura County",
+      "rate": 0.0725,
+      "county": "Ventura",
+      "type": "County",
+      "notes": ""
+    },
+    "Vernon": {
+      "location": "Vernon",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Victorville": {
+      "location": "Victorville",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Villa Park": {
+      "location": "Villa Park",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Visalia": {
+      "location": "Visalia",
+      "rate": 0.085,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Vista": {
+      "location": "Vista",
+      "rate": 0.0825,
+      "county": "San Diego",
+      "type": "City",
+      "notes": ""
+    },
+    "Walnut": {
+      "location": "Walnut",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Walnut Creek": {
+      "location": "Walnut Creek",
+      "rate": 0.0925,
+      "county": "Contra Costa",
+      "type": "City",
+      "notes": ""
+    },
+    "Wasco": {
+      "location": "Wasco",
+      "rate": 0.0825,
+      "county": "Kern",
+      "type": "City",
+      "notes": ""
+    },
+    "Waterford": {
+      "location": "Waterford",
+      "rate": 0.07875,
+      "county": "Stanislaus",
+      "type": "City",
+      "notes": ""
+    },
+    "Watsonville": {
+      "location": "Watsonville",
+      "rate": 0.0975,
+      "county": "Santa Cruz",
+      "type": "City",
+      "notes": ""
+    },
+    "Weed": {
+      "location": "Weed",
+      "rate": 0.075,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "West Covina": {
+      "location": "West Covina",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "West Hollywood": {
+      "location": "West Hollywood",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Westlake Village": {
+      "location": "Westlake Village",
+      "rate": 0.0975,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Westminster": {
+      "location": "Westminster",
+      "rate": 0.0925,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Westmorland": {
+      "location": "Westmorland",
+      "rate": 0.0775,
+      "county": "Imperial",
+      "type": "City",
+      "notes": ""
+    },
+    "West Sacramento": {
+      "location": "West Sacramento",
+      "rate": 0.0925,
+      "county": "Yolo",
+      "type": "City",
+      "notes": ""
+    },
+    "Wheatland": {
+      "location": "Wheatland",
+      "rate": 0.0775,
+      "county": "Yuba",
+      "type": "City",
+      "notes": ""
+    },
+    "Whittier": {
+      "location": "Whittier",
+      "rate": 0.105,
+      "county": "Los Angeles",
+      "type": "City",
+      "notes": ""
+    },
+    "Wildomar": {
+      "location": "Wildomar",
+      "rate": 0.0875,
+      "county": "Riverside",
+      "type": "City",
+      "notes": ""
+    },
+    "Williams": {
+      "location": "Williams",
+      "rate": 0.0825,
+      "county": "Colusa",
+      "type": "City",
+      "notes": ""
+    },
+    "Willits": {
+      "location": "Willits",
+      "rate": 0.09125,
+      "county": "Mendocino",
+      "type": "City",
+      "notes": ""
+    },
+    "Willows": {
+      "location": "Willows",
+      "rate": 0.0875,
+      "county": "Glenn",
+      "type": "City",
+      "notes": ""
+    },
+    "Windsor": {
+      "location": "Windsor",
+      "rate": 0.0925,
+      "county": "Sonoma",
+      "type": "City",
+      "notes": ""
+    },
+    "Winters": {
+      "location": "Winters",
+      "rate": 0.0825,
+      "county": "Yolo",
+      "type": "City",
+      "notes": ""
+    },
+    "Woodlake": {
+      "location": "Woodlake",
+      "rate": 0.0875,
+      "county": "Tulare",
+      "type": "City",
+      "notes": ""
+    },
+    "Woodland": {
+      "location": "Woodland",
+      "rate": 0.08,
+      "county": "Yolo",
+      "type": "City",
+      "notes": ""
+    },
+    "Woodside": {
+      "location": "Woodside",
+      "rate": 0.09375,
+      "county": "San Mateo",
+      "type": "City",
+      "notes": ""
+    },
+    "Yolo County": {
+      "location": "Yolo County",
+      "rate": 0.0725,
+      "county": "Yolo",
+      "type": "County",
+      "notes": ""
+    },
+    "Yorba Linda": {
+      "location": "Yorba Linda",
+      "rate": 0.0775,
+      "county": "Orange",
+      "type": "City",
+      "notes": ""
+    },
+    "Yountville": {
+      "location": "Yountville",
+      "rate": 0.0775,
+      "county": "Napa",
+      "type": "City",
+      "notes": ""
+    },
+    "Yreka": {
+      "location": "Yreka",
+      "rate": 0.0875,
+      "county": "Siskiyou",
+      "type": "City",
+      "notes": ""
+    },
+    "Yuba City": {
+      "location": "Yuba City",
+      "rate": 0.0725,
+      "county": "Sutter",
+      "type": "City",
+      "notes": ""
+    },
+    "Yuba County Unincorporated Area": {
+      "location": "Yuba County Unincorporated Area",
+      "rate": 0.0825,
+      "county": "Yuba",
+      "type": "County",
+      "notes": "This tax rate applies only to unincorporated areas of Yuba County. Please refer to the applicable incorporated city within the county for that city's tax rate."
+    },
+    "Yucaipa": {
+      "location": "Yucaipa",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    },
+    "Yucca Valley": {
+      "location": "Yucca Valley",
+      "rate": 0.0875,
+      "county": "San Bernardino",
+      "type": "City",
+      "notes": ""
+    }
+  },
+  "lookup": {
+    "adelanto": 0.0775,
+    "agoura hills": 0.0975,
+    "alameda": 0.1025,
+    "alameda county": 0.1025,
+    "albany": 0.1075,
+    "alhambra": 0.105,
+    "aliso viejo": 0.0775,
+    "alpine county": 0.0725,
+    "alpine": 0.0725,
+    "alturas": 0.0725,
+    "amador city": 0.08,
+    "amador county": 0.0775,
+    "amador": 0.0775,
+    "american canyon": 0.0775,
+    "anaheim": 0.0775,
+    "anderson": 0.0775,
+    "angels camp": 0.0875,
+    "antioch": 0.0975,
+    "apple valley": 0.0875,
+    "arcadia": 0.105,
+    "arcata": 0.1025,
+    "arroyo grande": 0.0875,
+    "artesia": 0.105,
+    "arvin": 0.0825,
+    "atascadero": 0.0875,
+    "atherton": 0.09375,
+    "atwater": 0.0875,
+    "auburn": 0.0725,
+    "avalon": 0.1025,
+    "avenal": 0.0825,
+    "azusa": 0.1075,
+    "bakersfield": 0.0825,
+    "baldwin park": 0.105,
+    "banning": 0.0775,
+    "barstow": 0.0875,
+    "beaumont": 0.0775,
+    "bell": 0.0975,
+    "bellflower": 0.105,
+    "bell gardens": 0.105,
+    "belmont": 0.09875,
+    "belvedere": 0.0825,
+    "benicia": 0.09625,
+    "berkeley": 0.1025,
+    "beverly hills": 0.0975,
+    "big bear lake": 0.0775,
+    "biggs": 0.0825,
+    "bishop": 0.0875,
+    "blue lake": 0.0975,
+    "blythe": 0.0875,
+    "bradbury": 0.0975,
+    "brawley": 0.0875,
+    "brea": 0.0775,
+    "brentwood": 0.0875,
+    "brisbane": 0.09875,
+    "buellton": 0.0775,
+    "buena park": 0.0875,
+    "burbank": 0.105,
+    "burlingame": 0.09625,
+    "butte county": 0.0825,
+    "butte": 0.0825,
+    "calabasas": 0.0975,
+    "calaveras county": 0.0825,
+    "calaveras": 0.0825,
+    "calexico": 0.0825,
+    "california city": 0.0825,
+    "calimesa": 0.0775,
+    "calipatria": 0.0775,
+    "calistoga": 0.0775,
+    "camarillo": 0.0725,
+    "campbell": 0.105,
+    "canyon lake": 0.0775,
+    "capitola": 0.0925,
+    "carlsbad": 0.0775,
+    "carmel-by-the-sea": 0.0925,
+    "carpinteria": 0.09,
+    "carson": 0.105,
+    "cathedral city": 0.0925,
+    "ceres": 0.08375,
+    "cerritos": 0.0975,
+    "chico": 0.0925,
+    "chino": 0.0875,
+    "chino hills": 0.0775,
+    "chowchilla": 0.0875,
+    "chula vista": 0.0875,
+    "citrus heights": 0.0775,
+    "city of commerce": 0.105,
+    "city of industry": 0.0975,
+    "claremont": 0.0975,
+    "clayton": 0.0875,
+    "clearlake": 0.0875,
+    "cloverdale": 0.1,
+    "clovis": 0.08975,
+    "coachella": 0.0875,
+    "coalinga": 0.08975,
+    "colfax": 0.0725,
+    "colma": 0.09875,
+    "colton": 0.0875,
+    "colusa": 0.0775,
+    "colusa county": 0.0775,
+    "compton": 0.1075,
+    "concord": 0.0975,
+    "contra costa county": 0.0875,
+    "contra costa": 0.0875,
+    "corcoran": 0.0825,
+    "corning": 0.0775,
+    "corona": 0.0875,
+    "coronado": 0.0775,
+    "corte madera": 0.09,
+    "costa mesa": 0.0775,
+    "cotati": 0.1025,
+    "covina": 0.105,
+    "crescent city": 0.0825,
+    "cudahy": 0.105,
+    "culver city": 0.1075,
+    "cupertino": 0.0975,
+    "cypress": 0.0775,
+    "daly city": 0.09875,
+    "dana point": 0.0775,
+    "danville": 0.0875,
+    "davis": 0.0925,
+    "delano": 0.0825,
+    "del mar": 0.0875,
+    "del norte county unincorporated area": 0.0825,
+    "del norte": 0.0825,
+    "del norte county": 0.0825,
+    "del rey oaks": 0.0925,
+    "desert hot springs": 0.0875,
+    "diamond bar": 0.0975,
+    "dinuba": 0.085,
+    "dixon": 0.08375,
+    "dorris": 0.0725,
+    "dos palos": 0.0825,
+    "downey": 0.105,
+    "duarte": 0.105,
+    "dublin": 0.1025,
+    "dunsmuir": 0.0825,
+    "east palo alto": 0.09875,
+    "eastvale": 0.0775,
+    "el cajon": 0.0825,
+    "el centro": 0.0825,
+    "el cerrito": 0.1025,
+    "el dorado county": 0.0725,
+    "el dorado": 0.0725,
+    "elk grove": 0.0875,
+    "el monte": 0.105,
+    "el segundo": 0.0975,
+    "emeryville": 0.105,
+    "encinitas": 0.0775,
+    "escalon": 0.0875,
+    "escondido": 0.0875,
+    "etna": 0.0725,
+    "eureka": 0.1025,
+    "exeter": 0.0875,
+    "fairfax": 0.09,
+    "fairfield": 0.08375,
+    "farmersville": 0.0875,
+    "ferndale": 0.095,
+    "fillmore": 0.0725,
+    "firebaugh": 0.07975,
+    "folsom": 0.0775,
+    "fontana": 0.0875,
+    "fort bragg": 0.0925,
+    "fort jones": 0.0725,
+    "fortuna": 0.095,
+    "foster city": 0.09375,
+    "fountain valley": 0.0875,
+    "fowler": 0.08975,
+    "fremont": 0.1025,
+    "fresno": 0.07975,
+    "fresno county": 0.07975,
+    "fullerton": 0.0775,
+    "galt": 0.0925,
+    "gardena": 0.105,
+    "garden grove": 0.0875,
+    "gilroy": 0.0975,
+    "glendale": 0.105,
+    "glendora": 0.1075,
+    "glenn county": 0.0725,
+    "glenn": 0.0725,
+    "goleta": 0.0875,
+    "gonzales": 0.0875,
+    "grand terrace": 0.0775,
+    "grass valley": 0.08875,
+    "greenfield": 0.095,
+    "gridley": 0.0825,
+    "grover beach": 0.0875,
+    "guadalupe": 0.0875,
+    "gustine": 0.0825,
+    "half moon bay": 0.09875,
+    "hanford": 0.0825,
+    "hawaiian gardens": 0.105,
+    "hawthorne": 0.105,
+    "hayward": 0.1075,
+    "healdsburg": 0.0975,
+    "hemet": 0.0875,
+    "hercules": 0.0925,
+    "hermosa beach": 0.0975,
+    "hesperia": 0.0775,
+    "hidden hills": 0.0975,
+    "highland": 0.0775,
+    "hillsborough": 0.09375,
+    "hollister": 0.0925,
+    "holtville": 0.0775,
+    "hughson": 0.07875,
+    "humboldt county": 0.0875,
+    "humboldt": 0.0875,
+    "huntington beach": 0.0775,
+    "huntington park": 0.105,
+    "huron": 0.08975,
+    "imperial": 0.0775,
+    "imperial beach": 0.0875,
+    "imperial county": 0.0775,
+    "indian wells": 0.0775,
+    "indio": 0.0875,
+    "inglewood": 0.1025,
+    "inyo county": 0.0775,
+    "inyo": 0.0775,
+    "ione": 0.0775,
+    "irvine": 0.0775,
+    "irwindale": 0.1075,
+    "isleton": 0.0875,
+    "jackson": 0.0775,
+    "jurupa valley": 0.0775,
+    "kerman": 0.08975,
+    "kern county unincorporated area": 0.0825,
+    "kern": 0.0825,
+    "kern county": 0.0825,
+    "king city": 0.0875,
+    "kingsburg": 0.08975,
+    "kings county": 0.0725,
+    "kings": 0.0725,
+    "la cañada flintridge": 0.105,
+    "lafayette": 0.0925,
+    "laguna beach": 0.0775,
+    "laguna hills": 0.0775,
+    "laguna niguel": 0.0775,
+    "laguna woods": 0.0775,
+    "la habra": 0.0875,
+    "la habra heights": 0.0975,
+    "lake county": 0.0725,
+    "lake": 0.0725,
+    "lake elsinore": 0.0875,
+    "lake forest": 0.0775,
+    "lakeport": 0.0875,
+    "lakewood": 0.105,
+    "la mesa": 0.085,
+    "la mirada": 0.0975,
+    "lancaster": 0.1125,
+    "la palma": 0.0875,
+    "la puente": 0.1025,
+    "la quinta": 0.0875,
+    "larkspur": 0.0925,
+    "lassen county": 0.0725,
+    "lassen": 0.0725,
+    "lathrop": 0.0875,
+    "la verne": 0.105,
+    "lawndale": 0.105,
+    "lemon grove": 0.0875,
+    "lemoore": 0.0825,
+    "lincoln": 0.0725,
+    "lindsay": 0.0875,
+    "live oak": 0.0725,
+    "livermore": 0.1025,
+    "livingston": 0.0875,
+    "lodi": 0.0825,
+    "loma linda": 0.0775,
+    "lomita": 0.105,
+    "lompoc": 0.0875,
+    "long beach": 0.105,
+    "loomis": 0.075,
+    "los alamitos": 0.0925,
+    "los altos": 0.0975,
+    "los altos hills": 0.0975,
+    "los angeles": 0.0975,
+    "los angeles county": 0.0975,
+    "los banos": 0.0875,
+    "los gatos": 0.09875,
+    "loyalton": 0.0725,
+    "lynwood": 0.1075,
+    "madera": 0.0775,
+    "madera county": 0.0775,
+    "malibu": 0.1025,
+    "mammoth lakes": 0.0775,
+    "manhattan beach": 0.1025,
+    "manteca": 0.09,
+    "maricopa": 0.0825,
+    "marina": 0.0925,
+    "marin county": 0.0825,
+    "marin": 0.0825,
+    "mariposa county": 0.0825,
+    "mariposa": 0.0825,
+    "martinez": 0.0975,
+    "marysville": 0.0825,
+    "maywood": 0.0975,
+    "mcfarland": 0.0925,
+    "mendocino county": 0.07875,
+    "mendocino": 0.07875,
+    "mendota": 0.09225,
+    "menifee": 0.0875,
+    "menlo park": 0.09375,
+    "merced": 0.0775,
+    "merced county": 0.0775,
+    "millbrae": 0.09375,
+    "mill valley": 0.0925,
+    "milpitas": 0.1,
+    "mission viejo": 0.0775,
+    "modesto": 0.08875,
+    "modoc county": 0.0725,
+    "modoc": 0.0725,
+    "mono county": 0.0725,
+    "mono": 0.0725,
+    "monrovia": 0.105,
+    "montague": 0.0725,
+    "montclair": 0.09,
+    "montebello": 0.105,
+    "monterey": 0.0875,
+    "monterey county unincorporated area": 0.0875,
+    "monterey county": 0.0875,
+    "monterey park": 0.105,
+    "monte sereno": 0.0975,
+    "moorpark": 0.0725,
+    "moraga": 0.0975,
+    "moreno valley": 0.0875,
+    "morgan hill": 0.0975,
+    "morro bay": 0.0875,
+    "mountain house": 0.0775,
+    "mountain view": 0.0975,
+    "mount shasta": 0.075,
+    "murrieta": 0.0875,
+    "napa": 0.0775,
+    "napa county": 0.0775,
+    "national city": 0.0875,
+    "needles": 0.0775,
+    "nevada city": 0.08875,
+    "nevada county": 0.075,
+    "nevada": 0.075,
+    "newark": 0.1075,
+    "newman": 0.07875,
+    "newport beach": 0.0775,
+    "norco": 0.0875,
+    "norwalk": 0.105,
+    "novato": 0.0925,
+    "oakdale": 0.08375,
+    "oakland": 0.1075,
+    "oakley": 0.0875,
+    "oceanside": 0.0825,
+    "ojai": 0.0725,
+    "ontario": 0.0875,
+    "orange": 0.0775,
+    "orange county": 0.0775,
+    "orange cove": 0.07975,
+    "orinda": 0.0975,
+    "orland": 0.0825,
+    "oroville": 0.0925,
+    "oxnard": 0.0925,
+    "pacifica": 0.09875,
+    "pacific grove": 0.0925,
+    "palmdale": 0.1125,
+    "palm desert": 0.0875,
+    "palm springs": 0.0925,
+    "palo alto": 0.0975,
+    "palos verdes estates": 0.0975,
+    "paradise": 0.0875,
+    "paramount": 0.105,
+    "parlier": 0.08975,
+    "pasadena": 0.105,
+    "paso robles": 0.0875,
+    "patterson": 0.07875,
+    "perris": 0.0775,
+    "petaluma": 0.1025,
+    "pico rivera": 0.1075,
+    "piedmont": 0.1025,
+    "pinole": 0.1025,
+    "pismo beach": 0.0825,
+    "pittsburg": 0.0925,
+    "placentia": 0.0875,
+    "placer county": 0.0725,
+    "placer": 0.0725,
+    "placerville": 0.0825,
+    "pleasant hill": 0.0925,
+    "pleasanton": 0.1025,
+    "plumas county": 0.0725,
+    "plumas": 0.0725,
+    "plymouth": 0.0775,
+    "point arena": 0.0925,
+    "pomona": 0.105,
+    "porterville": 0.0925,
+    "port hueneme": 0.0875,
+    "portola": 0.0725,
+    "portola valley": 0.09375,
+    "poway": 0.0775,
+    "rancho cordova": 0.0875,
+    "rancho cucamonga": 0.0775,
+    "rancho mirage": 0.0775,
+    "rancho palos verdes": 0.0975,
+    "rancho santa margarita": 0.0775,
+    "red bluff": 0.075,
+    "redding": 0.0725,
+    "redlands": 0.0875,
+    "redondo beach": 0.0975,
+    "redwood city": 0.09875,
+    "reedley": 0.09225,
+    "rialto": 0.0775,
+    "richmond": 0.0975,
+    "ridgecrest": 0.0925,
+    "rio dell": 0.095,
+    "rio vista": 0.09125,
+    "ripon": 0.0775,
+    "riverbank": 0.07875,
+    "riverside": 0.0775,
+    "riverside county": 0.0775,
+    "rocklin": 0.0725,
+    "rohnert park": 0.0975,
+    "rolling hills": 0.0975,
+    "rolling hills estates": 0.0975,
+    "rosemead": 0.0975,
+    "roseville": 0.0775,
+    "ross": 0.0825,
+    "sacramento": 0.0775,
+    "sacramento county": 0.0775,
+    "salinas": 0.0925,
+    "san anselmo": 0.0925,
+    "san benito county": 0.0825,
+    "san benito": 0.0825,
+    "san bernardino": 0.0775,
+    "san bernardino county": 0.0775,
+    "san bruno": 0.09875,
+    "san carlos": 0.09375,
+    "san clemente": 0.0775,
+    "sand city": 0.0925,
+    "san diego": 0.0775,
+    "san diego county": 0.0775,
+    "san dimas": 0.0975,
+    "san fernando": 0.105,
+    "san francisco": 0.08625,
+    "san francisco county": 0.08625,
+    "san gabriel": 0.105,
+    "sanger": 0.08725,
+    "san jacinto": 0.0875,
+    "san joaquin": 0.0775,
+    "san joaquin county": 0.0775,
+    "san jose": 0.1,
+    "san juan bautista": 0.09,
+    "san juan capistrano": 0.0775,
+    "san leandro": 0.1075,
+    "san luis obispo": 0.0725,
+    "san luis obispo county": 0.0725,
+    "san marcos": 0.0875,
+    "san marino": 0.0975,
+    "san mateo": 0.09375,
+    "san mateo county": 0.09375,
+    "san pablo": 0.095,
+    "san rafael": 0.0925,
+    "san ramon": 0.0975,
+    "santa ana": 0.0925,
+    "santa barbara": 0.0775,
+    "santa barbara county": 0.0775,
+    "santa clara": 0.0975,
+    "santa clara county": 0.0975,
+    "santa clarita": 0.0975,
+    "santa cruz": 0.095,
+    "santa cruz county unincorporated area": 0.095,
+    "santa cruz county": 0.095,
+    "santa fe springs": 0.11,
+    "santa maria": 0.0875,
+    "santa monica": 0.1075,
+    "santa paula": 0.0925,
+    "santa rosa": 0.1,
+    "santee": 0.0775,
+    "saratoga": 0.0975,
+    "sausalito": 0.0925,
+    "scotts valley": 0.0975,
+    "seal beach": 0.0925,
+    "seaside": 0.0925,
+    "sebastopol": 0.105,
+    "selma": 0.08475,
+    "shafter": 0.0725,
+    "shasta county": 0.0725,
+    "shasta": 0.0725,
+    "shasta lake": 0.0725,
+    "sierra county": 0.0725,
+    "sierra": 0.0725,
+    "sierra madre": 0.105,
+    "signal hill": 0.105,
+    "simi valley": 0.0725,
+    "siskiyou county": 0.0725,
+    "siskiyou": 0.0725,
+    "solana beach": 0.0875,
+    "solano county": 0.07375,
+    "solano": 0.07375,
+    "soledad": 0.0925,
+    "solvang": 0.0875,
+    "sonoma": 0.0925,
+    "sonoma county": 0.0925,
+    "sonora": 0.0875,
+    "south el monte": 0.1075,
+    "south gate": 0.1075,
+    "south lake tahoe": 0.0875,
+    "south pasadena": 0.105,
+    "south san francisco": 0.09875,
+    "stanislaus county": 0.07875,
+    "stanislaus": 0.07875,
+    "stanton": 0.0875,
+    "st. helena": 0.0825,
+    "stockton": 0.09,
+    "suisun city": 0.09125,
+    "sunnyvale": 0.0975,
+    "susanville": 0.0825,
+    "sutter county": 0.0725,
+    "sutter": 0.0725,
+    "sutter creek": 0.0875,
+    "taft": 0.0825,
+    "tehachapi": 0.0825,
+    "tehama": 0.0725,
+    "tehama county": 0.0725,
+    "temecula": 0.0875,
+    "temple city": 0.0975,
+    "thousand oaks": 0.0725,
+    "tiburon": 0.0825,
+    "torrance": 0.1025,
+    "tracy": 0.0825,
+    "trinidad": 0.095,
+    "trinity county": 0.0725,
+    "trinity": 0.0725,
+    "truckee": 0.09,
+    "tulare": 0.0775,
+    "tulare county": 0.0775,
+    "tulelake": 0.0725,
+    "tuolumne county": 0.0725,
+    "tuolumne": 0.0725,
+    "turlock": 0.08625,
+    "tustin": 0.0775,
+    "twentynine palms": 0.0775,
+    "ukiah": 0.08875,
+    "union city": 0.1075,
+    "upland": 0.0775,
+    "vacaville": 0.08125,
+    "vallejo": 0.0925,
+    "ventura": 0.0725,
+    "ventura county": 0.0725,
+    "vernon": 0.105,
+    "victorville": 0.0875,
+    "villa park": 0.0775,
+    "visalia": 0.085,
+    "vista": 0.0825,
+    "walnut": 0.0975,
+    "walnut creek": 0.0925,
+    "wasco": 0.0825,
+    "waterford": 0.07875,
+    "watsonville": 0.0975,
+    "weed": 0.075,
+    "west covina": 0.0975,
+    "west hollywood": 0.105,
+    "westlake village": 0.0975,
+    "westminster": 0.0925,
+    "westmorland": 0.0775,
+    "west sacramento": 0.0925,
+    "wheatland": 0.0775,
+    "whittier": 0.105,
+    "wildomar": 0.0875,
+    "williams": 0.0825,
+    "willits": 0.09125,
+    "willows": 0.0875,
+    "windsor": 0.0925,
+    "winters": 0.0825,
+    "woodlake": 0.0875,
+    "woodland": 0.08,
+    "woodside": 0.09375,
+    "yolo county": 0.0725,
+    "yolo": 0.0725,
+    "yorba linda": 0.0775,
+    "yountville": 0.0775,
+    "yreka": 0.0875,
+    "yuba city": 0.0725,
+    "yuba county unincorporated area": 0.0825,
+    "yuba": 0.0825,
+    "yuba county": 0.0825,
+    "yucaipa": 0.0875,
+    "yucca valley": 0.0875
+  }
+}

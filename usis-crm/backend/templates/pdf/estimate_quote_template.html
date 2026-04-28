@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Quote {{ estimate.estimate_number }}</title>
+    <style>
+        @page {
+            size: Letter;
+            margin: 0.5in;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1f2937;
+            font-size: 12px;
+            line-height: 1.35;
+        }
+
+        .header {
+            display: table;
+            width: 100%;
+            margin-bottom: 16px;
+            border-bottom: 2px solid #b8860b;
+            padding-bottom: 10px;
+        }
+
+        .header-left,
+        .header-right {
+            display: table-cell;
+            vertical-align: top;
+            width: 50%;
+        }
+
+        .logo-wrap {
+            margin-bottom: 8px;
+        }
+
+        .logo {
+            max-width: 180px;
+            max-height: 70px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        .muted { color: #6b7280; }
+
+        .section { margin-bottom: 14px; }
+
+        .card {
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            padding: 10px;
+        }
+
+        .grid {
+            display: table;
+            width: 100%;
+            border-spacing: 10px 0;
+            margin: 0 -10px;
+        }
+
+        .grid-col {
+            display: table-cell;
+            width: 50%;
+            vertical-align: top;
+            padding: 0 10px;
+        }
+
+        .line-table,
+        .totals-table,
+        .meta-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .meta-table td {
+            padding: 3px 0;
+            vertical-align: top;
+        }
+
+        .line-table th,
+        .line-table td {
+            border: 1px solid #d1d5db;
+            padding: 7px 8px;
+            font-size: 11px;
+        }
+
+        .line-table th {
+            background: #f3f4f6;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-size: 10px;
+            color: #4b5563;
+        }
+
+        .right { text-align: right; }
+
+        .totals-wrap {
+            width: 260px;
+            margin-left: auto;
+            margin-top: 10px;
+        }
+
+        .totals-table td {
+            padding: 6px 8px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .totals-table tr:last-child td {
+            border-bottom: none;
+            font-weight: bold;
+            background: #fef3c7;
+        }
+
+        .footer-note {
+            margin-top: 14px;
+            font-size: 10px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            {% if company.logo_url %}
+            <div class="logo-wrap">
+                <img src="{{ company.logo_url }}" alt="{{ company.name }} logo" class="logo" />
+            </div>
+            {% endif %}
+            <h1>ESTIMATE QUOTE</h1>
+            <div class="muted">Prepared: {{ estimate.printed_at }}</div>
+        </div>
+        <div class="header-right" style="text-align:right;">
+            <div><strong>{{ company.name }}</strong></div>
+            <div>{{ company.address_line1 }}</div>
+            <div>{{ company.address_line2 }}</div>
+            <div>{{ company.phone }}</div>
+            <div>{{ company.email }}</div>
+            {% if company.website %}<div>{{ company.website }}</div>{% endif %}
+        </div>
+    </div>
+
+    <div class="section grid">
+        <div class="grid-col">
+            <div class="card">
+                <table class="meta-table">
+                    <tr><td><strong>Estimate #</strong></td><td class="right">{{ estimate.estimate_number }}</td></tr>
+                    <tr><td><strong>Revision</strong></td><td class="right">R{{ estimate.revision_number }}</td></tr>
+                    <tr><td><strong>Project ID</strong></td><td class="right">{{ estimate.project_id }}</td></tr>
+                    <tr><td><strong>Estimator</strong></td><td class="right">{{ estimate.estimator or '—' }}</td></tr>
+                </table>
+            </div>
+        </div>
+        <div class="grid-col">
+            <div class="card">
+                <table class="meta-table">
+                    <tr><td><strong>Title</strong></td><td class="right">{{ estimate.title }}</td></tr>
+                    <tr><td><strong>Estimate Date</strong></td><td class="right">{{ estimate.estimate_date_formatted }}</td></tr>
+                    <tr><td><strong>Valid Until</strong></td><td class="right">{{ estimate.due_date_formatted }}</td></tr>
+                    <tr><td><strong>Tax Rate</strong></td><td class="right">{{ '%.2f'|format(estimate.tax_rate_percent or 0) }}%</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <table class="line-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Description</th>
+                    <th class="right">Qty</th>
+                    <th>UOM</th>
+                    <th class="right">Unit Price</th>
+                    <th class="right">Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% if estimate.items and estimate.items|length > 0 %}
+                    {% for item in estimate.items %}
+                    <tr>
+                        <td>{{ item.item_number or item.line_number }}</td>
+                        <td>{{ item.description }}</td>
+                        <td class="right">{{ '%.2f'|format(item.quantity or 0) }}</td>
+                        <td>{{ item.uom or 'EA' }}</td>
+                        <td class="right">${{ '%.2f'|format(item.unit_sell or 0) }}</td>
+                        <td class="right">${{ '%.2f'|format(item.extended_sell or 0) }}</td>
+                    </tr>
+                    {% endfor %}
+                {% else %}
+                    <tr>
+                        <td colspan="6" class="muted" style="text-align:center;">No estimate line items available.</td>
+                    </tr>
+                {% endif %}
+            </tbody>
+        </table>
+
+        <div class="totals-wrap">
+            <table class="totals-table">
+                <tr>
+                    <td>Subtotal</td>
+                    <td class="right">${{ '%.2f'|format(estimate.subtotal or 0) }}</td>
+                </tr>
+                <tr>
+                    <td>Tax</td>
+                    <td class="right">${{ '%.2f'|format(estimate.tax_amount or 0) }}</td>
+                </tr>
+                <tr>
+                    <td>Total Quote</td>
+                    <td class="right">${{ '%.2f'|format(estimate.total or 0) }}</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    {% if estimate.scope_of_work %}
+    <div class="section">
+        <strong>Scope of Work</strong>
+        <div class="card">{{ estimate.scope_of_work }}</div>
+    </div>
+    {% endif %}
+
+    {% if estimate.assumptions %}
+    <div class="section">
+        <strong>Assumptions</strong>
+        <div class="card">{{ estimate.assumptions }}</div>
+    </div>
+    {% endif %}
+
+    {% if estimate.exclusions %}
+    <div class="section">
+        <strong>Exclusions</strong>
+        <div class="card">{{ estimate.exclusions }}</div>
+    </div>
+    {% endif %}
+
+    {% if estimate.notes %}
+    <div class="section">
+        <strong>Additional Notes</strong>
+        <div class="card">{{ estimate.notes }}</div>
+    </div>
+    {% endif %}
+
+    <div class="footer-note">
+        This quote is provided for review and is subject to final contract terms and approved scope.
+        {% if company.website %}<br />{{ company.website }}{% endif %}
+    </div>
+</body>
+</html>

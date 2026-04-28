@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>{{ po.po_number }} - Purchase Order</title>
+    <style>
+        @page {
+            size: Letter;
+            margin: 0.5in;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #1f2937;
+            font-size: 12px;
+            line-height: 1.35;
+        }
+
+        .header {
+            display: table;
+            width: 100%;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #b8860b;
+            padding-bottom: 12px;
+        }
+
+        .header-left,
+        .header-right {
+            display: table-cell;
+            vertical-align: top;
+            width: 50%;
+        }
+
+        .logo-placeholder {
+            width: 86px;
+            height: 86px;
+            border: 2px solid #b8860b;
+            color: #b8860b;
+            text-align: center;
+            line-height: 82px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 0.5px;
+        }
+
+        h2 {
+            margin: 0 0 8px 0;
+            font-size: 13px;
+            text-transform: uppercase;
+            color: #6b7280;
+            letter-spacing: 0.75px;
+        }
+
+        .muted {
+            color: #6b7280;
+        }
+
+        .section {
+            margin-bottom: 16px;
+        }
+
+        .grid {
+            display: table;
+            width: 100%;
+            border-spacing: 10px 0;
+            margin: 0 -10px;
+        }
+
+        .grid-col {
+            display: table-cell;
+            width: 50%;
+            vertical-align: top;
+            padding: 0 10px;
+        }
+
+        .card {
+            border: 1px solid #d1d5db;
+            border-radius: 4px;
+            padding: 12px;
+            min-height: 126px;
+        }
+
+        .meta-table,
+        .line-table,
+        .totals-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .meta-table td {
+            padding: 4px 0;
+            vertical-align: top;
+        }
+
+        .meta-table td:first-child {
+            width: 42%;
+            font-weight: bold;
+        }
+
+        .line-table th {
+            background: #f3f4f6;
+            color: #111827;
+            text-align: left;
+            border: 1px solid #d1d5db;
+            padding: 8px;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+
+        .line-table td {
+            border: 1px solid #d1d5db;
+            padding: 8px;
+            vertical-align: top;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        .totals-wrap {
+            width: 42%;
+            margin-left: auto;
+            margin-top: 10px;
+        }
+
+        .totals-table td {
+            padding: 6px 8px;
+            border: 1px solid #d1d5db;
+        }
+
+        .totals-table tr:last-child td {
+            font-weight: bold;
+            background: #f8fafc;
+        }
+
+        .footer {
+            margin-top: 24px;
+            border-top: 1px solid #d1d5db;
+            padding-top: 10px;
+            font-size: 10px;
+            color: #6b7280;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border: 1px solid #b8860b;
+            color: #8a6507;
+            border-radius: 999px;
+            font-size: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-left">
+            <div class="logo-placeholder">LOGO</div>
+            <h1>Purchase Order</h1>
+            <div class="muted">Professional Sage-style printable form</div>
+        </div>
+        <div class="header-right">
+            <table class="meta-table">
+                <tr><td>PO Number</td><td>{{ po.po_number }}</td></tr>
+                <tr><td>Status</td><td><span class="badge">{{ po.status or 'draft' }}</span></td></tr>
+                <tr><td>Issue Date</td><td>{{ po.issue_date_formatted }}</td></tr>
+                <tr><td>Delivery Date</td><td>{{ po.delivery_date_formatted }}</td></tr>
+                <tr><td>Printed</td><td>{{ po.printed_at }}</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="section grid">
+        <div class="grid-col">
+            <div class="card">
+                <h2>Vendor Information</h2>
+                <div><strong>{{ po.vendor_company or po.vendor_name or 'Vendor' }}</strong></div>
+                <div>{{ po.vendor_contact_name or 'Contact not specified' }}</div>
+                <div>{{ po.vendor_email or '—' }}</div>
+                <div>{{ po.vendor_phone or '—' }}</div>
+                <div class="muted" style="margin-top: 8px;">PO Type: {{ po.po_type or 'material' }}</div>
+                <div class="muted">Approval Status: {{ po.approval_status or 'pending' }}</div>
+            </div>
+        </div>
+        <div class="grid-col">
+            <div class="card">
+                <h2>Issued By</h2>
+                <div><strong>{{ company.name }}</strong></div>
+                <div>{{ company.address_line1 }}</div>
+                <div>{{ company.address_line2 }}</div>
+                <div>{{ company.phone }}</div>
+                <div>{{ company.email }}</div>
+                <div>{{ company.website }}</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Purchase Order Details</h2>
+        <table class="meta-table">
+            <tr><td>Description</td><td>{{ po.description or '—' }}</td></tr>
+            <tr><td>Payment Terms</td><td>{{ po.payment_terms or '—' }}</td></tr>
+            <tr><td>Shipping Address</td><td>{{ po.shipping_address or '—' }}</td></tr>
+            <tr><td>Notes</td><td>{{ po.notes or '—' }}</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Line Items</h2>
+        <table class="line-table">
+            <thead>
+                <tr>
+                    <th style="width: 7%;">Line</th>
+                    <th>Description</th>
+                    <th style="width: 12%;">Cost Code</th>
+                    <th style="width: 10%;" class="text-right">Qty</th>
+                    <th style="width: 14%;" class="text-right">Unit Price</th>
+                    <th style="width: 16%;" class="text-right">Extended</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% if po.line_items %}
+                    {% for item in po.line_items %}
+                    <tr>
+                        <td>{{ item.line_number }}</td>
+                        <td>{{ item.description }}</td>
+                        <td>{{ item.cost_code }}</td>
+                        <td class="text-right">{{ '%.2f'|format(item.quantity) }}</td>
+                        <td class="text-right">${{ '%.2f'|format(item.unit_price) }}</td>
+                        <td class="text-right">${{ '%.2f'|format(item.extended_amount) }}</td>
+                    </tr>
+                    {% endfor %}
+                {% else %}
+                    <tr>
+                        <td colspan="6" class="text-right">No line items entered.</td>
+                    </tr>
+                {% endif %}
+            </tbody>
+        </table>
+
+        <div class="totals-wrap">
+            <table class="totals-table">
+                <tr><td>Subtotal</td><td class="text-right">${{ '%.2f'|format(po.subtotal) }}</td></tr>
+                <tr><td>Tax</td><td class="text-right">${{ '%.2f'|format(po.tax_amount) }}</td></tr>
+                <tr><td>Total</td><td class="text-right">${{ '%.2f'|format(po.total_amount) }}</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>{{ company.name }} • {{ company.phone }} • {{ company.email }}</div>
+        <div>This document was generated from the CRM Purchase Orders module.</div>
+    </div>
+</body>
+</html>

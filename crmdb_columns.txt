@@ -1,0 +1,288 @@
+      table_name       |         column_name         |          data_type          | character_maximum_length | is_nullable |                  column_default                   
+-----------------------+-----------------------------+-----------------------------+--------------------------+-------------+---------------------------------------------------
+ auto_processing_rules | id                          | integer                     |                          | NO          | nextval('auto_processing_rules_id_seq'::regclass)
+ auto_processing_rules | rule_type                   | character varying           |                       50 | NO          | 
+ auto_processing_rules | rule_value                  | character varying           |                      255 | NO          | 
+ auto_processing_rules | additional_data             | jsonb                       |                          | YES         | 
+ auto_processing_rules | enabled                     | boolean                     |                          | YES         | true
+ auto_processing_rules | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ auto_processing_rules | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ budget_items          | id                          | integer                     |                          | NO          | nextval('budget_items_id_seq'::regclass)
+ budget_items          | project_id                  | integer                     |                          | YES         | 
+ budget_items          | category                    | character varying           |                      255 | YES         | 
+ budget_items          | subcategory                 | character varying           |                      255 | YES         | 
+ budget_items          | description                 | text                        |                          | YES         | 
+ budget_items          | quantity                    | numeric                     |                          | YES         | 
+ budget_items          | unit                        | character varying           |                       50 | YES         | 
+ budget_items          | unit_cost                   | numeric                     |                          | YES         | 
+ budget_items          | total_cost                  | numeric                     |                          | YES         | 
+ budget_items          | notes                       | text                        |                          | YES         | 
+ budget_items          | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ budget_items          | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ budget_items          | created_by                  | integer                     |                          | YES         | 
+ business_units        | unit_id                     | integer                     |                          | NO          | nextval('business_units_unit_id_seq'::regclass)
+ business_units        | name                        | character varying           |                      255 | NO          | 
+ business_units        | criteria                    | text                        |                          | YES         | 
+ client_contacts       | id                          | integer                     |                          | NO          | nextval('client_contacts_id_seq'::regclass)
+ client_contacts       | project_id                  | integer                     |                          | NO          | 
+ client_contacts       | contact_type                | character varying           |                       20 | YES         | 'primary'::character varying
+ client_contacts       | name                        | character varying           |                      255 | NO          | 
+ client_contacts       | email                       | character varying           |                      255 | NO          | 
+ client_contacts       | phone                       | character varying           |                       20 | YES         | 
+ client_contacts       | title                       | character varying           |                      100 | YES         | 
+ client_contacts       | company                     | character varying           |                      255 | YES         | 
+ client_contacts       | is_active                   | boolean                     |                          | YES         | true
+ client_contacts       | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ client_contacts       | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ clients               | client_company_id           | character varying           |                       24 | YES         | 
+ clients               | client_company_name         | character varying           |                      255 | YES         | 
+ clients               | client_lead_id              | character varying           |                       24 | YES         | 
+ clients               | client_lead_email           | character varying           |                      255 | YES         | 
+ clients               | client_lead_firstname       | character varying           |                      100 | YES         | 
+ clients               | client_lead_lastname        | character varying           |                      100 | YES         | 
+ clients               | client_lead_phonenumber     | character varying           |                       50 | YES         | 
+ clients               | client_office_id            | character varying           |                       24 | YES         | 
+ clients               | client_office_name          | character varying           |                      255 | YES         | 
+ clients               | client_office_country       | character varying           |                      100 | YES         | 
+ clients               | client_office_state         | character varying           |                      100 | YES         | 
+ clients               | client_office_streetname    | character varying           |                      255 | YES         | 
+ clients               | client_office_streetnumber  | character varying           |                       50 | YES         | 
+ clients               | client_office_suite         | character varying           |                       50 | YES         | 
+ clients               | client_office_city          | character varying           |                      100 | YES         | 
+ clients               | client_office_zip           | character varying           |                       20 | YES         | 
+ clients               | client_office_complete      | character varying           |                      500 | YES         | 
+ clients               | client_office_lat           | double precision            |                          | YES         | 
+ clients               | client_office_lng           | double precision            |                          | YES         | 
+ communications        | id                          | integer                     |                          | NO          | nextval('communications_id_seq'::regclass)
+ communications        | project_id                  | integer                     |                          | YES         | 
+ communications        | type                        | character varying           |                       50 | YES         | 
+ communications        | subject                     | character varying           |                      255 | YES         | 
+ communications        | content                     | text                        |                          | YES         | 
+ communications        | sender_name                 | character varying           |                      255 | YES         | 
+ communications        | sender_email                | character varying           |                      255 | YES         | 
+ communications        | recipient_name              | character varying           |                      255 | YES         | 
+ communications        | recipient_email             | character varying           |                      255 | YES         | 
+ communications        | status                      | character varying           |                       50 | YES         | 'draft'::character varying
+ communications        | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ communications        | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ contacts              | id                          | integer                     |                          | NO          | nextval('contacts_id_seq'::regclass)
+ contacts              | first_name                  | character varying           |                      100 | YES         | 
+ contacts              | last_name                   | character varying           |                      100 | YES         | 
+ contacts              | email                       | character varying           |                      255 | YES         | 
+ contacts              | phone_number                | character varying           |                       20 | YES         | 
+ contacts              | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ contacts              | client_lead_id              | character varying           |                       24 | YES         | 
+ contacts              | client_office_id            | character varying           |                       24 | YES         | 
+ contacts              | external_id                 | character varying           |                      255 | YES         | 
+ contacts              | company_id                  | character varying           |                      255 | YES         | 
+ contacts              | office_id                   | character varying           |                      255 | YES         | 
+ contacts              | last_contact_date           | date                        |                          | YES         | 
+ contacts              | contact_source              | character varying           |                      100 | YES         | 
+ contacts              | notes                       | text                        |                          | YES         | 
+ contacts              | social_media_links          | jsonb                       |                          | YES         | 
+ drawings              | id                          | integer                     |                          | NO          | nextval('drawings_id_seq'::regclass)
+ drawings              | estimate_id                 | integer                     |                          | NO          | 
+ drawings              | drawing_name                | character varying           |                      255 | NO          | 
+ drawings              | set_name                    | character varying           |                      255 | NO          | 
+ drawings              | file_path                   | character varying           |                      500 | NO          | 
+ drawings              | filename                    | character varying           |                      255 | NO          | 
+ drawings              | file_size                   | integer                     |                          | NO          | 
+ drawings              | drawing_number              | character varying           |                      100 | YES         | 
+ drawings              | discipline                  | character varying           |                      100 | YES         | 
+ drawings              | description                 | text                        |                          | YES         | 
+ drawings              | uploaded_at                 | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ drawings              | uploaded_by                 | integer                     |                          | YES         | 
+ drawings              | page_number                 | integer                     |                          | YES         | 
+ drawings              | total_pages                 | integer                     |                          | YES         | 
+ drawings              | is_split_page               | boolean                     |                          | YES         | false
+ drawings              | parent_drawing_id           | integer                     |                          | YES         | 
+ employee_view         | id                          | integer                     |                          | YES         | 
+ employee_view         | username                    | character varying           |                      255 | YES         | 
+ employee_view         | email                       | character varying           |                      255 | YES         | 
+ employee_view         | first_name                  | character varying           |                      100 | YES         | 
+ employee_view         | last_name                   | character varying           |                      100 | YES         | 
+ employee_view         | role                        | USER-DEFINED                |                          | YES         | 
+ employee_view         | hire_date                   | date                        |                          | YES         | 
+ employee_view         | termination_date            | date                        |                          | YES         | 
+ employee_view         | department                  | character varying           |                      100 | YES         | 
+ employee_view         | employee_status             | character varying           |                       50 | YES         | 
+ employee_view         | phone_number                | character varying           |                       20 | YES         | 
+ employee_view         | address                     | text                        |                          | YES         | 
+ employee_view         | emergency_contact           | text                        |                          | YES         | 
+ employee_view         | device_token                | character varying           |                      255 | YES         | 
+ employee_view         | created_at                  | timestamp without time zone |                          | YES         | 
+ employee_view         | updated_at                  | timestamp without time zone |                          | YES         | 
+ employee_view         | position_title              | character varying           |                      100 | YES         | 
+ employee_view         | position_description        | text                        |                          | YES         | 
+ employee_view         | access_permissions          | jsonb                       |                          | YES         | 
+ filters               | filter_id                   | integer                     |                          | NO          | nextval('filters_filter_id_seq'::regclass)
+ filters               | criterion                   | character varying           |                      255 | YES         | 
+ filters               | value                       | text                        |                          | YES         | 
+ filters               | active                      | boolean                     |                          | YES         | true
+ positions             | id                          | integer                     |                          | NO          | nextval('positions_id_seq'::regclass)
+ positions             | title                       | character varying           |                      100 | NO          | 
+ positions             | description                 | text                        |                          | YES         | 
+ positions             | access_permissions          | jsonb                       |                          | YES         | '{}'::jsonb
+ positions             | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ positions             | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ projects              | project_id                  | integer                     |                          | NO          | nextval('projects_project_id_seq'::regclass)
+ projects              | name                        | character varying           |                      255 | NO          | 
+ projects              | number                      | character varying           |                       50 | YES         | 
+ projects              | due_date                    | date                        |                          | YES         | 
+ projects              | location                    | character varying           |                      255 | YES         | 
+ projects              | client                      | character varying           |                      255 | YES         | 
+ projects              | status                      | USER-DEFINED                |                          | YES         | 'undecided'::project_status
+ projects              | business_unit_id            | integer                     |                          | YES         | 
+ projects              | assigned_user_id            | integer                     |                          | YES         | 
+ projects              | awarded_contractor_id       | integer                     |                          | YES         | 
+ projects              | bc_id                       | character varying           |                       24 | YES         | 
+ projects              | competitors                 | jsonb                       |                          | YES         | 
+ projects              | custom_tags                 | jsonb                       |                          | YES         | 
+ projects              | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ projects              | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ projects              | default_currency            | character varying           |                        3 | YES         | 'USD'::character varying
+ projects              | source                      | character varying           |                          | YES         | 'BUILDINGCONNECTED'::character varying
+ projects              | is_nda_required             | boolean                     |                          | YES         | false
+ projects              | project_is_public           | boolean                     |                          | YES         | false
+ projects              | outcome                     | jsonb                       |                          | YES         | 
+ projects              | request_type                | character varying           |                          | YES         | 'PROPOSAL'::character varying
+ projects              | workflow_bucket             | character varying           |                          | YES         | 
+ projects              | is_parent                   | boolean                     |                          | YES         | false
+ projects              | parent_id                   | character varying           |                       24 | YES         | 
+ projects              | group_children              | jsonb                       |                          | YES         | 
+ projects              | bid                         | jsonb                       |                          | YES         | 
+ projects              | members                     | jsonb                       |                          | YES         | 
+ projects              | job_walk_at                 | timestamp without time zone |                          | YES         | 
+ projects              | rfis_due_at                 | timestamp without time zone |                          | YES         | 
+ projects              | expected_start_at           | timestamp without time zone |                          | YES         | 
+ projects              | expected_finish_at          | timestamp without time zone |                          | YES         | 
+ projects              | invited_at                  | timestamp without time zone |                          | YES         | 
+ projects              | trade_name                  | character varying           |                          | YES         | 'Unknown'::character varying
+ projects              | project_size                | integer                     |                          | YES         | 
+ projects              | project_information         | text                        |                          | YES         | ''::text
+ projects              | trade_specific_instructions | text                        |                          | YES         | 
+ projects              | architect                   | character varying           |                          | YES         | 
+ projects              | engineer                    | character varying           |                          | YES         | 
+ projects              | property_owner              | character varying           |                          | YES         | 
+ projects              | property_tenant             | character varying           |                          | YES         | 
+ projects              | decline_reasons             | jsonb                       |                          | YES         | 
+ projects              | additional_info             | text                        |                          | YES         | 
+ projects              | priority                    | character varying           |                          | YES         | 'UNKNOWN'::character varying
+ projects              | market_sector               | character varying           |                          | YES         | 'NONE'::character varying
+ projects              | rom                         | numeric                     |                          | YES         | 
+ projects              | win_probability             | numeric                     |                          | YES         | 
+ projects              | follow_up_at                | timestamp without time zone |                          | YES         | 
+ projects              | contract_start_at           | timestamp without time zone |                          | YES         | 
+ projects              | contract_duration           | integer                     |                          | YES         | 
+ projects              | average_crew_size           | integer                     |                          | YES         | 
+ projects              | estimating_hours            | integer                     |                          | YES         | 
+ projects              | fee_percentage              | numeric                     |                          | YES         | 
+ projects              | profit_margin               | numeric                     |                          | YES         | 
+ projects              | final_value                 | numeric                     |                          | YES         | 
+ projects              | is_archived                 | boolean                     |                          | YES         | false
+ projects              | owning_office_id            | character varying           |                       24 | YES         | 
+ projects              | is_sealed_bidding           | boolean                     |                          | YES         | false
+ projects              | client_values               | jsonb                       |                          | YES         | 
+ projects              | auto_processing_decision    | character varying           |                       20 | YES         | 'manual'::character varying
+ projects              | auto_processing_rule_id     | integer                     |                          | YES         | 
+ projects              | processed_at                | timestamp without time zone |                          | YES         | 
+ projects              | external_id                 | character varying           |                      255 | YES         | 
+ projects              | project_number              | character varying           |                      100 | YES         | 
+ projects              | client_company_id           | integer                     |                          | YES         | 
+ projects              | client_lead_id              | integer                     |                          | YES         | 
+ projects              | client_office_id            | character varying           |                      255 | YES         | 
+ projects              | outcome_state               | character varying           |                       50 | YES         | 'UNKNOWN'::character varying
+ projects              | outcome_other_reason        | text                        |                          | YES         | 
+ projects              | outcome_updated_at          | timestamp with time zone    |                          | YES         | 
+ projects              | outcome_updated_by          | character varying           |                      255 | YES         | 
+ projects              | submission_state            | character varying           |                       50 | YES         | 
+ projects              | due_at                      | timestamp with time zone    |                          | YES         | 
+ projects              | location_country            | character varying           |                       10 | YES         | 
+ projects              | location_state              | character varying           |                       50 | YES         | 
+ projects              | location_city               | character varying           |                      100 | YES         | 
+ projects              | location_street_number      | character varying           |                       20 | YES         | 
+ projects              | location_street_name        | character varying           |                      255 | YES         | 
+ projects              | location_suite              | character varying           |                       50 | YES         | 
+ projects              | location_zip                | character varying           |                       20 | YES         | 
+ projects              | location_complete           | text                        |                          | YES         | 
+ projects              | location_latitude           | numeric                     |                          | YES         | 
+ projects              | location_longitude          | numeric                     |                          | YES         | 
+ projects              | hex_id                      | character varying           |                        8 | YES         | 
+ projects              | parent_hex_id               | character varying           |                        8 | YES         | 
+ rfis                  | id                          | integer                     |                          | NO          | nextval('rfis_id_seq'::regclass)
+ rfis                  | project_id                  | integer                     |                          | NO          | 
+ rfis                  | title                       | character varying           |                      255 | NO          | 
+ rfis                  | question                    | text                        |                          | NO          | 
+ rfis                  | status                      | character varying           |                       20 | NO          | 
+ rfis                  | assignee_id                 | integer                     |                          | YES         | 
+ rfis                  | due_date                    | date                        |                          | YES         | 
+ rfis                  | related_items               | jsonb                       |                          | YES         | '{}'::jsonb
+ rfis                  | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ rfis                  | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ settings              | setting_id                  | integer                     |                          | NO          | nextval('settings_setting_id_seq'::regclass)
+ settings              | user_id                     | integer                     |                          | YES         | 
+ settings              | color_scheme                | character varying           |                       50 | YES         | 'red-white-blue'::character varying
+ submittals            | id                          | integer                     |                          | NO          | nextval('submittals_id_seq'::regclass)
+ submittals            | project_id                  | integer                     |                          | NO          | 
+ submittals            | title                       | character varying           |                      255 | NO          | 
+ submittals            | spec_section                | character varying           |                       50 | YES         | 
+ submittals            | submittal_type              | character varying           |                       50 | YES         | 
+ submittals            | status                      | character varying           |                       20 | NO          | 
+ submittals            | submitter_id                | integer                     |                          | YES         | 
+ submittals            | approver_id                 | integer                     |                          | YES         | 
+ submittals            | due_date                    | date                        |                          | YES         | 
+ submittals            | required_on_site            | date                        |                          | YES         | 
+ submittals            | lead_time_days              | integer                     |                          | YES         | 
+ submittals            | review_time_days            | integer                     |                          | YES         | 
+ submittals            | revision                    | integer                     |                          | YES         | 0
+ submittals            | attachments                 | jsonb                       |                          | YES         | '[]'::jsonb
+ submittals            | related_items               | jsonb                       |                          | YES         | '{}'::jsonb
+ submittals            | change_history              | jsonb                       |                          | YES         | '[]'::jsonb
+ submittals            | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ submittals            | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ tasks                 | task_id                     | integer                     |                          | NO          | nextval('tasks_task_id_seq'::regclass)
+ tasks                 | project_id                  | character varying           |                       24 | YES         | 
+ tasks                 | description                 | text                        |                          | YES         | 
+ tasks                 | completed                   | boolean                     |                          | YES         | false
+ users                 | id                          | integer                     |                          | NO          | nextval('users_user_id_seq'::regclass)
+ users                 | username                    | character varying           |                      255 | NO          | 
+ users                 | password_hash               | character varying           |                      255 | NO          | 
+ users                 | role                        | USER-DEFINED                |                          | NO          | 
+ users                 | initials                    | character varying           |                       10 | YES         | 
+ users                 | email                       | character varying           |                      255 | YES         | 
+ users                 | first_name                  | character varying           |                      100 | YES         | 
+ users                 | last_name                   | character varying           |                      100 | YES         | 
+ users                 | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ users                 | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ users                 | hire_date                   | date                        |                          | YES         | 
+ users                 | termination_date            | date                        |                          | YES         | 
+ users                 | position_id                 | integer                     |                          | YES         | 
+ users                 | department                  | character varying           |                      100 | YES         | 
+ users                 | employee_status             | character varying           |                       50 | YES         | 'Active'::character varying
+ users                 | phone_number                | character varying           |                       20 | YES         | 
+ users                 | address                     | text                        |                          | YES         | 
+ users                 | emergency_contact           | text                        |                          | YES         | 
+ users                 | device_token                | character varying           |                      255 | YES         | 
+ users                 | city                        | character varying           |                      100 | YES         | 
+ users                 | state                       | character varying           |                       50 | YES         | 
+ users                 | zip_code                    | character varying           |                       10 | YES         | 
+ users                 | date_of_birth               | date                        |                          | YES         | 
+ users                 | job_title                   | character varying           |                      100 | YES         | 
+ users                 | employee_id                 | character varying           |                       20 | YES         | 
+ users                 | status                      | character varying           |                       20 | YES         | 'active'::character varying
+ users                 | notes                       | text                        |                          | YES         | 
+ users                 | performance_rating          | numeric                     |                          | YES         | 0.0
+ vendor_contacts       | id                          | integer                     |                          | NO          | nextval('vendor_contacts_id_seq'::regclass)
+ vendor_contacts       | vendor_name                 | character varying           |                      255 | NO          | 
+ vendor_contacts       | contact_type                | character varying           |                       20 | YES         | 'primary'::character varying
+ vendor_contacts       | name                        | character varying           |                      255 | NO          | 
+ vendor_contacts       | email                       | character varying           |                      255 | NO          | 
+ vendor_contacts       | phone                       | character varying           |                       20 | YES         | 
+ vendor_contacts       | title                       | character varying           |                      100 | YES         | 
+ vendor_contacts       | specialty                   | character varying           |                      255 | YES         | 
+ vendor_contacts       | territory                   | character varying           |                      255 | YES         | 
+ vendor_contacts       | is_active                   | boolean                     |                          | YES         | true
+ vendor_contacts       | created_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+ vendor_contacts       | updated_at                  | timestamp without time zone |                          | YES         | CURRENT_TIMESTAMP
+(284 rows)
+
