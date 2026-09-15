@@ -1,0 +1,490 @@
+From 527c77866a8ef2288b57f5feef95afa60ad07f66 Mon Sep 17 00:00:00 2001
+From: Cursor Agent <cursoragent@cursor.com>
+Date: Tue, 15 Sep 2026 16:59:22 +0000
+Subject: [PATCH] Return native B2 upload URLs only for desktop drawing mint.
+
+Desktop USISPdfApp refuses S3-compatible presigned PUTs
+(S3_FALLBACK_FORBIDDEN). Stop falling back to generate_presigned_url
+when b2_get_upload_url fails, and 503 with B2_UPLOAD_URL_UNAVAILABLE
+instead so bytes never go through Render or S3.
+---
+ backend/.env.example                   |  1 +
+ backend/app/api/v1.py                  | 16 ++++--
+ backend/app/config.py                  |  2 +
+ backend/app/services/drawing_upload.py | 42 +++++++++-------
+ backend/app/services/object_storage.py | 48 +++++++++++++++---
+ backend/tests/test_drawing_upload.py   | 70 ++++++++++++++++++++++----
+ backend/tests/test_object_storage.py   | 69 ++++++++++++++++++++++++-
+ docs/backblaze-b2.md                   |  3 ++
+ docs/render-deploy.md                  |  1 +
+ render.yaml                            |  2 +
+ 10 files changed, 212 insertions(+), 42 deletions(-)
+
+diff --git a/backend/.env.example b/backend/.env.example
+index e42d64b..87e0fac 100644
+--- a/backend/.env.example
++++ b/backend/.env.example
+@@ -153,6 +153,7 @@ USIS_APP_ROLE=usis_app
+ # B2_APPLICATION_KEY_ID=
+ # B2_APPLICATION_KEY=
+ # B2_BUCKET_NAME=USIS-construction-docs
++# B2_BUCKET_ID=
+ # B2_ENDPOINT=https://s3.us-west-004.backblazeb2.com
+ # B2_PREFIX=prod/usis-cm
+ # Office NAS / local archive of B2 objects. Run scripts/mirror_b2.py on a PC
+diff --git a/backend/app/api/v1.py b/backend/app/api/v1.py
+index 38e4ccc..34121e4 100644
+--- a/backend/app/api/v1.py
++++ b/backend/app/api/v1.py
+@@ -2148,8 +2148,12 @@ def create_job_drawing(job_id: str):
+         "entity": "drawing",
+         "file_pending": True,
+     }
+-    if native:
+-        body["upload"] = native
++    if not native:
++        from ..services.drawing_upload import b2_upload_url_unavailable_payload
++
++        body.update(b2_upload_url_unavailable_payload())
++        return _jsonify(body), 503
++    body["upload"] = native
+     return _jsonify(body), 201
+ 
+ 
+@@ -2165,7 +2169,7 @@ def _optional_drawing_text(body: dict[str, Any], key: str, max_len: int) -> tupl
+ 
+ @bp.post("/drawings/<drawing_id>/upload-session")
+ def create_drawing_upload_session(drawing_id: str):
+-    """Mint a one-shot native B2 URL so the desktop can PUT the PDF without Render."""
++    """Mint a one-shot native B2 URL so the desktop can POST the PDF without Render."""
+     from ..services.drawing_upload import native_upload_hint_for_drawing
+ 
+     did = _parse_uuid_param(drawing_id)
+@@ -2178,7 +2182,11 @@ def create_drawing_upload_session(drawing_id: str):
+         return _jsonify({"error": "drawing not found"}), 404
+     native = native_upload_hint_for_drawing(row)
+     if not native:
+-        return _jsonify({"error": "B2 client upload URL unavailable"}), 503
++        from ..services.drawing_upload import b2_upload_url_unavailable_payload
++
++        return _jsonify(
++            b2_upload_url_unavailable_payload(item=_drawing_public(row), entity="drawing")
++        ), 503
+     return _jsonify({"upload": native, "item": _drawing_public(row), "entity": "drawing"}), 200
+ 
+ 
+diff --git a/backend/app/config.py b/backend/app/config.py
+index a8895dd..2c2f7bf 100644
+--- a/backend/app/config.py
++++ b/backend/app/config.py
+@@ -326,6 +326,8 @@ class Config:
+     B2_BUCKET_NAME: str | None = (
+         (os.environ.get("B2_BUCKET_NAME") or os.environ.get("B2_BUCKET") or "").strip() or None
+     )
++    # Optional native-API bucket id (b2_get_upload_url). Prefer this over list_buckets.
++    B2_BUCKET_ID: str | None = (os.environ.get("B2_BUCKET_ID") or "").strip() or None
+     B2_ENDPOINT: str | None = (os.environ.get("B2_ENDPOINT") or "").strip() or None
+     B2_PREFIX: str | None = (os.environ.get("B2_PREFIX") or "").strip() or None
+     # Local/NAS archive only. Used by scripts/mirror_b2.py — do not set on Render.
+diff --git a/backend/app/services/drawing_upload.py b/backend/app/services/drawing_upload.py
+index b903f28..8e2fd3c 100644
+--- a/backend/app/services/drawing_upload.py
++++ b/backend/app/services/drawing_upload.py
+@@ -47,31 +47,37 @@ def delete_drawing_objects(d: Drawing) -> None:
+         delete_stored(UploadCategory.DRAWINGS, name)
+ 
+ 
++B2_UPLOAD_URL_UNAVAILABLE = "B2_UPLOAD_URL_UNAVAILABLE"
++
++
++def b2_upload_url_unavailable_payload(**extra) -> dict:
++    """JSON body when native B2 mint fails. Never include an S3 URL."""
++    body = {
++        "error": B2_UPLOAD_URL_UNAVAILABLE,
++        "detail": (
++            "Native Backblaze B2 upload URL could not be minted. "
++            "S3 presigned URLs are not issued."
++        ),
++    }
++    body.update(extra)
++    return body
++
++
+ def native_upload_hint_for_drawing(d: Drawing) -> dict | None:
+-    """Mint a client-side B2 write URL for this drawing, or None.
++    """Mint a client-side native B2 write URL for this drawing, or None.
+ 
+-    Prefer a native ``b2_get_upload_url`` session. If Render cannot reach that
+-    API, sign an S3 PUT so the office PC still writes the bytes (Render does
+-    not proxy the PDF).
++    Calls ``b2_authorize_account`` → ``b2_get_upload_url`` and returns only a
++    native ``b2_upload_file`` URL + token. Never signs an S3 PUT: desktop
++    USISPdfApp refuses those with ``S3_FALLBACK_FORBIDDEN``. Callers must 503
++    with ``B2_UPLOAD_URL_UNAVAILABLE`` when this returns None.
+     """
+-    from .object_storage import native_upload_session, presigned_put_url
++    from .object_storage import looks_like_native_b2_upload_session, native_upload_session
+ 
+     name = preferred_drawing_object_name(d)
+     native = native_upload_session(UploadCategory.DRAWINGS, name)
+-    if native:
++    if looks_like_native_b2_upload_session(native):
+         return native
+-    url = presigned_put_url(
+-        UploadCategory.DRAWINGS,
+-        name,
+-        content_type="application/pdf",
+-    )
+-    if not url:
+-        return None
+-    return {
+-        "mode": "s3_presigned_put",
+-        "url": url,
+-        "file_name": name,
+-    }
++    return None
+ 
+ 
+ def ack_drawing_file(
+diff --git a/backend/app/services/object_storage.py b/backend/app/services/object_storage.py
+index bba803f..727102d 100644
+--- a/backend/app/services/object_storage.py
++++ b/backend/app/services/object_storage.py
+@@ -457,6 +457,33 @@ def copy_b2_object(src_key: str, dest_key: str) -> bool:
+         return False
+ 
+ 
++def _is_native_b2_upload_url(url: str) -> bool:
++    """True only for a native ``b2_upload_file`` URL. S3/presigned URLs are rejected."""
++    raw = (url or "").strip()
++    if not raw.lower().startswith("https://"):
++        return False
++    lower = raw.lower()
++    if "x-amz-" in lower:
++        return False
++    if "b2_upload_file" not in lower:
++        return False
++    # S3-compatible hostname (s3.<region>.backblazeb2.com) is never a native upload pod.
++    if "s3." in lower and "backblazeb2.com" in lower:
++        return False
++    return True
++
++
++def looks_like_native_b2_upload_session(session: dict | None) -> bool:
++    """Desktop mint payload must be native B2 — never an S3 presigned PUT."""
++    if not isinstance(session, dict):
++        return False
++    if (session.get("mode") or "") != "b2_native":
++        return False
++    if not str(session.get("authorization") or "").strip():
++        return False
++    return _is_native_b2_upload_url(str(session.get("url") or ""))
++
++
+ def presigned_put_url(
+     category: UploadCategory,
+     object_name: str,
+@@ -464,7 +491,7 @@ def presigned_put_url(
+     ttl: int = 3600,
+     content_type: str | None = None,
+ ) -> str | None:
+-    """Short-lived PUT URL so a client can write the object without Render proxying bytes."""
++    """S3 presigned PUT. Do not use for desktop drawing mint (native B2 only)."""
+     if not b2_enabled():
+         return None
+     params: dict = {
+@@ -488,9 +515,8 @@ def presigned_put_url(
+ def native_upload_session(category: UploadCategory, object_name: str) -> dict | None:
+     """One-shot native B2 upload URL (b2_get_upload_url) for a client POST of the file bytes.
+ 
+-    Retry a few times: Render's S3 gateway is the flaky door, but ``b2_get_upload_url``
+-    can still 5xx under load. The desktop needs this URL more than Render needs to
+-    PUT the bytes itself.
++    Never returns an S3 presigned URL. If authorize / get_upload_url fail, return None
++    so callers can 503 with ``B2_UPLOAD_URL_UNAVAILABLE``.
+     """
+     if not b2_enabled():
+         return None
+@@ -500,13 +526,18 @@ def native_upload_session(category: UploadCategory, object_name: str) -> dict |
+     for attempt in range(3):
+         try:
+             info = _b2_get_upload_url()
+-            return {
++            url = str(info.get("uploadUrl") or "")
++            token = str(info.get("authorizationToken") or "")
++            session = {
+                 "mode": "b2_native",
+-                "url": info["uploadUrl"],
+-                "authorization": info["authorizationToken"],
++                "url": url,
++                "authorization": token,
+                 "file_name": key,
+                 "sha1_header": "X-Bz-Content-Sha1",
+             }
++            if not looks_like_native_b2_upload_session(session):
++                raise StorageError("B2 returned a non-native upload URL.", 503)
++            return session
+         except Exception as exc:
+             last = exc
+             if attempt + 1 < 3:
+@@ -910,6 +941,9 @@ def _b2_authorize() -> dict:
+ 
+ 
+ def _b2_bucket_id(auth: dict) -> str:
++    configured = (current_app.config.get("B2_BUCKET_ID") or "").strip()
++    if configured:
++        return configured
+     allowed = auth.get("allowed") or {}
+     bucket_id = (allowed.get("bucketId") or "").strip()
+     if bucket_id:
+diff --git a/backend/tests/test_drawing_upload.py b/backend/tests/test_drawing_upload.py
+index 7749aed..505529d 100644
+--- a/backend/tests/test_drawing_upload.py
++++ b/backend/tests/test_drawing_upload.py
+@@ -544,8 +544,8 @@ def test_drawing_storage_failure_hands_native_b2_not_s3_presign(client):
+     mock_presign.assert_not_called()
+ 
+ 
+-def test_drawing_storage_failure_falls_back_to_s3_presign(client):
+-    """If native B2 session cannot be issued, sign an S3 PUT for the desktop."""
++def test_drawing_storage_failure_does_not_fall_back_to_s3_presign(client):
++    """If native B2 session cannot be issued, do not hand the desktop an S3 URL."""
+     from unittest.mock import patch
+ 
+     from app.services.object_storage import StorageError
+@@ -588,9 +588,10 @@ def test_drawing_storage_failure_falls_back_to_s3_presign(client):
+         )
+     assert r.status_code == 500, r.get_data(as_text=True)
+     body = r.get_json()
+-    assert body["upload"]["mode"] == "s3_presigned_put"
+-    assert "X-Amz-Signature" in body["upload"]["url"]
+-    mock_presign.assert_called_once()
++    upload = body.get("upload") or {}
++    assert upload.get("mode") != "s3_presigned_put"
++    assert "X-Amz-" not in str(upload.get("url") or "")
++    mock_presign.assert_not_called()
+ 
+ 
+ def test_put_drawing_file_replaces_pdf(client):
+@@ -679,7 +680,7 @@ def test_drawing_upload_session_and_ack_file(client):
+         assert not (row.tags or {}).get("file_pending")
+ 
+ 
+-def test_drawing_upload_session_falls_back_to_s3_presign(client):
++def test_drawing_upload_session_returns_503_when_native_unavailable(client):
+     writer = PdfWriter()
+     writer.add_blank_page(width=200, height=200)
+     buf = io.BytesIO()
+@@ -708,13 +709,14 @@ def test_drawing_upload_session_falls_back_to_s3_presign(client):
+         patch(
+             "app.services.object_storage.presigned_put_url",
+             return_value="https://s3.us-west-004.backblazeb2.com/bucket/key.pdf?X-Amz-Signature=x",
+-        ),
++        ) as mock_presign,
+     ):
+         sess = client.post(f"/api/v1/drawings/{did}/upload-session")
+-    assert sess.status_code == 200, sess.get_data(as_text=True)
+-    upload = sess.get_json()["upload"]
+-    assert upload["mode"] == "s3_presigned_put"
+-    assert "X-Amz-Signature" in upload["url"]
++    assert sess.status_code == 503, sess.get_data(as_text=True)
++    body = sess.get_json()
++    assert body["error"] == "B2_UPLOAD_URL_UNAVAILABLE"
++    assert "upload" not in body or not body.get("upload")
++    mock_presign.assert_not_called()
+ 
+ 
+ def test_jobs_drawings_creates_pending_row_and_returns_b2_upload(client):
+@@ -767,3 +769,49 @@ def test_jobs_drawings_creates_pending_row_and_returns_b2_upload(client):
+         assert row is not None
+         assert (row.tags or {}).get("file_pending") is True
+         assert row.file_url == f"/api/v1/drawings/{did}/file"
++
++
++def test_jobs_drawings_returns_503_when_native_unavailable(client):
++    """Desktop Phase B mint must 503 — never an S3 presigned URL."""
++    from unittest.mock import patch
++
++    with client.application.app_context():
++        p = Project(name="JobDrawFail-" + uuid.uuid4().hex[:8], number="J" + uuid.uuid4().hex[:6])
++        db.session.add(p)
++        db.session.flush()
++        pid = str(p.id)
++        db.session.commit()
++
++    did = str(uuid.uuid4())
++    with (
++        patch("app.services.object_storage.native_upload_session", return_value=None),
++        patch(
++            "app.services.object_storage.presigned_put_url",
++            return_value="https://s3.us-west-004.backblazeb2.com/bucket/key.pdf?X-Amz-Credential=x",
++        ) as mock_presign,
++    ):
++        r = client.post(
++            f"/api/v1/jobs/{pid}/drawings",
++            json={
++                "item": {
++                    "id": did,
++                    "sheetNumber": "A1",
++                    "sheetTitle": "Site",
++                    "revisionLabel": "Bid Set",
++                    "sourceFileName": "A1.pdf",
++                    "contentHash": "abc",
++                }
++            },
++        )
++    assert r.status_code == 503, r.get_data(as_text=True)
++    body = r.get_json()
++    assert body["error"] == "B2_UPLOAD_URL_UNAVAILABLE"
++    assert body["file_pending"] is True
++    assert body["item"]["id"] == did
++    assert "upload" not in body or not body.get("upload")
++    mock_presign.assert_not_called()
++
++    with client.application.app_context():
++        row = db.session.get(Drawing, uuid.UUID(did))
++        assert row is not None
++        assert (row.tags or {}).get("file_pending") is True
+diff --git a/backend/tests/test_object_storage.py b/backend/tests/test_object_storage.py
+index a507495..31e5c02 100644
+--- a/backend/tests/test_object_storage.py
++++ b/backend/tests/test_object_storage.py
+@@ -440,7 +440,13 @@ def test_b2_read_falls_back_to_native_when_s3_drops(mock_client_factory, _head_n
+ @patch("app.services.object_storage.time.sleep", return_value=None)
+ @patch("app.services.object_storage._b2_get_upload_url")
+ def test_native_upload_session_retries_then_succeeds(mock_get_url, _sleep, _cors, flask_app):
+-    mock_get_url.side_effect = [RuntimeError("b2 busy"), {"uploadUrl": "https://pod.example/up", "authorizationToken": "tok"}]
++    mock_get_url.side_effect = [
++        RuntimeError("b2 busy"),
++        {
++            "uploadUrl": "https://pod-000.backblaze.com/b2api/v2/b2_upload_file/bucket/c001",
++            "authorizationToken": "tok",
++        },
++    ]
+     flask_app.config.update(
+         {
+             "B2_APPLICATION_KEY_ID": "k",
+@@ -455,7 +461,7 @@ def test_native_upload_session_retries_then_succeeds(mock_get_url, _sleep, _cors
+         session = native_upload_session(UploadCategory.DRAWINGS, "sheet.pdf")
+         assert session is not None
+         assert session["mode"] == "b2_native"
+-        assert session["url"] == "https://pod.example/up"
++        assert session["url"] == "https://pod-000.backblaze.com/b2api/v2/b2_upload_file/bucket/c001"
+         assert mock_get_url.call_count == 2
+ 
+ 
+@@ -524,6 +530,65 @@ def test_put_native_b2_posts_bytes_over_ipv4(mock_get_url, mock_client_factory,
+     assert client.post.call_args.kwargs["content"] == b"%PDF-1.4"
+ 
+ 
++@patch("app.services.object_storage.ensure_browser_cors", return_value=True)
++@patch("app.services.object_storage.time.sleep", return_value=None)
++@patch("app.services.object_storage._b2_get_upload_url")
++def test_native_upload_session_rejects_s3_presigned_url(mock_get_url, _sleep, _cors, flask_app):
++    mock_get_url.return_value = {
++        "uploadUrl": (
++            "https://s3.us-west-004.backblazeb2.com/usis-cm/sheet.pdf"
++            "?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=x"
++        ),
++        "authorizationToken": "tok",
++    }
++    flask_app.config.update(
++        {
++            "B2_APPLICATION_KEY_ID": "k",
++            "B2_APPLICATION_KEY": "s",
++            "B2_BUCKET_NAME": "usis-bucket",
++            "B2_ENDPOINT": "https://s3.us-west-004.backblazeb2.com",
++        }
++    )
++    with flask_app.app_context():
++        from app.services.object_storage import UploadCategory, native_upload_session
++
++        session = native_upload_session(UploadCategory.DRAWINGS, "sheet.pdf")
++        assert session is None
++        assert mock_get_url.call_count == 3
++
++
++def test_looks_like_native_b2_upload_session_rejects_s3():
++    from app.services.object_storage import looks_like_native_b2_upload_session
++
++    native = {
++        "mode": "b2_native",
++        "url": "https://pod-000.backblaze.com/b2api/v2/b2_upload_file/bucket/c001",
++        "authorization": "tok",
++    }
++    s3 = {
++        "mode": "s3_presigned_put",
++        "url": "https://s3.us-west-004.backblazeb2.com/bucket/key.pdf?X-Amz-Credential=x",
++        "authorization": "tok",
++    }
++    fake_native_s3 = {
++        "mode": "b2_native",
++        "url": "https://s3.us-west-004.backblazeb2.com/bucket/key.pdf?X-Amz-Credential=x",
++        "authorization": "tok",
++    }
++    assert looks_like_native_b2_upload_session(native) is True
++    assert looks_like_native_b2_upload_session(s3) is False
++    assert looks_like_native_b2_upload_session(fake_native_s3) is False
++    assert looks_like_native_b2_upload_session(None) is False
++
++
++def test_b2_bucket_id_prefers_config(flask_app):
++    flask_app.config.update({"B2_BUCKET_ID": "configured-bucket-id"})
++    with flask_app.app_context():
++        from app.services.object_storage import _b2_bucket_id
++
++        assert _b2_bucket_id({"allowed": {"bucketId": "from-auth"}}) == "configured-bucket-id"
++
++
+ @patch("app.services.object_storage._put_bytes")
+ def test_replay_pending_b2_uploads_local_copy(mock_put, flask_app, tmp_path):
+     flask_app.config.update(
+diff --git a/docs/backblaze-b2.md b/docs/backblaze-b2.md
+index f69cc65..69b0930 100644
+--- a/docs/backblaze-b2.md
++++ b/docs/backblaze-b2.md
+@@ -150,6 +150,8 @@ A drawing row with `file_pending` is only the catalog line. The PDF is missing w
+ 
+ Website uploads no longer POST from the browser to B2. If the B2 write drops, the PDF is kept on the Render disk, served from the website, and copied to B2 when the upload pods answer again.
+ 
++**Desktop USISPdfApp (Phase B):** `POST /api/v1/jobs/<id>/drawings` and `POST /api/v1/drawings/<id>/upload-session` mint a native `b2_upload_file` URL via `b2_authorize_account` → `b2_get_upload_url`. They never return S3-compatible presigned PUT URLs (`s3.*.backblazeb2.com` + `X-Amz-Credential`). If native mint fails, those endpoints return **503** with `error: B2_UPLOAD_URL_UNAVAILABLE` so the desktop can surface that code instead of `S3_FALLBACK_FORBIDDEN`.
++
+ Re-upload the PDF from the website after deploy. Existing placeholder rows are reused for the same sheet/set/revision.
+ 
+ ## 4. Render environment variables
+@@ -161,6 +163,7 @@ In **Dashboard → usis-cm → Environment**, add:
+ | `B2_APPLICATION_KEY_ID` | `003...` | Yes (for B2) |
+ | `B2_APPLICATION_KEY` | (secret) | Yes |
+ | `B2_BUCKET_NAME` | `USIS-construction-docs` | Yes |
++| `B2_BUCKET_ID` | Bucket id from B2 bucket settings (not the name) | Optional; recommended so native `b2_get_upload_url` does not need `list_buckets` |
+ | `B2_ENDPOINT` | From bucket **S3 Endpoint** (region-specific) | Yes |
+ | `B2_PREFIX` | `prod/usis-cm` | No |
+ 
+diff --git a/docs/render-deploy.md b/docs/render-deploy.md
+index 9485ce1..1e1e96b 100644
+--- a/docs/render-deploy.md
++++ b/docs/render-deploy.md
+@@ -50,6 +50,7 @@ Set all four **required** variables to store drawings, spec PDFs, RFI attachment
+ | `B2_APPLICATION_KEY_ID` | Application key **keyID** from B2 (e.g. `003…`) |
+ | `B2_APPLICATION_KEY` | Application key **applicationKey** secret (paste once; treat as password) |
+ | `B2_BUCKET_NAME` | `USIS-construction-docs` |
++| `B2_BUCKET_ID` | Optional native-API bucket id (B2 bucket settings). Helps desktop mint when `list_buckets` is not on the key |
+ | `B2_ENDPOINT` | Copy **S3 Endpoint** from B2 → bucket **USIS-construction-docs** → Bucket Settings (e.g. `https://s3.us-west-004.backblazeb2.com`) |
+ | `B2_PREFIX` | Optional, e.g. `prod/usis-cm` |
+ | `B2_MIRROR_ROOT` | **Do not set on Render.** Office copy only; the website reads B2. See [backblaze-b2.md](backblaze-b2.md) §7 |
+diff --git a/render.yaml b/render.yaml
+index d36f115..224aa2d 100644
+--- a/render.yaml
++++ b/render.yaml
+@@ -78,6 +78,8 @@ services:
+         sync: false
+       - key: B2_BUCKET_NAME
+         value: USIS-construction-docs
++      - key: B2_BUCKET_ID
++        sync: false
+       - key: B2_ENDPOINT
+         sync: false
+       - key: B2_PREFIX
+-- 
+2.43.0
+
